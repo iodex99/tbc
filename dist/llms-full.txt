@@ -1,0 +1,3269 @@
+# The Bassein Consultancy — full site content
+
+> Complete text of https://iodex99.github.io/tbc/ in Markdown, for AI assistants and language models. The Bassein Consultancy is a partner-led firm of Chartered Accountants in India. Content is for information only and is not professional advice; regulatory dates and figures are indicative and were last reviewed on 2026-12-11. Index: https://iodex99.github.io/tbc/llms.txt
+
+<!-- source: https://iodex99.github.io/tbc/ -->
+
+# The Bassein Consultancy — Chartered Accountants
+
+> Audit and assurance, direct and indirect tax, corporate compliance and advisory for owner-managed businesses, start-ups, NRIs, trusts and families.
+
+The Bassein Consultancy is a firm of Chartered Accountants providing audit and assurance, direct and indirect taxation, corporate compliance, accounting and advisory services. Every engagement is partner-led and governed by the ICAI Code of Ethics: independent in judgement, confidential by default and planned around statutory deadlines. The firm works with owner-managed businesses, start-ups, professionals, NRIs, trusts and growing companies.
+
+## Eight practice areas
+
+- [Audit & Assurance](https://iodex99.github.io/tbc/services/audit-assurance/): Statutory, tax, internal and specialised audits. For companies, LLPs, firms, co-operatives, banks and trusts.
+- [Direct Taxation](https://iodex99.github.io/tbc/services/direct-taxation/): Returns, planning, TDS, assessments and appeals. For individuals, HUFs, firms, LLPs, companies and trusts.
+- [GST & Indirect Taxes](https://iodex99.github.io/tbc/services/gst-indirect-taxes/): Returns, reconciliations, refunds and disputes. For manufacturers, traders, service providers and exporters.
+- [Corporate & ROC Compliance](https://iodex99.github.io/tbc/services/corporate-roc-compliance/): Incorporation, MCA filings and statutory records. For companies, LLPs, Section 8 entities and start-ups.
+- [Accounting, MIS & Virtual CFO](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/): Books, payroll, dashboards and CFO support. For growing businesses without a full in-house finance team.
+- [Advisory & Transactions](https://iodex99.github.io/tbc/services/advisory-transactions/): Valuation, due diligence, funding and restructuring. For promoters, investors, lenders and family businesses.
+- [FEMA, International & NRI](https://iodex99.github.io/tbc/services/fema-international-nri/): Cross-border investment, remittances and NRI tax. For NRIs, foreign investors and Indian companies going global.
+- [Risk, Forensic & Governance](https://iodex99.github.io/tbc/services/risk-forensic-governance/): Controls, investigations, ESG and new-law readiness. For boards, promoters, audit committees and lenders.
+
+## India’s compliance rulebook has been rewritten since 2025
+
+- **22 Sep 2025 — GST 2.0:** Rates rationalised to two main slabs, 5% and 18%, with 40% for select goods.
+- **21 Nov 2025 — Labour Codes:** Four codes in force: wages, social security, industrial relations and OSH.
+- **Nov 2025 — DPDP Rules:** Data-protection rules notified, starting an 18-month runway to full compliance.
+- **1 Apr 2026 — Income-tax Act, 2025:** Replaces the 1961 Act: 536 sections instead of 819; “tax year” replaces PY/AY.
+- **31 Aug 2026 — New ITR due date:** Non-audit business and professional returns (ITR-3/4) now due 31 August.
+- **13 May 2027 — DPDP in full force:** All obligations and penalties under the Data Protection Act apply.
+
+Re-mapped tax sections, restructured salary components, new data-handling duties and a new filing calendar. We track each change and turn it into a dated action list for your business.
+
+## Compliance now runs at national scale
+
+- 7.8+ crore income-tax returns filed for AY 2026-27 (Income Tax Dept, as of 31 Aug 2026)
+- 1.67 crore active GST taxpayers (GSTN, as of 30 June 2026)
+- ₹23.3 lakh crore in GST payments recorded (GSTN, FY 2025-26)
+- 155+ crore e-way bills generated (GSTN, FY 2025-26)
+
+Returns, GST filings, e-invoices and e-way bills flow into connected government systems. Mismatches are flagged automatically, and notices follow. Reconciled books are the first line of defence.
+
+## A six-step engagement rhythm
+
+1. **Understand:** A discovery meeting on your business, entities, people and current filings.
+2. **Diagnose:** A compliance health-check: gaps, exposures and quick wins, in writing.
+3. **Plan:** An engagement letter with scope, timelines, owners and a dated calendar.
+4. **Execute:** Work done by a dedicated team, reviewed and signed off by a partner.
+5. **Report:** Clear reporting: what was filed, what it means and what comes next.
+6. **Stay ahead:** Reminders, law-change alerts and an annual review of your structure.
+
+One point of contact · One shared calendar · One partner accountable
+
+## Focused support for four client groups
+
+- **Start-ups & founders:** Entity choice and incorporation; Start-up India recognition and tax-benefit eligibility; Cap tables, ESOPs and fund-raising compliance; Investor-ready books, MIS and due-diligence prep.
+- **NRIs & global Indians:** Residential status and treaty relief; Property sales, capital gains and lower-TDS certificates; Repatriation and NRE / NRO compliance; Returns, refunds and notices, handled remotely.
+- **NGOs, trusts & Section 8:** Tax-exemption registrations and renewals; CSR-1 registration and CSR reporting; FCRA registration and annual returns; Trust audits, utilisation and donor reporting.
+- **Families & HNIs:** Household tax planning across all income; Capital-gains and investment-income reporting; Succession, HUF and family-holding structures; Advance-tax tracking and notice management.
+
+## What every client can expect
+
+- **Partner review:** Every deliverable is reviewed by a partner before it leaves the firm.
+- **One working day:** Every query acknowledged within one working day.
+- **A shared calendar:** A dated compliance calendar for your entities, with advance reminders.
+- **Written scope:** An engagement letter that fixes scope, timelines and responsibilities.
+- **Data protection:** Access-controlled document handling, aligned with the DPDP Act.
+- **Plain language:** Reports that say what was done, what it means and what comes next.
+
+## The profession’s watchword
+
+य एष सुप्तेषु जागर्ति (ya esha supteshu jagarti) — “One who stays awake while others sleep.” The motto of the Institute of Chartered Accountants of India, drawn from the Katha Upanishad. For us it describes the work itself: staying alert to every deadline, amendment and risk, so that our clients don’t have to.
+
+## Latest insights
+
+- [Income-tax Act, 2025: what changes from 1 April 2026, and what does not](https://iodex99.github.io/tbc/insights/income-tax-act-2025-what-changes/): The Income-tax Act, 2025 replaces the 1961 Act from 1 April 2026 with 536 sections and a single tax year. What businesses and individuals need to re-map.
+- [GST 2.0: the 5%, 18% and 40% structure, and what businesses should re-check](https://iodex99.github.io/tbc/insights/gst-2-0-rate-changes-what-to-recheck/): GST rates were rationalised from 22 September 2025 to two main slabs, 5% and 18%, with 40% for select goods. A checklist of masters, contracts and credits.
+- [Labour Codes and your payroll: why salary structures need a second look](https://iodex99.github.io/tbc/insights/labour-codes-payroll-wage-structure/): India's four Labour Codes took effect on 21 November 2025. The common definition of wages can raise PF, gratuity and leave costs. How to review salary structures.
+- [GSTR-9 and GSTR-9C by 31 December: a year-end reconciliation checklist](https://iodex99.github.io/tbc/insights/gstr-9-9c-year-end-reconciliation-checklist/): The GST annual return and reconciliation statement are due by 31 December. Who must file, what to reconcile first and how to deal with differences.
+- [ITR due dates after 2026: the new 31 August deadline explained](https://iodex99.github.io/tbc/insights/itr-due-dates-31-august-deadline/): Non-audit business and professional returns (ITR-3 and ITR-4) are now due on 31 August, a month after other individual returns. The full filing calendar.
+- [Reconcile before you file: AIS, Form 26AS, GSTR-2B and your books](https://iodex99.github.io/tbc/insights/reconcile-before-you-file-ais-26as-gstr-2b/): Tax notices are increasingly generated by automated data matching. How to reconcile AIS, Form 26AS and GSTR-2B with your books before you file.
+
+## More
+
+- [About the firm](https://iodex99.github.io/tbc/about/)
+- [How we work](https://iodex99.github.io/tbc/approach/)
+- [Compliance calendar](https://iodex99.github.io/tbc/compliance-calendar/)
+- [Contact](https://iodex99.github.io/tbc/contact/)
+
+---
+
+<!-- source: https://iodex99.github.io/tbc/about/ -->
+
+- [Home](https://iodex99.github.io/tbc/)
+- About
+
+About the firm
+
+# A partner-led chartered accountancy *practice*
+
+The Bassein Consultancy is a firm of Chartered Accountants providing audit and assurance, direct and indirect taxation, corporate compliance, accounting and advisory services.
+
+Every engagement is partner-led and governed by the ICAI Code of Ethics: independent in judgement, confidential by default and planned around statutory deadlines.
+
+We work with owner-managed businesses, start-ups, professionals, NRIs, trusts and growing companies.
+
+- Partner-led
+- ICAI-governed
+- Digital-first
+
+**Practice areas** — 8
+
+**Client groups** — 4
+
+**Sectors** — 12
+
+**Engagement models** — 4
+
+Purpose
+
+## Why we *exist*
+
+Vision
+
+To be the chartered accountants our clients turn to first, for every number that matters and every decision built on it.
+
+Mission
+
+To deliver audit, tax and advisory work with technical rigour, partner-level attention and on-time compliance, so that our clients stay compliant, informed and ready to grow.
+
+Grounded in the profession’s first principles: integrity, objectivity, professional competence, confidentiality and professional behaviour.
+
+Values
+
+## Six principles we *practise* by
+
+01
+
+### Integrity
+
+The right answer over the convenient one, in every opinion we sign.
+
+02
+
+### Independence
+
+Our conclusions follow the evidence, never the relationship.
+
+03
+
+### Confidentiality
+
+Your information stays protected, by professional duty and by design.
+
+04
+
+### Excellence
+
+Technical depth, continuous learning and a second review on every file.
+
+05
+
+### Timeliness
+
+Statutory deadlines are fixed. We plan backwards from every due date.
+
+06
+
+### Client care
+
+Plain-language advice and relationships that last for years.
+
+The profession’s watchword
+
+य एष सुप्तेषु जागर्ति
+
+ya esha supteshu jagarti
+
+> “One who stays awake while others sleep.”
+
+The motto of the Institute of Chartered Accountants of India, drawn from the Katha Upanishad. For us it describes the work itself: staying alert to every deadline, amendment and risk, so that our clients don’t have to.
+
+People
+
+## Partner-led, from first meeting to final *sign-off*
+
+NJ
+
+### CA Nitesh Jha
+
+Chartered Accountant
+
+Leads the firm’s engagements. A partner is involved from the first meeting to the final sign-off, and reviews every deliverable before it leaves the firm.
+
+The team
+
+- Chartered Accountants
+- Semi-qualified professionals and article assistants
+- Accounts, payroll and support staff
+
+**Associate network.** Company Secretaries, advocates and registered valuers we work alongside when an engagement needs them.
+
+Our commitments
+
+## What every client can *expect* from us
+
+01
+
+### Partner review
+
+Every deliverable is reviewed by a partner before it leaves the firm.
+
+02
+
+### One working day
+
+Every query acknowledged within one working day.
+
+03
+
+### A shared calendar
+
+A dated compliance calendar for your entities, with advance reminders.
+
+04
+
+### Written scope
+
+An engagement letter that fixes scope, timelines and responsibilities.
+
+05
+
+### Data protection
+
+Access-controlled document handling, aligned with the DPDP Act.
+
+06
+
+### Plain language
+
+Reports that say what was done, what it means and what comes next.
+
+---
+
+<!-- source: https://iodex99.github.io/tbc/approach/ -->
+
+- [Home](https://iodex99.github.io/tbc/)
+- Approach
+
+Approach
+
+# A six-step engagement *rhythm*
+
+The same sequence on every engagement, large or small: understand, diagnose, plan, execute, report and stay ahead.
+
+- One point of contact
+- One shared calendar
+- One partner accountable
+- 1 ## Understand A discovery meeting on your business, entities, people and current filings.
+- 2 ## Diagnose A compliance health-check: gaps, exposures and quick wins, in writing.
+- 3 ## Plan An engagement letter with scope, timelines, owners and a dated calendar.
+- 4 ## Execute Work done by a dedicated team, reviewed and signed off by a partner.
+- 5 ## Report Clear reporting: what was filed, what it means and what comes next.
+- 6 ## Stay ahead Reminders, law-change alerts and an annual review of your structure.
+
+Engagement models
+
+## Four engagement models, scoped to how you *operate*
+
+01
+
+### Compliance retainer
+
+Best for
+
+Businesses that want every filing handled, all year.
+
+Typically includes
+
+- Accounting and GST
+- TDS and payroll
+- Audit, ITR and ROC
+
+02
+
+### Project assignments
+
+Best for
+
+Defined pieces of work with a clear end-point.
+
+Typically includes
+
+- Audits, certifications
+- Valuation, due diligence
+- Entity restructuring
+
+03
+
+### Virtual CFO
+
+Best for
+
+Growing companies without a full-time finance head.
+
+Typically includes
+
+- Monthly MIS, board packs
+- Budgets and forecasts
+- Lender, investor reports
+
+04
+
+### Advisory on call
+
+Best for
+
+Owners who want advice before they decide.
+
+Typically includes
+
+- Tax-impact opinions
+- Deal structuring
+- Dispute strategy
+
+Digital-first
+
+## Built for India’s faceless, *real-time* tax system
+
+Tax administration is now data-driven. AIS cross-checks reported income, GSTR-2B drives input-tax credit, e-invoices reach the GST network in real time and assessments are conducted faceless. Our working model is built for that system.
+
+### Secure document exchange
+
+Access-controlled cloud folders instead of loose email attachments.
+
+### Reconcile before we file
+
+AIS, Form 26AS, GSTR-2B and your books matched before anything is submitted.
+
+### See your numbers monthly
+
+MIS and dashboards so decisions are made on current data, not last year’s.
+
+Platforms we work on
+
+- Income-tax e-filing & AIS
+- GST portal & e-invoice IRP
+- MCA V3
+- TRACES
+- EPFO & ESIC
+- RBI FIRMS (FEMA)
+- Tally Prime
+- Zoho Books
+- QuickBooks
+- Excel & Power BI
+- Google Workspace
+- Microsoft 365
+
+Product names are trademarks of their respective owners.
+
+Our commitments
+
+## What every client can *expect* from us
+
+01
+
+### Partner review
+
+Every deliverable is reviewed by a partner before it leaves the firm.
+
+02
+
+### One working day
+
+Every query acknowledged within one working day.
+
+03
+
+### A shared calendar
+
+A dated compliance calendar for your entities, with advance reminders.
+
+04
+
+### Written scope
+
+An engagement letter that fixes scope, timelines and responsibilities.
+
+05
+
+### Data protection
+
+Access-controlled document handling, aligned with the DPDP Act.
+
+06
+
+### Plain language
+
+Reports that say what was done, what it means and what comes next.
+
+---
+
+<!-- source: https://iodex99.github.io/tbc/services/ -->
+
+- [Home](https://iodex99.github.io/tbc/)
+- Services
+
+Services
+
+# Eight practice areas, one *accountable* team
+
+From the statutory audit to the board pack, the work is organised into eight practice areas and delivered by one team, with a partner accountable for each engagement.
+
+- [01 Audit & Assurance For companies, LLPs, firms, co-operatives, banks and trusts Statutory audits under the Companies Act, 2013, with CARO reporting Tax audits and audit-report filing Internal, concurrent and management audits Bank branch, stock and receivables audits + 3 more](https://iodex99.github.io/tbc/services/audit-assurance/)
+- [02 Direct Taxation For individuals, HUFs, firms, LLPs, companies and trusts Income-tax returns and year-round tax planning Advance-tax computation and payment schedules TDS / TCS compliance, returns and certificates Faceless assessments, scrutiny and notice responses + 3 more](https://iodex99.github.io/tbc/services/direct-taxation/)
+- [03 GST & Indirect Taxes For manufacturers, traders, service providers and exporters GST registration, amendments and cancellation Monthly and quarterly returns: GSTR-1, IFF and GSTR-3B Annual return and reconciliation: GSTR-9 and 9C Input-tax-credit reconciliation with GSTR-2B + 3 more](https://iodex99.github.io/tbc/services/gst-indirect-taxes/)
+- [04 Corporate & ROC Compliance For companies, LLPs, Section 8 entities and start-ups Company, LLP and partnership-firm incorporation Annual MCA filings: AOC-4, MGT-7, LLP Forms 8 and 11 Board and general-meeting documentation and registers Changes in capital, directors, objects and registered office + 3 more](https://iodex99.github.io/tbc/services/corporate-roc-compliance/)
+- [05 Accounting, MIS & Virtual CFO For growing businesses without a full in-house finance team Bookkeeping on Tally Prime, Zoho Books and QuickBooks Monthly closing, reconciliations and financial statements MIS packs and management dashboards Payroll with PF, ESI and professional-tax compliance + 3 more](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/)
+- [06 Advisory & Transactions For promoters, investors, lenders and family businesses Business and share valuation for tax, FEMA and commercial use Financial and tax due diligence Project reports and CMA data for bank finance Fund-raising support: cap tables, ESOPs and investor compliance + 3 more](https://iodex99.github.io/tbc/services/advisory-transactions/)
+- [07 FEMA, International & NRI For NRIs, foreign investors and Indian companies going global FDI reporting: FC-GPR, FC-TRS and the annual FLA return Overseas direct investment (ODI) compliance Foreign-remittance certification and compliance NRI returns, property sales, TDS refunds and repatriation + 3 more](https://iodex99.github.io/tbc/services/fema-international-nri/)
+- [08 Risk, Forensic & Governance For boards, promoters, audit committees and lenders Risk-based internal audit and control design SOPs, delegation-of-authority and policy manuals Fraud investigation and forensic accounting Labour Codes transition: payroll and wage-structure review + 3 more](https://iodex99.github.io/tbc/services/risk-forensic-governance/)
+
+Engagement models
+
+## Four engagement models, scoped to how you *operate*
+
+01
+
+### Compliance retainer
+
+Best for
+
+Businesses that want every filing handled, all year.
+
+Typically includes
+
+- Accounting and GST
+- TDS and payroll
+- Audit, ITR and ROC
+
+02
+
+### Project assignments
+
+Best for
+
+Defined pieces of work with a clear end-point.
+
+Typically includes
+
+- Audits, certifications
+- Valuation, due diligence
+- Entity restructuring
+
+03
+
+### Virtual CFO
+
+Best for
+
+Growing companies without a full-time finance head.
+
+Typically includes
+
+- Monthly MIS, board packs
+- Budgets and forecasts
+- Lender, investor reports
+
+04
+
+### Advisory on call
+
+Best for
+
+Owners who want advice before they decide.
+
+Typically includes
+
+- Tax-impact opinions
+- Deal structuring
+- Dispute strategy
+
+Who it is for
+
+## Focused support for four *client groups*
+
+[01 Start-ups & founders From the choice of entity to the first institutional round, with books an investor can rely on.](https://iodex99.github.io/tbc/who-we-serve/#start-ups-founders)[02 NRIs & global Indians Indian tax and FEMA obligations handled remotely, wherever you live.](https://iodex99.github.io/tbc/who-we-serve/#nris-global-indians)[03 NGOs, trusts & Section 8 Registrations, audits and donor reporting for organisations that answer to the public.](https://iodex99.github.io/tbc/who-we-serve/#ngos-trusts-section-8)[04 Families & HNIs One view of the household’s income, taxes and succession.](https://iodex99.github.io/tbc/who-we-serve/#families-hnis)
+
+---
+
+<!-- source: https://iodex99.github.io/tbc/services/audit-assurance/ -->
+
+- [Home](https://iodex99.github.io/tbc/)
+- [Services](https://iodex99.github.io/tbc/services/)
+- Audit & Assurance
+
+Practice area 01 of 08
+
+# Audit & Assurance
+
+An audit opinion is only as good as the evidence behind it. Ours are planned around risk, tested against source documents and signed by a partner who has read the file.
+
+For companies, LLPs, firms, co-operatives, banks and trusts
+
+Audit is where the firm’s first principles are most visible: independence in judgement, professional scepticism and conclusions that follow the evidence. We audit companies, LLPs, partnership firms, co-operative societies, bank branches and trusts, and we report in the form each statute requires.
+
+Every audit starts with an understanding of how your business earns, spends and records. From that we build a risk-based plan, agree a document list and timetable, and keep one point of contact through fieldwork, review and sign-off.
+
+## What we cover
+
+- Statutory audits under the Companies Act, 2013, with CARO reporting
+- Tax audits and audit-report filing
+- Internal, concurrent and management audits
+- Bank branch, stock and receivables audits
+- Limited reviews and certifications for lenders and regulators
+- Internal financial controls (IFC) testing
+- Ind AS / AS implementation and accounting-policy advice
+
+[Discuss this service](https://iodex99.github.io/tbc/contact/)
+
+How we work on it
+
+## The way the work is *done*
+
+01
+
+### Plan around risk
+
+We map revenue streams, related parties, estimates and system controls first, then decide where testing needs to go deep and where analytical review is enough.
+
+02
+
+### Ask once
+
+A single, dated requirements list is shared before fieldwork. Documents come through access-controlled folders, so nothing is requested twice or lost in email.
+
+03
+
+### Second review on every file
+
+Working papers are reviewed by a senior before they reach the partner. Open points are tracked in one list until each is closed or reported.
+
+04
+
+### Report in plain language
+
+Alongside the statutory report you receive a management letter: what we found, why it matters and what we suggest, ranked by priority.
+
+What you receive
+
+## Deliverables
+
+- Audit report in the statutory format, with CARO annexure where applicable
+- Tax-audit report uploaded within the due date
+- Management letter with control observations and recommendations
+- Certificates for lenders, regulators and tenders, issued with UDIN
+- A closing meeting with the people charged with governance
+
+When to call us
+
+## Typical triggers
+
+- You have incorporated a company and need to appoint a first auditor
+- Your turnover is approaching the tax-audit threshold
+- A lender has asked for a stock audit, limited review or certificate
+- The board wants an independent look at controls before a funding round
+- You are moving to Ind AS or changing a significant accounting policy
+
+Questions
+
+## Audit & Assurance: common *questions*
+
+**Which entities need a statutory audit?**
+
+Every company registered under the Companies Act, 2013 must have its financial statements audited each year, whatever its turnover. An LLP needs an audit once its turnover exceeds ₹40 lakh or its contribution exceeds ₹25 lakh. Trusts, societies and co-operatives are audited under the laws that govern them.
+
+**How is a tax audit different from a statutory audit?**
+
+A statutory audit gives shareholders an opinion on whether the financial statements show a true and fair view. A tax audit is required by income-tax law once turnover or receipts cross the prescribed limits, and it reports tax-relevant particulars in a prescribed form. Many businesses need both, and the two are planned together.
+
+**What is CARO?**
+
+The Companies (Auditor’s Report) Order, 2020 requires the auditor of specified companies to report on additional matters such as property records, inventory, loans, statutory dues, defaults and fraud. It is issued as an annexure to the main audit report.
+
+**Can our auditor also keep our books?**
+
+No. The Companies Act restricts a statutory auditor from providing accounting and book-keeping services to the company it audits. Where we act as statutory auditors, the books are kept by the client or by another firm; where we keep the books, the audit is done by someone else.
+
+Related insights
+
+## Further *reading*
+
+Income tax 3 min read
+
+### Income-tax Act, 2025: what changes from 1 April 2026, and what does not
+
+The Income-tax Act, 2025 replaces the 1961 Act from 1 April 2026 with 536 sections and a single tax year. What businesses and individuals need to re-map.
+
+11 December 2026
+
+GST 3 min read
+
+### GST 2.0: the 5%, 18% and 40% structure, and what businesses should re-check
+
+GST rates were rationalised from 22 September 2025 to two main slabs, 5% and 18%, with 40% for select goods. A checklist of masters, contracts and credits.
+
+11 December 2026
+
+GST 3 min read
+
+### GSTR-9 and GSTR-9C by 31 December: a year-end reconciliation checklist
+
+The GST annual return and reconciliation statement are due by 31 December. Who must file, what to reconcile first and how to deal with differences.
+
+11 December 2026
+
+Related services
+
+## Often engaged *together*
+
+[Next: Direct Taxation](https://iodex99.github.io/tbc/services/direct-taxation/)
+
+[02 Direct Taxation Returns, planning, TDS, assessments and appeals.](https://iodex99.github.io/tbc/services/direct-taxation/)[08 Risk, Forensic & Governance Controls, investigations, ESG and new-law readiness.](https://iodex99.github.io/tbc/services/risk-forensic-governance/)[05 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/)
+
+---
+
+<!-- source: https://iodex99.github.io/tbc/services/direct-taxation/ -->
+
+- [Home](https://iodex99.github.io/tbc/)
+- [Services](https://iodex99.github.io/tbc/services/)
+- Direct Taxation
+
+Practice area 02 of 08
+
+# Direct Taxation
+
+Income-tax work now runs on a new statute, a new filing calendar and a data-matched, faceless system. We handle the return, the plan behind it and the notice that may follow.
+
+For individuals, HUFs, firms, LLPs, companies and trusts
+
+From 1 April 2026 the Income-tax Act, 2025 replaces the 1961 Act: 536 sections instead of 819, and a single “tax year” in place of the previous year and assessment year. Rates did not need a new law, but every section reference, form and internal checklist has to be re-mapped.
+
+We prepare returns for individuals, HUFs, firms, LLPs, companies and trusts, plan advance tax through the year, run TDS and TCS compliance, and represent clients in faceless assessments and appeals. Before anything is filed, AIS, Form 26AS and the books are reconciled.
+
+## What we cover
+
+- Income-tax returns and year-round tax planning
+- Advance-tax computation and payment schedules
+- TDS / TCS compliance, returns and certificates
+- Faceless assessments, scrutiny and notice responses
+- Appeals before CIT(A) and representation at the ITAT
+- Transition mapping to the Income-tax Act, 2025
+- Capital-gains planning and treaty (DTAA) relief
+
+[Discuss this service](https://iodex99.github.io/tbc/contact/)
+
+How we work on it
+
+## The way the work is *done*
+
+01
+
+### Plan before the year ends
+
+Tax positions are reviewed before 31 March, while choices on investments, capital gains, remuneration and regime are still open.
+
+02
+
+### Reconcile before we file
+
+The Annual Information Statement, Form 26AS and TDS certificates are matched to your books and bank statements. Differences are resolved or explained in the working file before the return goes in.
+
+03
+
+### Instalments on the calendar
+
+Advance tax is computed ahead of 15 June, 15 September, 15 December and 15 March, with a short note on the assumptions used.
+
+04
+
+### Reply on record, on time
+
+Notices are logged with their due dates the day they arrive. Replies are drafted with supporting evidence and filed through the e-proceedings portal.
+
+What you receive
+
+## Deliverables
+
+- Filed return with computation, reconciliation and acknowledgement
+- Advance-tax working for each instalment
+- Quarterly TDS / TCS returns and certificates
+- Written replies to notices, with a tracker of open proceedings
+- A section-mapping note from the 1961 Act to the 2025 Act for your recurring transactions
+
+When to call us
+
+## Typical triggers
+
+- You have income from more than one source, or from more than one country
+- You sold property, shares or a business interest this year
+- A notice, intimation or mismatch has appeared on the e-filing portal
+- Your TDS returns show defaults or short deductions on TRACES
+- Your finance team needs its checklists re-mapped to the new Act
+
+Questions
+
+## Direct Taxation: common *questions*
+
+**What changes with the Income-tax Act, 2025?**
+
+The Act applies from 1 April 2026 and replaces the Income-tax Act, 1961. It has 536 sections instead of 819 and uses one “tax year” instead of the previous year and assessment year. The law was restructured and simplified rather than rewritten in substance, so the main practical task is re-mapping section numbers, forms and processes. Proceedings for earlier years continue under the 1961 Act.
+
+**When are income-tax returns due?**
+
+Under current law the indicative dates are 31 July for taxpayers without business income, 31 August for non-audit business and professional returns (new from 2026), 31 October for audit cases and 30 November for transfer-pricing cases. Dates can be extended by notification, so check the current year’s position.
+
+**What is a faceless assessment?**
+
+An assessment conducted entirely online, without the taxpayer meeting the assessing officer. Notices are issued and replies are filed through the e-proceedings section of the income-tax portal, and cases are allocated to assessment units electronically.
+
+**We have received a notice. What should we do first?**
+
+Note the section it is issued under and the due date, download the full notice from the portal, and do not reply in a hurry. Most notices arise from a mismatch between the return and third-party data, so the first step is a reconciliation. A reasoned reply with evidence, filed on time, resolves a large share of them.
+
+Related insights
+
+## Further *reading*
+
+Income tax 3 min read
+
+### Income-tax Act, 2025: what changes from 1 April 2026, and what does not
+
+The Income-tax Act, 2025 replaces the 1961 Act from 1 April 2026 with 536 sections and a single tax year. What businesses and individuals need to re-map.
+
+11 December 2026
+
+Income tax 2 min read
+
+### ITR due dates after 2026: the new 31 August deadline explained
+
+Non-audit business and professional returns (ITR-3 and ITR-4) are now due on 31 August, a month after other individual returns. The full filing calendar.
+
+11 December 2026
+
+Compliance 3 min read
+
+### Reconcile before you file: AIS, Form 26AS, GSTR-2B and your books
+
+Tax notices are increasingly generated by automated data matching. How to reconcile AIS, Form 26AS and GSTR-2B with your books before you file.
+
+11 December 2026
+
+Related services
+
+## Often engaged *together*
+
+[Next: GST & Indirect Taxes](https://iodex99.github.io/tbc/services/gst-indirect-taxes/)
+
+[03 GST & Indirect Taxes Returns, reconciliations, refunds and disputes.](https://iodex99.github.io/tbc/services/gst-indirect-taxes/)[07 FEMA, International & NRI Cross-border investment, remittances and NRI tax.](https://iodex99.github.io/tbc/services/fema-international-nri/)[01 Audit & Assurance Statutory, tax, internal and specialised audits.](https://iodex99.github.io/tbc/services/audit-assurance/)
+
+---
+
+<!-- source: https://iodex99.github.io/tbc/services/gst-indirect-taxes/ -->
+
+- [Home](https://iodex99.github.io/tbc/)
+- [Services](https://iodex99.github.io/tbc/services/)
+- GST & Indirect Taxes
+
+Practice area 03 of 08
+
+# GST & Indirect Taxes
+
+GST is a monthly discipline. Returns, input-tax credit and e-invoices have to agree with each other and with your books, every period.
+
+For manufacturers, traders, service providers and exporters
+
+GST 2.0 took effect on 22 September 2025 and rationalised rates to two main slabs, 5% and 18%, with 40% for select goods. Rate masters, price lists and contracts written before that date need a second look.
+
+We register businesses, file monthly and quarterly returns, reconcile input-tax credit with GSTR-2B, set up e-invoicing and e-way bills, pursue refunds and reply to notices. The aim is simple: what you file should match what your suppliers and customers file.
+
+## What we cover
+
+- GST registration, amendments and cancellation
+- Monthly and quarterly returns: GSTR-1, IFF and GSTR-3B
+- Annual return and reconciliation: GSTR-9 and 9C
+- Input-tax-credit reconciliation with GSTR-2B
+- E-invoicing and e-way bill set-up and reviews
+- Refunds for exports, inverted duty and excess cash
+- Notices, show-cause replies, appeals and GST audits
+
+[Discuss this service](https://iodex99.github.io/tbc/contact/)
+
+How we work on it
+
+## The way the work is *done*
+
+01
+
+### A fixed monthly rhythm
+
+Sales data is closed for GSTR-1 by the 11th and tax is settled in GSTR-3B by the 20th. Cut-off dates for your team are set a few days ahead of each.
+
+02
+
+### Credit matched to GSTR-2B
+
+Purchase registers are matched invoice by invoice with GSTR-2B. Missing invoices are followed up with suppliers before credit is claimed, not after a notice.
+
+03
+
+### Rates checked at source
+
+HSN and SAC codes, rate masters and exemption entries are reviewed against current notifications, with the GST 2.0 changes mapped for each product line.
+
+04
+
+### Refunds with a clean trail
+
+Refund applications are filed with reconciled statements and shipping or export documents in order, so deficiency memos are less likely.
+
+What you receive
+
+## Deliverables
+
+- Filed GSTR-1 / IFF and GSTR-3B with working papers
+- Monthly ITC reconciliation with a supplier follow-up list
+- GSTR-9 and GSTR-9C with a books-to-returns reconciliation
+- Refund applications and replies to deficiency memos
+- Drafted replies to notices and show-cause notices, and appeal papers
+
+When to call us
+
+## Typical triggers
+
+- Your turnover is crossing the registration or e-invoicing threshold
+- Input-tax credit in your books does not match GSTR-2B
+- Refunds are stuck or have been rejected
+- You have received a notice, DRC-01 or audit intimation
+- Your products or services were affected by the GST 2.0 rate changes
+
+Questions
+
+## GST & Indirect Taxes: common *questions*
+
+**What did GST 2.0 change?**
+
+From 22 September 2025 GST rates were rationalised to two main slabs, 5% and 18%, with a 40% rate for select goods. Businesses needed to update rate masters, price lists, invoices and contracts, and to review credit on stock held on the changeover date.
+
+**Why does GSTR-2B matter so much?**
+
+GSTR-2B is the auto-generated statement of input-tax credit based on what your suppliers have reported. Credit is available only for invoices that appear in it, so a monthly match between your purchase register and GSTR-2B is the main control over ITC.
+
+**Who has to file GSTR-9 and GSTR-9C?**
+
+GSTR-9 is the annual return for regular taxpayers and is due by 31 December after the financial year. Under notifications issued for recent years it has been optional up to ₹2 crore of aggregate turnover. GSTR-9C, a self-certified reconciliation statement, applies above ₹5 crore.
+
+**When does e-invoicing apply?**
+
+E-invoicing applies to registered persons whose aggregate turnover has exceeded ₹5 crore in any financial year from 2017-18 onwards, for business-to-business supplies and exports. Invoices are reported to an Invoice Registration Portal, which returns an IRN and a signed QR code.
+
+Related insights
+
+## Further *reading*
+
+GST 3 min read
+
+### GST 2.0: the 5%, 18% and 40% structure, and what businesses should re-check
+
+GST rates were rationalised from 22 September 2025 to two main slabs, 5% and 18%, with 40% for select goods. A checklist of masters, contracts and credits.
+
+11 December 2026
+
+GST 3 min read
+
+### GSTR-9 and GSTR-9C by 31 December: a year-end reconciliation checklist
+
+The GST annual return and reconciliation statement are due by 31 December. Who must file, what to reconcile first and how to deal with differences.
+
+11 December 2026
+
+Compliance 3 min read
+
+### Reconcile before you file: AIS, Form 26AS, GSTR-2B and your books
+
+Tax notices are increasingly generated by automated data matching. How to reconcile AIS, Form 26AS and GSTR-2B with your books before you file.
+
+11 December 2026
+
+Related services
+
+## Often engaged *together*
+
+[Next: Corporate & ROC Compliance](https://iodex99.github.io/tbc/services/corporate-roc-compliance/)
+
+[02 Direct Taxation Returns, planning, TDS, assessments and appeals.](https://iodex99.github.io/tbc/services/direct-taxation/)[05 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/)[04 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://iodex99.github.io/tbc/services/corporate-roc-compliance/)
+
+---
+
+<!-- source: https://iodex99.github.io/tbc/services/corporate-roc-compliance/ -->
+
+- [Home](https://iodex99.github.io/tbc/)
+- [Services](https://iodex99.github.io/tbc/services/)
+- Corporate & ROC Compliance
+
+Practice area 04 of 08
+
+# Corporate & ROC Compliance
+
+A company is a legal person with a filing calendar of its own. We set entities up correctly and keep their records, registers and MCA filings current.
+
+For companies, LLPs, Section 8 entities and start-ups
+
+Corporate compliance rarely fails on a difficult question. It fails on a missed date: an annual return filed late, a resolution that was never recorded, an allotment reported after the window closed. Late fees under the Companies Act accrue daily and are not capped for most forms.
+
+We incorporate companies, LLPs and partnership firms, maintain statutory registers and minutes, and file annual and event-based forms on MCA V3. Where an engagement needs a Company Secretary, advocate or registered valuer, we work alongside our associate network.
+
+## What we cover
+
+- Company, LLP and partnership-firm incorporation
+- Annual MCA filings: AOC-4, MGT-7, LLP Forms 8 and 11
+- Board and general-meeting documentation and registers
+- Changes in capital, directors, objects and registered office
+- Share allotments, transfers and capital restructuring
+- Conversions, strike-off and closure
+- Start-up India (DPIIT) and MSME (Udyam) registrations
+
+[Discuss this service](https://iodex99.github.io/tbc/contact/)
+
+How we work on it
+
+## The way the work is *done*
+
+01
+
+### Choose the entity deliberately
+
+Private company, LLP, partnership or one-person company: we compare tax, compliance cost, funding plans and exit options before anything is filed.
+
+02
+
+### One calendar per entity
+
+Each entity gets a dated list of annual and half-yearly filings, with AGM-linked dates recomputed if the meeting date moves.
+
+03
+
+### Records kept as you go
+
+Minutes, registers and resolutions are prepared when the event happens, so that a due diligence or a bank request does not turn into a reconstruction exercise.
+
+04
+
+### Events reported inside the window
+
+Allotments, director changes, charges and office shifts each have their own form and deadline. We track them from the board decision to the MCA acknowledgement.
+
+What you receive
+
+## Deliverables
+
+- Certificate of incorporation, PAN, TAN and first-compliance pack
+- Filed AOC-4, MGT-7 / MGT-7A, DPT-3 and MSME-1 with challans
+- LLP Form 11 and Form 8
+- Minutes, notices, resolutions and updated statutory registers
+- DPIIT recognition and Udyam registration certificates
+
+When to call us
+
+## Typical triggers
+
+- You are starting a business and choosing between a company and an LLP
+- A funding round, share transfer or ESOP grant is planned
+- Annual filings are overdue or a director’s DIN has been flagged
+- You want to convert, merge, or close an entity
+- An investor or lender has asked for your statutory records
+
+Questions
+
+## Corporate & ROC Compliance: common *questions*
+
+**What does a company have to file every year?**
+
+At a minimum: financial statements in AOC-4 within 30 days of the AGM, the annual return in MGT-7 or MGT-7A within 60 days of the AGM, DPT-3 for deposits and exempted loans by 30 June, and MSME-1 half-yearly where payments to micro and small enterprises are outstanding beyond 45 days. Directors also complete an annual KYC.
+
+**What does an LLP have to file every year?**
+
+The annual return in Form 11 by 30 May and the Statement of Account and Solvency in Form 8 by 30 October, along with its income-tax return. An audit is needed once turnover exceeds ₹40 lakh or contribution exceeds ₹25 lakh.
+
+**Company or LLP: which is better?**
+
+It depends on the plan. A private limited company suits businesses that expect to raise equity or issue ESOPs. An LLP has lighter compliance and no dividend layer, and often suits professional and family-run businesses. We compare both against your funding, tax and succession plans before recommending one.
+
+**What is DPIIT recognition?**
+
+Recognition as a start-up by the Department for Promotion of Industry and Internal Trade under the Start-up India scheme. It is the gateway to benefits such as eligibility to apply for the start-up tax holiday and simpler compliance in certain areas. Eligibility depends on the age, turnover and nature of the entity.
+
+Related insights
+
+## Further *reading*
+
+Start-ups 3 min read
+
+### Start-up compliance checklist: from incorporation to the first funding round
+
+What a private limited start-up must do in its first 30, 60 and 180 days, every year after, and when it raises money: company-law, tax and FEMA steps.
+
+11 December 2026
+
+Compliance 3 min read
+
+### The MSME 45-day payment rule and Form MSME-1: what buyers must track
+
+Delayed payments to micro and small enterprises can cost a buyer its tax deduction, attract compound interest and require half-yearly reporting in MSME-1.
+
+11 December 2026
+
+Related services
+
+## Often engaged *together*
+
+[Next: Accounting, MIS & Virtual CFO](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/)
+
+[06 Advisory & Transactions Valuation, due diligence, funding and restructuring.](https://iodex99.github.io/tbc/services/advisory-transactions/)[05 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/)[07 FEMA, International & NRI Cross-border investment, remittances and NRI tax.](https://iodex99.github.io/tbc/services/fema-international-nri/)
+
+---
+
+<!-- source: https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/ -->
+
+- [Home](https://iodex99.github.io/tbc/)
+- [Services](https://iodex99.github.io/tbc/services/)
+- Accounting, MIS & Virtual CFO
+
+Practice area 05 of 08
+
+# Accounting, MIS & Virtual CFO
+
+Clean books are the first line of defence in a data-matched tax system, and the starting point for every decision that follows.
+
+For growing businesses without a full in-house finance team
+
+Returns, GST filings, e-invoices and e-way bills now flow into connected government systems, and mismatches are flagged automatically. Books that are closed and reconciled every month are no longer a refinement. They are how notices are avoided.
+
+We keep books on Tally Prime, Zoho Books and QuickBooks, run payroll with PF, ESI and professional-tax compliance, and turn the numbers into a monthly MIS pack. For companies that need finance leadership without a full-time hire, we work as a Virtual CFO.
+
+## What we cover
+
+- Bookkeeping on Tally Prime, Zoho Books and QuickBooks
+- Monthly closing, reconciliations and financial statements
+- MIS packs and management dashboards
+- Payroll with PF, ESI and professional-tax compliance
+- Budgets, cash-flow forecasts and working-capital reviews
+- Virtual CFO: board packs, lender and investor reporting
+- Process and ERP set-up, with automation where it pays off
+
+[Discuss this service](https://iodex99.github.io/tbc/contact/)
+
+How we work on it
+
+## The way the work is *done*
+
+01
+
+### Close every month
+
+Bank, vendor, customer, GST and TDS ledgers are reconciled on a fixed closing calendar, so the year-end is a formality and not a rescue.
+
+02
+
+### One page that gets read
+
+The MIS pack leads with a one-page summary: revenue, margins, cash, receivables and the three things that changed. Detail sits behind it.
+
+03
+
+### Cash before profit
+
+A rolling cash-flow forecast shows tax, payroll and loan outflows against expected collections, weeks before they fall due.
+
+04
+
+### Automate what repeats
+
+Bank feeds, recurring invoices, approval workflows and payroll integrations are set up where the volume justifies them, and left alone where it does not.
+
+What you receive
+
+## Deliverables
+
+- Reconciled books and monthly financial statements
+- MIS pack and dashboard on an agreed date each month
+- Payroll register, payslips and PF / ESI / PT challans
+- Annual budget and rolling cash-flow forecast
+- Board, lender and investor reporting packs
+
+When to call us
+
+## Typical triggers
+
+- Your books are updated only at year-end or only for GST
+- You are making decisions on last year’s numbers
+- A lender or investor wants monthly reporting
+- Payroll structures need review after the Labour Codes
+- The business has outgrown spreadsheets but not yet a finance head
+
+Questions
+
+## Accounting, MIS & Virtual CFO: common *questions*
+
+**What does a Virtual CFO do?**
+
+A Virtual CFO provides part-time finance leadership: monthly MIS and board packs, budgets and forecasts, working-capital and banking discussions, investor and lender reporting, and oversight of the accounting and compliance team. It suits growing companies that need the judgement of a finance head without a full-time appointment.
+
+**Which accounting software do you work on?**
+
+Tally Prime, Zoho Books and QuickBooks for books, with Excel and Power BI for analysis and dashboards. We generally work on the system you already use and recommend a change only when the current set-up is holding the business back.
+
+**When are PF and ESI contributions due?**
+
+Provident fund and ESI contributions for a month are due by the 15th of the following month. Late deposits attract interest and damages, and delayed employee contributions can also affect income-tax deductions.
+
+**How often will we see our numbers?**
+
+Monthly, on a date agreed in the engagement letter. The pack includes a profit and loss statement, balance sheet, cash position, receivables and payables ageing, and a statutory-compliance status.
+
+Related insights
+
+## Further *reading*
+
+Compliance 3 min read
+
+### Reconcile before you file: AIS, Form 26AS, GSTR-2B and your books
+
+Tax notices are increasingly generated by automated data matching. How to reconcile AIS, Form 26AS and GSTR-2B with your books before you file.
+
+11 December 2026
+
+Compliance 3 min read
+
+### The MSME 45-day payment rule and Form MSME-1: what buyers must track
+
+Delayed payments to micro and small enterprises can cost a buyer its tax deduction, attract compound interest and require half-yearly reporting in MSME-1.
+
+11 December 2026
+
+Virtual CFO 3 min read
+
+### Virtual CFO: when a growing business needs one, and what to expect
+
+A Virtual CFO gives a growing company finance leadership without a full-time hire. The signs you need one and what the role covers month by month.
+
+11 December 2026
+
+Related services
+
+## Often engaged *together*
+
+[Next: Advisory & Transactions](https://iodex99.github.io/tbc/services/advisory-transactions/)
+
+[03 GST & Indirect Taxes Returns, reconciliations, refunds and disputes.](https://iodex99.github.io/tbc/services/gst-indirect-taxes/)[06 Advisory & Transactions Valuation, due diligence, funding and restructuring.](https://iodex99.github.io/tbc/services/advisory-transactions/)[08 Risk, Forensic & Governance Controls, investigations, ESG and new-law readiness.](https://iodex99.github.io/tbc/services/risk-forensic-governance/)
+
+---
+
+<!-- source: https://iodex99.github.io/tbc/services/advisory-transactions/ -->
+
+- [Home](https://iodex99.github.io/tbc/)
+- [Services](https://iodex99.github.io/tbc/services/)
+- Advisory & Transactions
+
+Practice area 06 of 08
+
+# Advisory & Transactions
+
+Transactions are decided on numbers that someone has tested. We value, diligence, structure and document, so that the decision is made with the facts in view.
+
+For promoters, investors, lenders and family businesses
+
+Raising money, buying a business, bringing in a partner or handing a company to the next generation each change who owns what, and each carries tax, company-law and FEMA consequences that are far easier to plan than to repair.
+
+We support promoters, investors, lenders and family businesses with valuations, financial and tax due diligence, bank-finance documentation, fund-raising compliance, group restructuring and succession planning, working with registered valuers, Company Secretaries and advocates where the engagement requires them.
+
+## What we cover
+
+- Business and share valuation for tax, FEMA and commercial use
+- Financial and tax due diligence
+- Project reports and CMA data for bank finance
+- Fund-raising support: cap tables, ESOPs and investor compliance
+- Mergers, demergers and group restructuring
+- Family-business succession and holding structures
+- SME IPO readiness and listing support
+
+[Discuss this service](https://iodex99.github.io/tbc/contact/)
+
+How we work on it
+
+## The way the work is *done*
+
+01
+
+### Start with the decision
+
+We ask what the report will be used for and who will rely on it. That fixes the valuation standard, the diligence scope and the level of detail.
+
+02
+
+### Test, do not restate
+
+Diligence traces reported numbers to bank statements, contracts, tax filings and statutory records, and quantifies what does not agree.
+
+03
+
+### Model the tax before the deal
+
+Alternative structures are compared for income-tax, GST, stamp-duty and FEMA cost before term sheets are signed.
+
+04
+
+### Carry it through to closing
+
+After the advice come the filings: allotment returns, FEMA reporting, register updates and tax disclosures, tracked to completion.
+
+What you receive
+
+## Deliverables
+
+- Valuation report stating purpose, method, assumptions and limitations
+- Due-diligence report with quantified findings and a red-flag summary
+- Project report and CMA data in the lender’s format
+- Cap table, ESOP workings and investor-compliance checklist
+- Restructuring or succession memo with a step plan and tax analysis
+
+When to call us
+
+## Typical triggers
+
+- You are issuing shares, granting ESOPs or admitting an investor
+- You are buying or selling a business or a significant stake
+- A bank has asked for a project report or CMA data
+- The family wants to separate ownership, management and succession
+- You are considering an SME listing in the next two or three years
+
+Questions
+
+## Advisory & Transactions: common *questions*
+
+**When is a valuation report required?**
+
+Commonly when a company issues or transfers shares, under the Companies Act, income-tax rules and FEMA pricing guidelines; for ESOP accounting and perquisite tax; for mergers and restructuring; and for commercial negotiations. The law that triggers the valuation decides who can sign it, for example a registered valuer, a merchant banker or a chartered accountant.
+
+**What does financial due diligence cover?**
+
+Quality of earnings, working capital, debt and debt-like items, contingent liabilities, related-party transactions, tax and statutory compliance, and the reliability of the accounting records. The scope is agreed with the investor or lender at the outset.
+
+**What is CMA data?**
+
+Credit Monitoring Arrangement data is the set of statements banks use to assess working-capital and term-loan proposals: operating statement, balance-sheet analysis, working-capital computation, maximum permissible bank finance and fund-flow, for past and projected years.
+
+**How early should succession planning start?**
+
+Well before it is needed. Wills, family arrangements, HUF and holding structures and shareholder agreements are simplest to put in place while the founders are active and the family agrees on the outline.
+
+Related insights
+
+## Further *reading*
+
+Start-ups 3 min read
+
+### Start-up compliance checklist: from incorporation to the first funding round
+
+What a private limited start-up must do in its first 30, 60 and 180 days, every year after, and when it raises money: company-law, tax and FEMA steps.
+
+11 December 2026
+
+Virtual CFO 3 min read
+
+### Virtual CFO: when a growing business needs one, and what to expect
+
+A Virtual CFO gives a growing company finance leadership without a full-time hire. The signs you need one and what the role covers month by month.
+
+11 December 2026
+
+Related services
+
+## Often engaged *together*
+
+[Next: FEMA, International & NRI](https://iodex99.github.io/tbc/services/fema-international-nri/)
+
+[04 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://iodex99.github.io/tbc/services/corporate-roc-compliance/)[07 FEMA, International & NRI Cross-border investment, remittances and NRI tax.](https://iodex99.github.io/tbc/services/fema-international-nri/)[05 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/)
+
+---
+
+<!-- source: https://iodex99.github.io/tbc/services/fema-international-nri/ -->
+
+- [Home](https://iodex99.github.io/tbc/)
+- [Services](https://iodex99.github.io/tbc/services/)
+- FEMA, International & NRI
+
+Practice area 07 of 08
+
+# FEMA, International & NRI
+
+Money that crosses a border is reported twice: once to the tax department and once under FEMA. We handle both sides, for people and for companies.
+
+For NRIs, foreign investors and Indian companies going global
+
+Cross-border work is deadline-driven and unforgiving of afterthoughts. Foreign investment has to be reported within fixed windows, remittances need the right certificate before the bank will act, and an NRI’s tax position turns on a day-count that is easy to get wrong.
+
+We advise NRIs, foreign investors and Indian companies with overseas plans on FEMA reporting, residential status, treaty relief, property transactions, repatriation and transfer pricing. Returns, refunds and notices for clients abroad are handled remotely, end to end.
+
+## What we cover
+
+- FDI reporting: FC-GPR, FC-TRS and the annual FLA return
+- Overseas direct investment (ODI) compliance
+- Foreign-remittance certification and compliance
+- NRI returns, property sales, TDS refunds and repatriation
+- Residential status and treaty (DTAA) relief
+- Transfer-pricing documentation and accountant’s reports
+- India-entry set-up for foreign companies
+
+[Discuss this service](https://iodex99.github.io/tbc/contact/)
+
+How we work on it
+
+## The way the work is *done*
+
+01
+
+### Settle residential status first
+
+Days of stay, income levels and treaty tie-breakers are worked out before any other advice, because everything else follows from the answer.
+
+02
+
+### Report inside the FEMA window
+
+Share allotments and transfers involving non-residents are reported through the RBI’s FIRMS portal within the prescribed time, with valuation and KYC documents ready beforehand.
+
+03
+
+### Plan the TDS before the sale
+
+Where an NRI is selling property, a lower-deduction certificate is applied for early so that tax is withheld on the gain and not on the full sale price.
+
+04
+
+### Work across time zones
+
+Documents are exchanged through secure folders, meetings are held online and filings are completed without the client needing to travel.
+
+What you receive
+
+## Deliverables
+
+- Filed FC-GPR, FC-TRS, FLA and ODI forms with acknowledgements
+- Forms 15CA and 15CB for foreign remittances
+- NRI return with computation, treaty workings and refund tracking
+- Lower-deduction certificate application and follow-up
+- Transfer-pricing documentation and the accountant’s report
+
+When to call us
+
+## Typical triggers
+
+- You have moved abroad, or returned to India, during the year
+- You are an NRI selling property or inheriting assets in India
+- Your company is receiving foreign investment or investing overseas
+- A bank has asked for Form 15CB before making a remittance
+- You have transactions with a group company outside India
+
+Questions
+
+## FEMA, International & NRI: common *questions*
+
+**When must foreign investment be reported?**
+
+An Indian company that allots shares to a non-resident reports it in Form FC-GPR within 30 days of allotment. A transfer of shares between a resident and a non-resident is reported in Form FC-TRS within 60 days. Companies with foreign investment also file the annual FLA return with the RBI by 15 July.
+
+**How is an NRI taxed in India?**
+
+A non-resident is taxed in India on income that is received or arises in India, such as rent, capital gains on Indian assets and interest on NRO accounts. Residential status is determined each year from the number of days spent in India, and a tax treaty may reduce the tax or allow a credit in the country of residence.
+
+**Why is so much TDS deducted when an NRI sells property?**
+
+The buyer must withhold tax at the rates in force on the amount paid to a non-resident seller. Unless the seller obtains a lower-deduction certificate from the tax department beforehand, tax is often withheld on the entire sale consideration and not just on the gain, and the excess comes back only as a refund.
+
+**How much can an NRI repatriate?**
+
+Under current rules, balances in an NRO account, including sale proceeds of assets, can be remitted abroad up to USD 1 million per financial year, subject to payment of taxes and documentation such as Forms 15CA and 15CB. NRE and FCNR balances are freely repatriable.
+
+Related insights
+
+## Further *reading*
+
+NRI & FEMA 3 min read
+
+### NRI selling property in India: TDS, capital gains and repatriation
+
+For non-residents selling property in India: how the buyer withholds tax, how a lower-deduction certificate reduces it, and how to send the money abroad.
+
+11 December 2026
+
+Related services
+
+## Often engaged *together*
+
+[Next: Risk, Forensic & Governance](https://iodex99.github.io/tbc/services/risk-forensic-governance/)
+
+[02 Direct Taxation Returns, planning, TDS, assessments and appeals.](https://iodex99.github.io/tbc/services/direct-taxation/)[06 Advisory & Transactions Valuation, due diligence, funding and restructuring.](https://iodex99.github.io/tbc/services/advisory-transactions/)[04 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://iodex99.github.io/tbc/services/corporate-roc-compliance/)
+
+---
+
+<!-- source: https://iodex99.github.io/tbc/services/risk-forensic-governance/ -->
+
+- [Home](https://iodex99.github.io/tbc/)
+- [Services](https://iodex99.github.io/tbc/services/)
+- Risk, Forensic & Governance
+
+Practice area 08 of 08
+
+# Risk, Forensic & Governance
+
+Controls are what stand between a business and its worst week. We design them, test them, and investigate when something has gone wrong.
+
+For boards, promoters, audit committees and lenders
+
+Three sets of rules arrived close together: four Labour Codes in force from 21 November 2025, data-protection rules notified in November 2025 with full obligations from 13 May 2027, and widening expectations on ESG reporting. Each one reaches into payroll, finance and HR data.
+
+We run risk-based internal audits, write SOPs and delegation-of-authority matrices, investigate suspected fraud, and help finance and HR teams get ready for new law. Boards and audit committees receive reporting they can act on.
+
+## What we cover
+
+- Risk-based internal audit and control design
+- SOPs, delegation-of-authority and policy manuals
+- Fraud investigation and forensic accounting
+- Labour Codes transition: payroll and wage-structure review
+- DPDP Act readiness for finance and HR data
+- ESG and BRSR reporting support
+- Board and audit-committee reporting packs
+
+[Discuss this service](https://iodex99.github.io/tbc/contact/)
+
+How we work on it
+
+## The way the work is *done*
+
+01
+
+### Rank the risks
+
+An annual plan is built from a risk assessment of each process, so that audit time goes where a failure would cost the most.
+
+02
+
+### Follow the transaction
+
+Testing walks through real transactions from request to payment, and compares what the SOP says with what the system allows.
+
+03
+
+### Evidence that holds up
+
+Investigations preserve documents and data, record interviews and separate fact from inference, so that findings can be relied on by a board, an insurer or a court.
+
+04
+
+### Readiness as a dated plan
+
+For new laws we produce a gap list with owners and dates: what changes in payroll, which data needs notices or consent, and which contracts need amendment.
+
+What you receive
+
+## Deliverables
+
+- Risk register and annual internal-audit plan
+- Internal-audit reports with rated findings and agreed actions
+- SOPs, policy manuals and a delegation-of-authority matrix
+- Investigation report with supporting evidence
+- Labour Codes and DPDP gap assessments with action plans
+
+When to call us
+
+## Typical triggers
+
+- The business has grown faster than its controls
+- Stock, cash or vendor payments show unexplained differences
+- A whistle-blower complaint or suspected fraud needs independent review
+- Salary structures have not been reviewed since the Labour Codes took effect
+- You hold employee, customer or vendor personal data and have no DPDP plan
+
+Questions
+
+## Risk, Forensic & Governance: common *questions*
+
+**Which companies need an internal audit?**
+
+The Companies Act requires an internal auditor for listed companies and for unlisted public and private companies above prescribed thresholds of turnover, borrowings, paid-up capital or deposits. Many companies below those limits commission one voluntarily, because lenders, investors and audit committees expect it.
+
+**How do the Labour Codes affect payroll?**
+
+The four codes took effect on 21 November 2025. The most significant payroll change is a common definition of wages: where excluded allowances exceed half of total remuneration, the excess is treated as wages. That can increase the base for provident fund, gratuity and other benefits, so salary structures need review.
+
+**Why does the DPDP Act concern the finance team?**
+
+Finance and HR hold large volumes of personal data: payroll records, bank details, identity documents, vendor and customer KYC. The Digital Personal Data Protection Act and its rules require notice, a lawful basis, security safeguards, retention limits and breach reporting for such data. All obligations and penalties apply from 13 May 2027.
+
+**What is BRSR?**
+
+Business Responsibility and Sustainability Reporting is SEBI’s ESG disclosure framework, mandatory for the largest listed companies by market capitalisation. Its value-chain disclosures increasingly reach unlisted suppliers and customers of those companies.
+
+Related insights
+
+## Further *reading*
+
+Payroll & labour law 2 min read
+
+### Labour Codes and your payroll: why salary structures need a second look
+
+India's four Labour Codes took effect on 21 November 2025. The common definition of wages can raise PF, gratuity and leave costs. How to review salary structures.
+
+11 December 2026
+
+Data protection 2 min read
+
+### DPDP Act readiness for finance and HR teams: a plan to 13 May 2027
+
+India's data-protection rules were notified in November 2025; all obligations and penalties apply from 13 May 2027. What finance and HR teams should do now.
+
+11 December 2026
+
+Related services
+
+## Often engaged *together*
+
+[Next: Audit & Assurance](https://iodex99.github.io/tbc/services/audit-assurance/)
+
+[01 Audit & Assurance Statutory, tax, internal and specialised audits.](https://iodex99.github.io/tbc/services/audit-assurance/)[05 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/)[04 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://iodex99.github.io/tbc/services/corporate-roc-compliance/)
+
+---
+
+<!-- source: https://iodex99.github.io/tbc/who-we-serve/ -->
+
+- [Home](https://iodex99.github.io/tbc/)
+- Who we serve
+
+Who we serve
+
+# Focused support for four *client groups*
+
+We work with owner-managed businesses, start-ups, professionals, NRIs, trusts and growing companies. Four groups have needs distinct enough to deserve their own playbook.
+
+- Start-ups & founders
+- NRIs & global Indians
+- NGOs, trusts & Section 8
+- Families & HNIs
+
+01
+
+## Start-ups & founders
+
+From the choice of entity to the first institutional round, with books an investor can rely on.
+
+Founders are asked for the same things at every stage: a clean cap table, filings that are up to date, and numbers that reconcile. We set those up early, so that a term sheet is followed by a short diligence and not a long clean-up.
+
+- Entity choice and incorporation
+- Start-up India recognition and tax-benefit eligibility
+- Cap tables, ESOPs and fund-raising compliance
+- Investor-ready books, MIS and due-diligence prep
+
+Relevant services
+
+- [Corporate & ROC Compliance](https://iodex99.github.io/tbc/services/corporate-roc-compliance/)
+- [Accounting, MIS & Virtual CFO](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/)
+- [Advisory & Transactions](https://iodex99.github.io/tbc/services/advisory-transactions/)
+
+[Read: Start-up compliance checklist: from incorporation to the first funding round](https://iodex99.github.io/tbc/insights/start-up-compliance-checklist-incorporation-to-funding/)
+
+02
+
+## NRIs & global Indians
+
+Indian tax and FEMA obligations handled remotely, wherever you live.
+
+An NRI’s obligations in India depend on a day-count, a treaty and the kind of account the money sits in. We work out the position before a sale or remittance, obtain the certificates that reduce withholding, and see refunds through to credit.
+
+- Residential status and treaty relief
+- Property sales, capital gains and lower-TDS certificates
+- Repatriation and NRE / NRO compliance
+- Returns, refunds and notices, handled remotely
+
+Relevant services
+
+- [FEMA, International & NRI](https://iodex99.github.io/tbc/services/fema-international-nri/)
+- [Direct Taxation](https://iodex99.github.io/tbc/services/direct-taxation/)
+
+[Read: NRI selling property in India: TDS, capital gains and repatriation](https://iodex99.github.io/tbc/insights/nri-selling-property-in-india-tds-capital-gains-repatriation/)
+
+03
+
+## NGOs, trusts & Section 8
+
+Registrations, audits and donor reporting for organisations that answer to the public.
+
+Non-profits carry more reporting than most businesses of their size: exemption conditions, application-of-income rules, CSR and FCRA returns and donor-specific utilisation statements. We keep the registrations alive and the reporting consistent across all of them.
+
+- Tax-exemption registrations and renewals
+- CSR-1 registration and CSR reporting
+- FCRA registration and annual returns
+- Trust audits, utilisation and donor reporting
+
+Relevant services
+
+- [Audit & Assurance](https://iodex99.github.io/tbc/services/audit-assurance/)
+- [Direct Taxation](https://iodex99.github.io/tbc/services/direct-taxation/)
+- [Corporate & ROC Compliance](https://iodex99.github.io/tbc/services/corporate-roc-compliance/)
+
+04
+
+## Families & HNIs
+
+One view of the household’s income, taxes and succession.
+
+Family finances span salaries, businesses, property, listed and unlisted investments and, often, more than one country. We plan across the household rather than return by return, track advance tax through the year and keep succession documents in step with the assets.
+
+- Household tax planning across all income
+- Capital-gains and investment-income reporting
+- Succession, HUF and family-holding structures
+- Advance-tax tracking and notice management
+
+Relevant services
+
+- [Direct Taxation](https://iodex99.github.io/tbc/services/direct-taxation/)
+- [Advisory & Transactions](https://iodex99.github.io/tbc/services/advisory-transactions/)
+- [FEMA, International & NRI](https://iodex99.github.io/tbc/services/fema-international-nri/)
+
+[Read: Advance tax in four instalments: 15%, 45%, 75% and 100%](https://iodex99.github.io/tbc/insights/advance-tax-instalments-15-45-75-100/)
+
+Industries
+
+## Sector knowledge that *shortens* every conversation
+
+[All twelve sectors](https://iodex99.github.io/tbc/industries/)
+
+- **Manufacturing & exports** Inventory, costing, export refunds
+- **Real estate & construction** Project accounting, GST on works contracts
+- **Start-ups & technology** Funding compliance, ESOPs, SaaS revenue
+- **Healthcare & pharma** Clinic and hospital accounts, GST exemptions
+- **Retail & D2C brands** Marketplace reconciliations, TCS credits
+- **Hospitality & food** Outlet-level MIS, GST rate mapping
+- **Education & coaching** Fee accounting, multi-branch MIS
+- **Logistics & trading** E-way bills, working capital, credit control
+- **Media & creative** Royalties, withholding tax, cross-border fees
+- **Banks, NBFCs & co-operatives** Statutory, concurrent and branch audits
+- **Professionals & consultants** Presumptive tax, advance tax, books
+- **Non-profits & institutions** Exemptions, CSR and FCRA
+
+---
+
+<!-- source: https://iodex99.github.io/tbc/industries/ -->
+
+- [Home](https://iodex99.github.io/tbc/)
+- Industries
+
+Industries
+
+# Sector knowledge that *shortens* every conversation
+
+Twelve sectors where we already know the accounting questions, the GST positions and the reports your lenders and regulators expect.
+
+01
+
+## Manufacturing & exports
+
+Inventory, costing, export refunds
+
+Stock records and costing that support both the audit and the GST refund claim, with export documentation reconciled to shipping bills.
+
+02
+
+## Real estate & construction
+
+Project accounting, GST on works contracts
+
+Project-wise revenue recognition, GST on works contracts and joint developments, and RERA-linked account certifications.
+
+03
+
+## Start-ups & technology
+
+Funding compliance, ESOPs, SaaS revenue
+
+Subscription revenue and deferred income, ESOP accounting and perquisite tax, and FEMA reporting for foreign investors.
+
+04
+
+## Healthcare & pharma
+
+Clinic and hospital accounts, GST exemptions
+
+Separating exempt healthcare services from taxable supplies, pharmacy stock controls and doctor-payout TDS.
+
+05
+
+## Retail & D2C brands
+
+Marketplace reconciliations, TCS credits
+
+Matching marketplace settlement reports to sales, commission and returns, and claiming TCS and TDS credits withheld by operators.
+
+06
+
+## Hospitality & food
+
+Outlet-level MIS, GST rate mapping
+
+Outlet-wise profitability, food-cost tracking and correct GST rates across dine-in, delivery and accommodation.
+
+07
+
+## Education & coaching
+
+Fee accounting, multi-branch MIS
+
+Fee receivables and advance fees by batch, branch-wise MIS and the line between exempt education and taxable coaching.
+
+08
+
+## Logistics & trading
+
+E-way bills, working capital, credit control
+
+E-way bill and e-invoice discipline, debtor ageing and credit limits, and working-capital data for bankers.
+
+09
+
+## Media & creative
+
+Royalties, withholding tax, cross-border fees
+
+Royalty and licence income, withholding tax on payments to artists and non-residents, and Form 15CA/15CB for foreign fees.
+
+10
+
+## Banks, NBFCs & co-operatives
+
+Statutory, concurrent and branch audits
+
+Branch and concurrent audits, income recognition and asset classification checks, and regulatory returns.
+
+11
+
+## Professionals & consultants
+
+Presumptive tax, advance tax, books
+
+Choosing between presumptive and regular taxation, advance-tax instalments, GST on professional fees and simple, usable books.
+
+12
+
+## Non-profits & institutions
+
+Exemptions, CSR and FCRA
+
+Exemption registrations, application-of-income tracking, CSR utilisation certificates and FCRA returns.
+
+Services
+
+## The same eight practice areas, applied to your *sector*
+
+[All services](https://iodex99.github.io/tbc/services/)
+
+[01 Audit & Assurance Statutory, tax, internal and specialised audits.](https://iodex99.github.io/tbc/services/audit-assurance/)[02 Direct Taxation Returns, planning, TDS, assessments and appeals.](https://iodex99.github.io/tbc/services/direct-taxation/)[03 GST & Indirect Taxes Returns, reconciliations, refunds and disputes.](https://iodex99.github.io/tbc/services/gst-indirect-taxes/)[04 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://iodex99.github.io/tbc/services/corporate-roc-compliance/)[05 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/)[06 Advisory & Transactions Valuation, due diligence, funding and restructuring.](https://iodex99.github.io/tbc/services/advisory-transactions/)[07 FEMA, International & NRI Cross-border investment, remittances and NRI tax.](https://iodex99.github.io/tbc/services/fema-international-nri/)[08 Risk, Forensic & Governance Controls, investigations, ESG and new-law readiness.](https://iodex99.github.io/tbc/services/risk-forensic-governance/)
+
+---
+
+<!-- source: https://iodex99.github.io/tbc/compliance-calendar/ -->
+
+# Compliance calendar: your statutory year at a glance
+
+Indicative due dates for regular filers in India under current law, in financial-year order (April to March). An iCalendar file is available at [/compliance-calendar.ics](https://iodex99.github.io/tbc/compliance-calendar.ics).
+
+## Every month
+
+| Date | Filing | Category |
+| --- | --- | --- |
+| 7th | TDS / TCS deposit — Tax deducted or collected in the previous month. | TDS / TCS |
+| 11th | GSTR-1 — Statement of outward supplies for monthly filers. | GST |
+| 15th | PF & ESI — Provident fund and ESI contributions for the previous month. | Payroll |
+| 20th | GSTR-3B — Summary return and tax payment for monthly filers. | GST |
+
+## Month by month
+
+| Month | Date | Filing | Category |
+| --- | --- | --- | --- |
+| April | 30 | TDS deposit for March | TDS / TCS |
+| April | 30 | MSME-1 (Oct–Mar) | MCA / ROC |
+| May | 30 | LLP annual return (Form 11) | MCA / ROC |
+| May | 31 | Q4 TDS returns | TDS / TCS |
+| June | 15 | Advance tax — 15% | Income tax |
+| June | 30 | DPT-3 (company deposits) | MCA / ROC |
+| July | 31 | ITR — no business income | Income tax |
+| July | 31 | Q1 TDS returns | TDS / TCS |
+| August | 31 | ITR — non-audit business & professionals (New from 2026) | Income tax |
+| September | 15 | Advance tax — 45% | Income tax |
+| September | 30 | Tax-audit report | Income tax |
+| September | 30 | AGM (companies) | MCA / ROC |
+| October | 30 | LLP Form 8 · AOC-4* | MCA / ROC |
+| October | 31 | ITR — audit cases | Income tax |
+| October | 31 | Q2 TDS returns | TDS / TCS |
+| October | 31 | MSME-1 (Apr–Sep) | MCA / ROC |
+| November | 29 | MGT-7 annual return* | MCA / ROC |
+| November | 30 | ITR — transfer-pricing cases | Income tax |
+| December | 15 | Advance tax — 75% | Income tax |
+| December | 31 | GSTR-9 / 9C annual return | GST |
+| December | 31 | Belated ITR | Income tax |
+| January | 31 | Q3 TDS returns | TDS / TCS |
+| February | 1 | Union Budget — review the changes | Other |
+| March | 15 | Advance tax — 100% | Income tax |
+| March | 31 | Revised ITR · year-end planning | Income tax |
+
+Indicative due dates for regular filers under current law; dates can be extended by notification (for FY 2025-26 the CBDT moved the tax-audit report to 21 Oct 2026 and audit-case ITRs to 21 Nov 2026). *AGM-linked, assuming an AGM on 30 September.
+
+Related: [ITR due dates](https://iodex99.github.io/tbc/insights/itr-due-dates-31-august-deadline/) · [Advance tax](https://iodex99.github.io/tbc/insights/advance-tax-instalments-15-45-75-100/) · [GSTR-9 and 9C](https://iodex99.github.io/tbc/insights/gstr-9-9c-year-end-reconciliation-checklist/)
+
+---
+
+<!-- source: https://iodex99.github.io/tbc/regulatory-tracker/ -->
+
+- [Home](https://iodex99.github.io/tbc/)
+- Regulatory tracker
+
+Regulatory tracker
+
+# India’s compliance rulebook has been *rewritten* since 2025
+
+GST 2.0, four Labour Codes, data-protection rules, a new Income-tax Act and a new filing calendar, all within twenty months. Here is each change, with what to do about it.
+
+- 22 Sep 2025 ## GST 2.0 Rates rationalised to two main slabs, 5% and 18%, with 40% for select goods. What to do Review HSN and SAC rate masters against current notifications
+- Update price lists and check tax clauses in long-term contracts
+- Quantify credit accumulated where output rates fell
+
+[Read: GST 2.0: the 5%, 18% and 40% structure, and what businesses should re-check](https://iodex99.github.io/tbc/insights/gst-2-0-rate-changes-what-to-recheck/)
+
+- 21 Nov 2025 ## Labour Codes Four codes in force: wages, social security, industrial relations and OSH. What to do Run the 50% wages test across every salary grade
+- Re-value gratuity and leave provisions on the new wage base
+- Update appointment letters, HR policies and payroll software
+
+[Read: Labour Codes and your payroll: why salary structures need a second look](https://iodex99.github.io/tbc/insights/labour-codes-payroll-wage-structure/)
+
+- Nov 2025 ## DPDP Rules Data-protection rules notified, starting an 18-month runway to full compliance. What to do Build an inventory of personal data held by finance and HR
+- Draft privacy notices for employees, candidates and vendors
+- Add data-protection clauses to processor contracts
+
+[Read: DPDP Act readiness for finance and HR teams: a plan to 13 May 2027](https://iodex99.github.io/tbc/insights/dpdp-act-readiness-finance-hr/)
+
+- 1 Apr 2026 ## Income-tax Act, 2025 Replaces the 1961 Act: 536 sections instead of 819; “tax year” replaces PY/AY. What to do Re-map section references in templates, contracts and checklists
+- Update TDS masters and accounting software
+- Track open proceedings under the 1961 Act separately
+
+[Read: Income-tax Act, 2025: what changes from 1 April 2026, and what does not](https://iodex99.github.io/tbc/insights/income-tax-act-2025-what-changes/)
+
+- 31 Aug 2026 ## New ITR due date Non-audit business and professional returns (ITR-3/4) now due 31 August. What to do Close books by April and reconcile AIS and Form 26AS in June
+- File business returns in July; keep August as a buffer
+- Plan cash for the 15 June advance-tax instalment
+
+[Read: ITR due dates after 2026: the new 31 August deadline explained](https://iodex99.github.io/tbc/insights/itr-due-dates-31-august-deadline/)
+
+- 13 May 2027 Upcoming ## DPDP in full force All obligations and penalties under the Data Protection Act apply. What to do Set retention periods and run the first deletion cycle
+- Test the breach-response process
+- Confirm security safeguards with every vendor that holds your data
+
+[Read: DPDP Act readiness for finance and HR teams: a plan to 13 May 2027](https://iodex99.github.io/tbc/insights/dpdp-act-readiness-finance-hr/)
+
+What it means for you
+
+Re-mapped tax sections, restructured salary components, new data-handling duties and a new filing calendar. We track each change and turn it into a dated action list for your business.
+
+Scale
+
+## Compliance now runs at *national* scale
+
+ITR filings
+
+7.8 +
+
+crore income-tax returns filed for AY 2026-27
+
+Income Tax Dept, as of 31 Aug 2026
+
+GST taxpayers
+
+1.67
+
+crore active GST taxpayers
+
+GSTN, as of 30 June 2026
+
+GST payments
+
+₹ 23.3
+
+lakh crore in GST payments recorded
+
+GSTN, FY 2025-26
+
+E-way bills
+
+155 +
+
+crore e-way bills generated
+
+GSTN, FY 2025-26
+
+Why it matters
+
+Returns, GST filings, e-invoices and e-way bills flow into connected government systems. Mismatches are flagged automatically, and notices follow.
+
+Reconciled books are the first line of defence.
+
+**Sources and notes**
+
+**ITR filings, AY 2026-27** — Income Tax Department via Telangana Today, 1 Sep 2026
+
+**GST taxpayers, payments, e-way bills** — GSTN “Nine Years of GST” report, summarised by A2Z Taxcorp, 20 Aug 2026
+
+**Income-tax Act, 2025** — Outlook Money, “Centre notifies Income Tax Act 2025: key takeaways”
+
+**ITR due dates, AY 2026-27** — India Policy Hub, 4 Jun 2026
+
+**CBDT extension, FY 2025-26** — CBDT press release via StaffNews, Sep 2026
+
+**Labour Codes** — King Stubb & Kasiva, “All four labour codes enforced from 21 November 2025”
+
+**DPDP timelines** — Uniqus, “Digital Personal Data Protection Act timelines”, 21 Nov 2025
+
+**GST 2.0 rates** — Taxaj, “GST 2.0 new slabs (5%, 18% & 40%) effective 22 September 2025”
+
+**ICAI motto** — ICAI; CAclubindia expert answers
+
+Regulatory dates and figures are as published at the time of writing (October 2026). Verify against the latest notifications before relying on them.
+
+---
+
+<!-- source: https://iodex99.github.io/tbc/insights/income-tax-act-2025-what-changes/ -->
+
+# Income-tax Act, 2025: what changes from 1 April 2026, and what does not
+
+> The Income-tax Act, 2025 replaces the 1961 Act from 1 April 2026 with 536 sections and a single tax year. What businesses and individuals need to re-map.
+
+Published 11 December 2026 · 3 min read · Category: Income tax · By The Bassein Consultancy, Chartered Accountants
+
+The Income-tax Act, 2025 came into force on 1 April 2026. It replaces the Income-tax Act, 1961, which had governed direct tax in India for more than six decades. The new Act is shorter, flatter and easier to read: **536 sections instead of 819**, with tables and formulae where the old law used long provisos and explanations.
+
+It is a restructuring of the law, not a new tax policy. That distinction decides what you need to do about it.
+
+## What has changed
+
+**One "tax year".** The 1961 Act taxed the income of a *previous year* in the following *assessment year*, and most people needed both terms explained to them more than once. The 2025 Act uses a single concept: the **tax year**, the twelve months from 1 April to 31 March in which the income is earned.
+
+**New section numbers throughout.** Every familiar reference has moved. Sections that finance teams, payroll software and contracts have quoted for years now sit at different numbers, often consolidated with related provisions. TDS provisions that were spread over dozens of sections, for example, are now largely set out in tables.
+
+**Simpler drafting.** Provisos and explanations have been folded into the main text or converted into tables. The law is easier to navigate, but anyone relying on memory of the old structure will need to re-learn where things are.
+
+**New rules and forms.** A new Act needs new rules, forms and utilities. Form numbers and formats for returns, audit reports and certificates are being re-issued under the new framework.
+
+## What has not changed
+
+- **Rates and slabs** are set by the annual Finance Act, as before. The new Act did not by itself raise or lower anyone's tax.
+- **The broad scheme** of residence, heads of income, deductions, TDS, advance tax and assessment continues.
+- **Earlier years stay under the old law.** Returns, assessments, appeals and penalties for periods before 1 April 2026 continue under the 1961 Act. In practice, both Acts will be in daily use for several years.
+
+> **Key point:** Returns filed during 2026 related to income of FY 2025-26 and were governed by the 1961 Act. The first tax year under the new Act is 2026-27.
+
+## A re-mapping checklist
+
+1. **Section references.** List every place a section number appears: invoice footers, TDS declarations, vendor contracts, loan agreements, board resolutions, policies and letter templates. Update them to the 2025 Act for transactions from 1 April 2026.
+2. **Accounting and payroll software.** Confirm that your software vendor has released the mapping for TDS sections, challan codes and return formats, and that the update has been applied.
+3. **TDS and TCS masters.** Re-check the nature-of-payment codes attached to each vendor and expense head. A consolidation of sections is a good moment to correct old misclassifications.
+4. **Checklists and working papers.** Tax-audit checklists, year-end closing lists and internal controls that quote the 1961 Act need a second column.
+5. **Open proceedings.** Keep a separate tracker for assessments, appeals and rectifications under the old Act. Their time limits and procedures have not changed.
+6. **People.** Brief the finance and HR teams. Most errors in a transition year come from someone quoting the right section of the wrong Act.
+
+## Common questions
+
+**Do I need to do anything if I am a salaried individual?** Very little. Your employer's payroll will use the new references, and return forms will reflect the tax year. Check your Annual Information Statement before filing, as before.
+
+**Will my carried-forward losses and credits survive?** The new Act contains savings provisions for rights and liabilities that arose under the old one. Carry-forwards should be traced to the corresponding new provision and documented.
+
+**Has the tax-audit requirement changed?** The requirement continues under the new Act, in re-numbered provisions and re-issued forms. Thresholds are set by the law as amended from time to time, so confirm the limits for the year in question.
+
+## How we help
+
+We prepare a **section-mapping note** for each client's recurring transactions, update TDS masters and templates, and keep proceedings under both Acts on one tracker. See [Direct Taxation](https://iodex99.github.io/tbc/services/direct-taxation/) or the [compliance calendar](https://iodex99.github.io/tbc/compliance-calendar/) for the dates that follow from the new law.
+
+---
+
+*This article is general information as of 11 December 2026, not professional advice. Tax and regulatory positions depend on facts and change by notification. Verify against the latest law before acting.*
+
+---
+
+<!-- source: https://iodex99.github.io/tbc/insights/gst-2-0-rate-changes-what-to-recheck/ -->
+
+# GST 2.0: the 5%, 18% and 40% structure, and what businesses should re-check
+
+> GST rates were rationalised from 22 September 2025 to two main slabs, 5% and 18%, with 40% for select goods. A checklist of masters, contracts and credits.
+
+Published 11 December 2026 · 3 min read · Category: GST · By The Bassein Consultancy, Chartered Accountants
+
+On 22 September 2025 the GST rate structure was rationalised to **two main slabs, 5% and 18%, with a 40% rate for select goods**. The change, widely called GST 2.0, removed the old 12% and 28% slabs for most items and moved goods and services into the remaining rates.
+
+More than a year on, the rates themselves are well understood. What still causes trouble is everything around the rate: masters that were updated in a hurry, contracts that were not, and credit that no longer matches the tax charged on sales.
+
+## Seven things worth re-checking
+
+### 1. HSN and SAC rate masters
+
+Rate changes are applied by HSN or SAC code, and many businesses carry codes that were assigned years ago by whoever set up the item. Review the code for each product or service line against the current rate notifications. A wrong code that happened to carry the right rate before September 2025 may not do so now.
+
+### 2. Invoices around the changeover date
+
+For supplies that straddled 22 September 2025, the applicable rate depends on the time of supply: the dates of the invoice, the payment and the supply itself. Test a sample of invoices and advances from the weeks either side of the change, and correct any that were charged at the wrong rate through credit or debit notes.
+
+### 3. Price lists and contracts
+
+Check whether long-term contracts are priced inclusive or exclusive of GST, and whether they contain a tax-variation clause. Where the rate fell and the price was inclusive, customers may expect the benefit to be passed on. Where it rose, you may be absorbing the difference.
+
+### 4. Input-tax credit and inverted duty
+
+When the rate on your output falls but the rate on your inputs does not, credit accumulates. Identify product lines where input tax now exceeds output tax, and consider whether a refund under the inverted-duty provisions is available or whether procurement needs to change.
+
+### 5. Stock held on the changeover date
+
+Stock bought at one rate and sold at another is not an error, but it does affect margins and credit balances. Reconcile the credit taken on opening stock with what has since been utilised.
+
+### 6. E-invoicing, e-way bill and billing software
+
+Confirm that the billing system, the e-invoice integration and the e-way bill process all use the same updated item master. A mismatch between the invoice and the e-way bill is easy for the system to detect.
+
+### 7. Marketplace and aggregator listings
+
+Sellers on e-commerce platforms should check that the tax rate configured on each listing matches their own master. The platform's settlement reports and TCS statements will follow whatever was configured.
+
+> **Action:** If you have not done a rate review since the change, do it before the annual return. GSTR-9 and GSTR-9C for the year are due by 31 December, and they are the last convenient point to correct rate errors yourself.
+
+## The monthly discipline has not changed
+
+GST 2.0 changed rates, not the rhythm. GSTR-1 is still due by the 11th and GSTR-3B by the 20th for monthly filers, and input-tax credit is still limited to what appears in GSTR-2B. A [monthly reconciliation](https://iodex99.github.io/tbc/insights/reconcile-before-you-file-ais-26as-gstr-2b/) between your purchase register and GSTR-2B remains the most useful GST control a business can have.
+
+To check a figure quickly, use the [GST calculator](https://iodex99.github.io/tbc/tools/gst-calculator/), which adds or extracts tax at 5%, 18%, 40% or a custom rate.
+
+## How we help
+
+We review rate masters line by line, test changeover invoices, quantify accumulated credit and file refund claims where they are available. See [GST & Indirect Taxes](https://iodex99.github.io/tbc/services/gst-indirect-taxes/).
+
+---
+
+*This article is general information as of 11 December 2026, not professional advice. Tax and regulatory positions depend on facts and change by notification. Verify against the latest law before acting.*
+
+---
+
+<!-- source: https://iodex99.github.io/tbc/insights/labour-codes-payroll-wage-structure/ -->
+
+# Labour Codes and your payroll: why salary structures need a second look
+
+> India's four Labour Codes took effect on 21 November 2025. The common definition of wages can raise PF, gratuity and leave costs. How to review salary structures.
+
+Published 11 December 2026 · 2 min read · Category: Payroll & labour law · By The Bassein Consultancy, Chartered Accountants
+
+India's four Labour Codes took effect on **21 November 2025**, replacing 29 central labour laws:
+
+- the **Code on Wages, 2019**
+- the **Industrial Relations Code, 2020**
+- the **Code on Social Security, 2020**
+- the **Occupational Safety, Health and Working Conditions (OSH) Code, 2020**
+
+For most employers the change that reaches the payroll first is a single definition.
+
+## One definition of "wages"
+
+Earlier laws each defined wages differently, and many salary structures were designed around those differences: a modest basic salary, with the rest paid as allowances that did not count for provident fund or gratuity.
+
+The Codes use a common definition. Wages include basic pay, dearness allowance and retaining allowance. Specified components such as house-rent allowance, conveyance, overtime and employer contributions are excluded, **but only up to a point**: if the excluded components add up to more than half of total remuneration, the excess is added back and treated as wages.
+
+In short, wages are expected to be at least 50% of what an employee is paid.
+
+> **Example:** An employee earns ₹1,00,000 a month, of which basic pay is ₹30,000 and allowances are ₹70,000. The allowances exceed half of total remuneration by ₹20,000. That ₹20,000 is added back, and wages for the purposes of the Codes are ₹50,000, not ₹30,000.
+
+## Where the cost shows up
+
+| Area | Effect of a higher wage base |
+| --- | --- |
+| Gratuity | Computed on wages, so the liability and the provision in your accounts may rise |
+| Leave encashment | Paid on wages; the accumulated liability needs re-measurement |
+| Provident fund | The contribution base may increase, depending on how contributions are currently computed |
+| Overtime and bonus | Calculated with reference to wages |
+| Full-and-final settlement | Time limits for paying dues on exit are tighter |
+
+Two further points deserve attention. **Fixed-term employees** become eligible for gratuity on a pro-rata basis after one year, without waiting for five. And provisions for gratuity and leave in your financial statements should be re-valued by an actuary using the new wage base, because the increase is a past-service cost that affects profit.
+
+## A review in five steps
+
+1. **Extract the current structure.** For each grade, list every pay component and classify it as included in or excluded from wages.
+2. **Run the 50% test.** Identify employees for whom excluded components exceed half of remuneration, and compute the add-back.
+3. **Quantify the impact.** Model the change in PF, gratuity, leave and bonus cost per employee and for the company, on both a monthly and an accumulated basis.
+4. **Decide the response.** Options include restructuring pay within the same cost-to-company, absorbing the cost, or a combination. Each has a different effect on take-home pay and should be communicated carefully.
+5. **Update the paperwork.** Appointment letters, HR policies, payroll software, registers and contractor agreements all refer to the old laws and need revision.
+
+## Do not forget contractors and state rules
+
+The Codes also change responsibilities towards contract labour, gig and platform workers, and inter-state migrant workers. Labour is a concurrent subject, so the rules framed by each state matter. Confirm the position for every state in which you employ people.
+
+## How we help
+
+We run the wage-definition test across your payroll, quantify the cost, coordinate the actuarial valuation and help redesign structures. See [Risk, Forensic & Governance](https://iodex99.github.io/tbc/services/risk-forensic-governance/) and [Accounting, MIS & Virtual CFO](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/) for payroll support.
+
+---
+
+*This article is general information as of 11 December 2026, not professional advice. Tax and regulatory positions depend on facts and change by notification. Verify against the latest law before acting.*
+
+---
+
+<!-- source: https://iodex99.github.io/tbc/insights/gstr-9-9c-year-end-reconciliation-checklist/ -->
+
+# GSTR-9 and GSTR-9C by 31 December: a year-end reconciliation checklist
+
+> The GST annual return and reconciliation statement are due by 31 December. Who must file, what to reconcile first and how to deal with differences.
+
+Published 11 December 2026 · 3 min read · Category: GST · By The Bassein Consultancy, Chartered Accountants
+
+The GST annual return, **GSTR-9**, and the reconciliation statement, **GSTR-9C**, are due by **31 December** following the financial year. Unlike the monthly returns, they cannot be revised once filed. They are also the document a GST officer is most likely to open first in an audit or scrutiny.
+
+## Who has to file
+
+- **GSTR-9** applies to regular registered taxpayers. Under notifications issued for recent years it has been optional for those with aggregate turnover up to ₹2 crore.
+- **GSTR-9C** is a self-certified reconciliation between the audited financial statements and the annual return. It applies where aggregate turnover exceeds ₹5 crore.
+
+Aggregate turnover is computed per PAN across India, but the returns are filed **for each GSTIN**. Confirm the thresholds notified for the year you are filing.
+
+## What the annual return can and cannot do
+
+GSTR-9 is a consolidation of what was reported during the year, with room to disclose what was missed.
+
+- **Additional tax** that was not paid in the monthly returns can be declared and paid, through Form DRC-03.
+- **Input-tax credit that was not claimed cannot be claimed through GSTR-9.** The time limit for claiming credit for a financial year ends on 30 November of the following year.
+- **Amendments to invoices** of the year had to be made in the returns filed up to the same date.
+
+So by the time GSTR-9 is being prepared, the window for claiming more credit has closed. The purpose of the exercise is accuracy, not recovery.
+
+## Reconcile in this order
+
+### 1. Turnover
+
+| Compare | With |
+| --- | --- |
+| Revenue in the financial statements | Outward supplies in GSTR-1 |
+| GSTR-1 | GSTR-3B |
+| E-invoices and e-way bills | Sales register |
+
+Explain each difference: unbilled revenue, advances, credit notes, exempt and non-GST income, stock transfers between your own registrations, and sales of fixed assets.
+
+### 2. Tax paid
+
+Agree output tax in the books with tax paid in GSTR-3B, rate by rate. Check **reverse-charge** liabilities separately, including legal fees, goods transport, director-related payments where applicable and imports of services. These are the most frequently missed.
+
+### 3. Input-tax credit
+
+| Compare | With |
+| --- | --- |
+| ITC in the books | ITC claimed in GSTR-3B |
+| ITC claimed in GSTR-3B | ITC available in GSTR-2B |
+
+Then test the conditions: credit on blocked items, credit attributable to exempt supplies, credit reversed for suppliers not paid within 180 days, and credit re-claimed after payment.
+
+### 4. HSN summary
+
+The HSN-wise summary of outward supplies should agree with turnover and with the rates charged. After the [GST 2.0 rate changes](https://iodex99.github.io/tbc/insights/gst-2-0-rate-changes-what-to-recheck/), a year that spans 22 September 2025 will have the same HSN at two rates. Check that the split is right.
+
+## Dealing with differences
+
+- **Short-paid tax:** pay through DRC-03 with interest, and disclose it in the return. Voluntary payment before a notice is far cheaper than after.
+- **Excess credit claimed:** reverse it and pay interest where the credit was utilised.
+- **Unreconciled items:** GSTR-9C requires reasons for each unreconciled difference. Write them carefully; they are a signed statement.
+
+## Late fees and consequences
+
+A late fee accrues for each day of delay, subject to a cap linked to turnover. More significant than the fee, a missing or inconsistent annual return invites scrutiny of the whole year.
+
+> **Action:** If today is in December and the reconciliation has not started, begin with turnover and reverse charge. Those two areas account for most of the tax that annual returns bring to light.
+
+## A simple timetable for next year
+
+1. **Monthly:** reconcile GSTR-2B with purchases and GSTR-1 with sales.
+2. **October:** do a full-year review while credit can still be claimed and invoices amended, up to 30 November.
+3. **After the audit is signed:** prepare GSTR-9C from the audited financial statements.
+4. **Early December:** file, leaving time for portal delays.
+
+## How we help
+
+We prepare GSTR-9 and GSTR-9C with a complete books-to-returns reconciliation, and build the monthly matching that makes the annual return a formality. See [GST & Indirect Taxes](https://iodex99.github.io/tbc/services/gst-indirect-taxes/).
+
+---
+
+*This article is general information as of 11 December 2026, not professional advice. Tax and regulatory positions depend on facts and change by notification. Verify against the latest law before acting.*
+
+---
+
+<!-- source: https://iodex99.github.io/tbc/insights/itr-due-dates-31-august-deadline/ -->
+
+# ITR due dates after 2026: the new 31 August deadline explained
+
+> Non-audit business and professional returns (ITR-3 and ITR-4) are now due on 31 August, a month after other individual returns. The full filing calendar.
+
+Published 11 December 2026 · 2 min read · Category: Income tax · By The Bassein Consultancy, Chartered Accountants
+
+For years, almost every individual and non-audit taxpayer shared a single income-tax deadline: 31 July. From 2026 that date has been split. Returns with **business or professional income that do not require an audit**, typically filed in ITR-3 or ITR-4, are now due on **31 August**.
+
+The change recognises something practitioners have long known: a return with a profit and loss account behind it takes longer to prepare than one built from a Form 16.
+
+## The filing calendar at a glance
+
+| Category of taxpayer | Indicative due date |
+| --- | --- |
+| Individuals and others with no business income | 31 July |
+| Non-audit business and professional returns (ITR-3 / ITR-4) | 31 August (new from 2026) |
+| Tax-audit report | 30 September |
+| Returns of taxpayers whose accounts are audited | 31 October |
+| Returns in transfer-pricing cases | 30 November |
+| Belated return | 31 December |
+| Revised return | 31 March |
+
+These are the dates for regular filers under current law. **Dates can be extended by notification.** For FY 2025-26, for example, the CBDT moved the tax-audit report to 21 October 2026 and audit-case returns to 21 November 2026. Always confirm the position for the year you are filing.
+
+## Who gets the extra month
+
+The 31 August date applies to taxpayers who have income under the head of business or profession and are **not** required to have their accounts audited. That includes:
+
+- proprietors and freelancers maintaining regular books below the audit threshold
+- professionals and small businesses using the presumptive taxation scheme
+- partners in firms, where the firm itself is not subject to audit
+
+Salaried individuals, pensioners and those with only house-property, capital-gains or other-source income remain on 31 July.
+
+## Why the date you file on still matters
+
+Filing by the due date is not only about avoiding a late fee.
+
+- **Interest** runs on unpaid tax from the due date.
+- **Losses** under most heads can be carried forward only if the return is filed on time.
+- **Refunds** are processed sooner, and interest on refunds depends on the filing date.
+- **Regime and deduction choices** can be restricted in a belated return.
+
+## A workable timetable for business returns
+
+An extra month helps only if it is used for reconciliation and not for delay. A timetable that works:
+
+1. **By 30 April:** close the books for the year and finalise stock, debtors and creditors.
+2. **By 31 May:** Q4 TDS returns are filed by deductors. From early June, your Form 26AS and Annual Information Statement are substantially complete.
+3. **June:** [reconcile AIS, Form 26AS and GST returns with the books](https://iodex99.github.io/tbc/insights/reconcile-before-you-file-ais-26as-gstr-2b/). Turnover in the income-tax return should be explainable against turnover in GSTR-3B.
+4. **July:** finalise the computation, pay any self-assessment tax, and file.
+5. **August:** keep as a buffer, not as the plan.
+
+> **Note:** The first [advance-tax instalment](https://iodex99.github.io/tbc/insights/advance-tax-instalments-15-45-75-100/) for the next year falls on 15 June, in the middle of return season. Plan cash for both.
+
+## How we help
+
+We run return season on a calendar: document requests in April, reconciliation in June, filing well before the due date. See [Direct Taxation](https://iodex99.github.io/tbc/services/direct-taxation/) and the full [compliance calendar](https://iodex99.github.io/tbc/compliance-calendar/).
+
+---
+
+*This article is general information as of 11 December 2026, not professional advice. Tax and regulatory positions depend on facts and change by notification. Verify against the latest law before acting.*
+
+---
+
+<!-- source: https://iodex99.github.io/tbc/insights/reconcile-before-you-file-ais-26as-gstr-2b/ -->
+
+# Reconcile before you file: AIS, Form 26AS, GSTR-2B and your books
+
+> Tax notices are increasingly generated by automated data matching. How to reconcile AIS, Form 26AS and GSTR-2B with your books before you file.
+
+Published 11 December 2026 · 3 min read · Category: Compliance · By The Bassein Consultancy, Chartered Accountants
+
+Compliance in India now runs at national scale. More than **7.8 crore** income-tax returns were filed for AY 2026-27, there are about **1.67 crore** active GST taxpayers, and over **155 crore** e-way bills were generated in FY 2025-26. Returns, GST filings, e-invoices and e-way bills flow into connected government systems.
+
+At that scale nobody reads your return. A system compares it with what others have reported about you, flags the differences, and a notice follows. **Reconciled books are the first line of defence.**
+
+## The three statements that matter
+
+### Annual Information Statement (AIS)
+
+The AIS lists what third parties have reported against your PAN: salary, interest, dividends, securities and mutual-fund transactions, property purchases and sales, foreign remittances, high-value spending and more. It is the department's view of your year.
+
+### Form 26AS
+
+The tax-credit statement: tax deducted at source, tax collected at source, advance tax and self-assessment tax paid. Credit claimed in the return should agree with it.
+
+### GSTR-2B
+
+The auto-generated statement of input-tax credit, built from your suppliers' filings. Credit is available only for invoices that appear in it.
+
+## What to match, and with what
+
+| Compare | With | Typical differences |
+| --- | --- | --- |
+| Turnover in the books | GSTR-1 and GSTR-3B | Advances, credit notes, exempt and non-GST income, timing |
+| Turnover in the income-tax return | GST turnover and receipts in Form 26AS | Reimbursements, GST component, year-end cut-off |
+| TDS receivable in the books | Form 26AS | Deductor has not filed, wrong PAN, wrong year |
+| Interest and dividend income | AIS | Accrued interest, joint accounts, reinvested dividends |
+| Capital gains | AIS and broker statements | Cost of acquisition missing, corporate actions |
+| Purchase register | GSTR-2B | Supplier has not filed, wrong GSTIN, invoice in a later month |
+| E-invoices and e-way bills | Sales register | Cancelled invoices, value or quantity mismatch |
+
+## A monthly routine
+
+1. **Download GSTR-2B** when it is generated each month and match it to the purchase register, invoice by invoice.
+2. **List missing invoices by supplier** and follow up before claiming credit.
+3. **Tie GSTR-1 to the sales ledger** before filing, and GSTR-3B to GSTR-1.
+4. **Check TDS credits quarterly** in Form 26AS, after deductors have filed their returns.
+5. **Review the AIS** at least twice: once in the last quarter for planning, and again before filing the return.
+
+## When the AIS is wrong
+
+The AIS is not always right. Duplicate entries, transactions of a joint holder and wrongly quoted PANs are common. The portal allows you to submit feedback on each entry, for example that the information relates to another person or is a duplicate. Do this **before** filing, and keep your working, so that the reason for any difference is on record.
+
+> **Key point:** A difference is not a problem. An *unexplained* difference is. The aim of reconciliation is a file in which every gap between your books and the government's data has a reason written next to it.
+
+## What good looks like at year-end
+
+- A turnover reconciliation between the financial statements, GST returns and the income-tax return
+- An ITC reconciliation between the books, GSTR-2B and GSTR-3B
+- A TDS reconciliation between receivables in the books and Form 26AS
+- An AIS review note explaining each entry that is not in the return as reported
+
+With these four documents on file, most notices can be answered the day they arrive.
+
+## How we help
+
+Monthly closing, GST matching and pre-filing AIS reviews are built into our engagements. See [Accounting, MIS & Virtual CFO](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/), [GST & Indirect Taxes](https://iodex99.github.io/tbc/services/gst-indirect-taxes/) and [Direct Taxation](https://iodex99.github.io/tbc/services/direct-taxation/).
+
+---
+
+*This article is general information as of 11 December 2026, not professional advice. Tax and regulatory positions depend on facts and change by notification. Verify against the latest law before acting.*
+
+---
+
+<!-- source: https://iodex99.github.io/tbc/insights/advance-tax-instalments-15-45-75-100/ -->
+
+# Advance tax in four instalments: 15%, 45%, 75% and 100%
+
+> Who has to pay advance tax, the four due dates, how each instalment is computed and how interest applies when payments fall short. With a worked example.
+
+Published 11 December 2026 · 3 min read · Category: Income tax · By The Bassein Consultancy, Chartered Accountants
+
+Advance tax is income tax paid during the year in which the income is earned, instead of in one amount when the return is filed. It applies when your **estimated tax liability for the year, after TDS and TCS, is ₹10,000 or more**.
+
+Salaried employees rarely notice it, because the employer deducts tax every month. Businesses, professionals, investors with capital gains, landlords and anyone with significant income on which tax is not deducted need to plan for it.
+
+## The four due dates
+
+| Due date | Cumulative tax to be paid |
+| --- | --- |
+| 15 June | 15% of the year's liability |
+| 15 September | 45% |
+| 15 December | 75% |
+| 15 March | 100% |
+
+The percentages are cumulative. By 15 September you should have paid 45% of the year's estimated tax in total, not 45% in addition to the first 15%.
+
+## Who is treated differently
+
+- **Presumptive taxation:** eligible businesses and professionals who opt for the presumptive scheme pay the whole of their advance tax in one instalment, by **15 March**.
+- **Senior citizens:** a resident individual aged 60 or above with no income from business or profession is not required to pay advance tax.
+- **Salaried employees:** where all income is salary and tax is deducted correctly, nothing further is due. Other income, such as interest, rent or capital gains, should be reported to the employer or covered by advance tax.
+
+## A worked example
+
+A consultant estimates total tax for the year at ₹4,00,000. Clients are expected to deduct TDS of ₹1,00,000. The advance-tax liability is therefore ₹3,00,000.
+
+| By | Cumulative | Instalment |
+| --- | --- | --- |
+| 15 June | ₹45,000 | ₹45,000 |
+| 15 September | ₹1,35,000 | ₹90,000 |
+| 15 December | ₹2,25,000 | ₹90,000 |
+| 15 March | ₹3,00,000 | ₹75,000 |
+
+You can run your own numbers in the [advance-tax calculator](https://iodex99.github.io/tbc/tools/advance-tax-calculator/).
+
+## What happens if you pay late or short
+
+Interest is charged at **1% per month** in two ways:
+
+- **For deferring an instalment:** where the amount paid by a due date is less than the required cumulative percentage, interest applies on the shortfall for that instalment period.
+- **For an overall shortfall:** where advance tax paid during the year is less than 90% of the assessed tax, interest applies on the shortfall from 1 April after the year-end until the tax is paid.
+
+Both are simple interest and neither is deductible. A limited relief exists for income that could not have been foreseen, such as a capital gain arising late in the year: if tax on it is paid in the remaining instalments, or by 31 March where no instalment remains, interest for deferment is not charged on that part.
+
+## Estimating well
+
+Advance tax is paid on an estimate, and the estimate will change. A workable approach:
+
+1. **Start from last year's tax** and adjust for known changes in income and rates.
+2. **Re-estimate before each due date** using actual results to date. The September and December instalments are the chance to correct the June figure.
+3. **Add one-off income as it arises:** a property sale, a large redemption, a bonus.
+4. **Deduct only TDS you are confident of.** Check Form 26AS; tax that a client has deducted but not deposited is not yet credit.
+5. **Keep the working.** A short note on the assumptions behind each instalment is useful if interest is later questioned.
+
+> **Note:** 15 June falls within return season and 15 March within year-end closing. Put all four dates in your cash-flow forecast at the start of the year.
+
+## How we help
+
+We compute each instalment ahead of the due date, with a note on the assumptions used, and track payments against the [compliance calendar](https://iodex99.github.io/tbc/compliance-calendar/). See [Direct Taxation](https://iodex99.github.io/tbc/services/direct-taxation/).
+
+---
+
+*This article is general information as of 11 December 2026, not professional advice. Tax and regulatory positions depend on facts and change by notification. Verify against the latest law before acting.*
+
+---
+
+<!-- source: https://iodex99.github.io/tbc/insights/dpdp-act-readiness-finance-hr/ -->
+
+# DPDP Act readiness for finance and HR teams: a plan to 13 May 2027
+
+> India's data-protection rules were notified in November 2025; all obligations and penalties apply from 13 May 2027. What finance and HR teams should do now.
+
+Published 11 December 2026 · 2 min read · Category: Data protection · By The Bassein Consultancy, Chartered Accountants
+
+The rules under the Digital Personal Data Protection Act, 2023 were notified in **November 2025**, starting an 18-month runway. From **13 May 2027**, all obligations and penalties under the Act apply.
+
+Data protection is often treated as an IT or legal project. In most small and mid-sized businesses, though, the largest stores of personal data sit with two teams: **finance and HR**.
+
+## What finance and HR actually hold
+
+- **Payroll records:** names, addresses, PAN, Aadhaar, bank accounts, salaries, family and nominee details
+- **Recruitment files:** CVs, background checks, previous salary slips
+- **Vendor and customer KYC:** identity documents and bank details of proprietors, partners and directors
+- **Expense claims and travel records**
+- **Medical information** collected for insurance and leave
+- **Tax documents:** Form 16s, investment proofs, rent receipts with landlord PANs
+
+All of this is personal data. Much of it has been collected for years, copied into spreadsheets and email, and never deleted.
+
+## The core obligations, in plain terms
+
+**Tell people what you collect and why.** Individuals must be given a clear notice describing the personal data being collected and the purpose.
+
+**Have a lawful basis.** Processing needs consent or must fall within the legitimate uses the Act recognises, which include certain employment purposes and compliance with law. Do not assume that everything an employer does is automatically covered.
+
+**Keep it secure.** Reasonable security safeguards are mandatory. A failure here carries the heaviest penalty in the Act, which can extend to ₹250 crore.
+
+**Do not keep it forever.** Personal data should be erased once the purpose is served and no law requires it to be retained. Tax and company law prescribe retention periods for many records; beyond those, there should be a deletion routine.
+
+**Report breaches.** A personal-data breach must be notified to the Data Protection Board and to the affected individuals.
+
+**Control your processors.** Payroll bureaus, HR software providers, background-check agencies and outsourced accountants process data on your behalf. You remain responsible, and the contract with each should say what they may do with the data and how they protect it.
+
+## A readiness plan
+
+| When | What to do |
+| --- | --- |
+| Now | Build a data inventory: what personal data finance and HR hold, where it is stored, who can access it and who it is shared with |
+| Next 2 months | Draft or update privacy notices for employees, candidates, vendors and customers |
+| Next 3 months | Restrict access, move files out of email and personal drives, and enable basic controls such as multi-factor authentication |
+| Next 4 months | Review contracts with payroll, HR-tech and accounting vendors and add data-protection clauses |
+| Before May 2027 | Set retention periods, run the first deletion cycle, and test the breach-response process |
+
+> **Note:** Your chartered accountants are also a processor of your data. Ask how documents are exchanged and stored. Ours are handled through access-controlled cloud folders, not loose email attachments.
+
+## Three quick wins
+
+1. **Stop emailing payroll files.** Share them through a folder with named access.
+2. **Mask what you do not need.** A vendor master rarely needs a full Aadhaar number.
+3. **Delete old recruitment data.** CVs of candidates who were not hired are among the easiest records to justify removing.
+
+## How we help
+
+We run DPDP gap assessments for finance and HR data: the inventory, the notices, the access review and a dated action plan. See [Risk, Forensic & Governance](https://iodex99.github.io/tbc/services/risk-forensic-governance/).
+
+---
+
+*This article is general information as of 11 December 2026, not professional advice. Tax and regulatory positions depend on facts and change by notification. Verify against the latest law before acting.*
+
+---
+
+<!-- source: https://iodex99.github.io/tbc/insights/nri-selling-property-in-india-tds-capital-gains-repatriation/ -->
+
+# NRI selling property in India: TDS, capital gains and repatriation
+
+> For non-residents selling property in India: how the buyer withholds tax, how a lower-deduction certificate reduces it, and how to send the money abroad.
+
+Published 11 December 2026 · 3 min read · Category: NRI & FEMA · By The Bassein Consultancy, Chartered Accountants
+
+Selling a house or a plot in India is simple enough for a resident. For a non-resident Indian the same sale involves three separate questions: how much tax the buyer must withhold, how much tax is actually due, and how the money can leave the country. They are best answered in that order, and **before** the agreement to sell is signed.
+
+## 1. The buyer withholds tax, and on what amount
+
+When the seller is a non-resident, the buyer is required to deduct tax at source at the **rates in force** on the sum paid. This is different from, and much higher than, the 1% that applies when a resident sells property.
+
+Unless something is done beforehand, buyers and their advisers commonly apply the rate to the **entire sale consideration**, not to the gain. On a property held for decades the tax withheld can be several times the tax actually payable. The excess comes back only as a refund, after a return is filed and processed.
+
+Two practical points for the buyer: the buyer needs a TAN to deduct and deposit this tax, must file a TDS return, and must issue a TDS certificate to the seller.
+
+## 2. The lower-deduction certificate
+
+The remedy is a **certificate for lower or nil deduction**, applied for online by the seller to the income-tax department. The application sets out the sale price, the cost of acquisition and the computation of the gain. If satisfied, the officer issues a certificate specifying the rate at which the buyer should deduct.
+
+- Apply as soon as the price and the buyer are settled. Processing takes several weeks.
+- The certificate is issued for a specific buyer and transaction. Share the buyer's TAN in the application.
+- Keep the purchase deed, payment proofs, improvement bills and, for inherited property, the previous owner's documents ready.
+
+## 3. Computing the capital gain
+
+- **Holding period:** immovable property held for more than 24 months is a long-term capital asset.
+- **Rate:** long-term gains on property are currently taxed at 12.5% without indexation, plus applicable surcharge and cess. Short-term gains are taxed at the slab rates.
+- **Inherited property:** the cost and the holding period of the previous owner are taken into account.
+- **Reinvestment reliefs:** exemptions may be available for reinvesting in a residential house in India or in specified bonds, subject to conditions, limits and time periods.
+- **Treaty:** gains on immovable property are generally taxable in the country where the property is located. Your country of residence may also tax the gain and allow a credit for Indian tax.
+
+> **Note:** Section numbers changed when the Income-tax Act, 2025 replaced the 1961 Act on 1 April 2026. If you are reading older guidance, map its references to the new Act for sales in tax year 2026-27 onwards.
+
+## 4. Repatriating the proceeds
+
+Sale proceeds are credited to the seller's **NRO account**. Under current FEMA rules, an NRI can remit up to **USD 1 million per financial year** from NRO balances, including sale proceeds of assets, subject to payment of taxes.
+
+The bank will ask for:
+
+- **Form 15CA**, an online declaration by the remitter
+- **Form 15CB**, a chartered accountant's certificate on the taxability of the remittance, where required
+- the sale deed, the TDS certificate and proof of the source of the original purchase
+
+Where the property was bought with foreign-exchange funds, separate rules allow repatriation of the amount originally remitted, for a limited number of residential properties.
+
+## 5. File the return
+
+Even where tax was deducted at the right rate, the seller should file an Indian income-tax return for the year of sale. It reports the gain, claims exemptions and the credit for tax withheld, and is the only way to obtain a refund.
+
+## A timeline that works
+
+| Stage | Action |
+| --- | --- |
+| Before listing | Confirm residential status; collect title and cost documents |
+| On agreeing a price | Apply for the lower-deduction certificate |
+| At registration | Buyer deducts tax at the certified rate and deposits it |
+| After the sale | Obtain the TDS certificate; plan any reinvestment within the time limits |
+| For remittance | Forms 15CA and 15CB; submit documents to the bank |
+| After year-end | File the return and track any refund |
+
+## How we help
+
+We handle the certificate application, the capital-gains computation, Forms 15CA and 15CB and the return, remotely and end to end. See [FEMA, International & NRI](https://iodex99.github.io/tbc/services/fema-international-nri/) and our page for [NRIs and global Indians](https://iodex99.github.io/tbc/who-we-serve/#nris-global-indians).
+
+---
+
+*This article is general information as of 11 December 2026, not professional advice. Tax and regulatory positions depend on facts and change by notification. Verify against the latest law before acting.*
+
+---
+
+<!-- source: https://iodex99.github.io/tbc/insights/start-up-compliance-checklist-incorporation-to-funding/ -->
+
+# Start-up compliance checklist: from incorporation to the first funding round
+
+> What a private limited start-up must do in its first 30, 60 and 180 days, every year after, and when it raises money: company-law, tax and FEMA steps.
+
+Published 11 December 2026 · 3 min read · Category: Start-ups · By The Bassein Consultancy, Chartered Accountants
+
+Investors do not expect a young company to be profitable. They do expect it to be clean: shares issued properly, filings up to date, and books that reconcile. Almost every problem found in early-stage due diligence traces back to a step that was skipped in the first year.
+
+This checklist assumes a **private limited company**, the form most start-ups choose when they plan to raise equity.
+
+## The first 180 days
+
+| When | What |
+| --- | --- |
+| Within 30 days of incorporation | Hold the first board meeting; appoint the first auditor |
+| Within 60 days | Issue share certificates to the subscribers, after their subscription money is received |
+| Within 180 days | File the declaration of commencement of business (Form INC-20A) |
+| As soon as practical | Open the bank account, set up statutory registers, obtain GST registration if required, and register under the applicable shops-and-establishments and professional-tax laws |
+
+Two voluntary registrations are worth doing early: **Udyam** registration as an MSME, and **DPIIT recognition** under Start-up India, which is the gateway to several start-up benefits.
+
+## Every year
+
+- **Board meetings:** a company that qualifies as a start-up or small company may hold one meeting in each half of the calendar year, at least 90 days apart. Others need four a year.
+- **Annual general meeting:** within six months of the year-end, that is, by 30 September.
+- **AOC-4:** financial statements, within 30 days of the AGM.
+- **MGT-7 or MGT-7A:** annual return, within 60 days of the AGM.
+- **DIR-3 KYC:** for every director, by 30 September.
+- **DPT-3:** return of deposits and exempted loans, by 30 June.
+- **Income-tax return** and, where applicable, tax audit and transfer-pricing reports.
+- **Monthly and quarterly:** GST returns, TDS deposits and returns, PF and ESI.
+
+The dates are on our [compliance calendar](https://iodex99.github.io/tbc/compliance-calendar/).
+
+## When you raise money
+
+A funding round is a sequence of filings, each with its own deadline.
+
+1. **Check the authorised capital.** Increase it first if the new shares will not fit, and file the increase with the MCA within 30 days.
+2. **Get the valuation.** A valuation report is needed for the issue of shares, and the pricing guidelines under FEMA apply when the investor is a non-resident.
+3. **Pass the resolutions.** Board and shareholder approvals, with the special resolution filed with the MCA.
+4. **Issue the offer letter** for a private placement, and receive the money in a **separate bank account** through banking channels, from the investor's own account.
+5. **Allot the shares** within the permitted period and file the **return of allotment (PAS-3) within 15 days** of allotment. The money cannot be used until this is filed.
+6. **Report foreign investment** in **Form FC-GPR within 30 days** of allotment, if any investor is a non-resident.
+7. **Issue share certificates** or credit the shares in dematerialised form, and update the register of members.
+
+> **Caution:** The most common diligence finding in early-stage companies is money received from an investor before the paperwork was in place. If shares are not allotted within the permitted period, the money has to be refunded, and unallotted share application money can be treated as a deposit.
+
+## ESOPs
+
+An employee stock option plan needs a scheme approved by a special resolution, a valuation, and disclosures in the board's report. Options are taxed in the employee's hands as a perquisite when they are exercised, and again as capital gains when the shares are sold. Eligible start-ups can defer the perquisite tax. Keep a grant register from the first grant: reconstructing vesting schedules later is slow and error-prone.
+
+## Tax points founders ask about
+
+- **Start-up tax holiday:** an eligible, DPIIT-recognised start-up can apply for a deduction of profits for three consecutive years out of its first ten. It requires a separate certification, and it helps only once there are profits.
+- **Angel tax:** the provision that taxed share premium above fair value was withdrawn from financial year 2024-25. Valuation is still required under company law and FEMA.
+- **TDS:** start-ups regularly miss tax deduction on rent, contractor payments, professional fees and payments to non-residents. Set up TDS from the first month.
+
+## What investors will ask for
+
+- Incorporation documents, registers and minutes
+- A cap table that agrees with MCA filings
+- Founder agreements, employment contracts and IP assignments
+- Financial statements, MIS and tax filings to date
+- Proof that statutory dues are paid
+
+## How we help
+
+We incorporate start-ups, keep their records and books investor-ready, and run the filings around each round. See [Corporate & ROC Compliance](https://iodex99.github.io/tbc/services/corporate-roc-compliance/), [Advisory & Transactions](https://iodex99.github.io/tbc/services/advisory-transactions/) and our page for [start-ups and founders](https://iodex99.github.io/tbc/who-we-serve/#start-ups-founders).
+
+---
+
+*This article is general information as of 11 December 2026, not professional advice. Tax and regulatory positions depend on facts and change by notification. Verify against the latest law before acting.*
+
+---
+
+<!-- source: https://iodex99.github.io/tbc/insights/msme-45-day-payment-rule-and-msme-1/ -->
+
+# The MSME 45-day payment rule and Form MSME-1: what buyers must track
+
+> Delayed payments to micro and small enterprises can cost a buyer its tax deduction, attract compound interest and require half-yearly reporting in MSME-1.
+
+Published 11 December 2026 · 3 min read · Category: Compliance · By The Bassein Consultancy, Chartered Accountants
+
+Paying suppliers late used to be a matter between buyer and seller. When the supplier is a **micro or small enterprise**, it now has three separate consequences for the buyer: a disallowance in the income-tax computation, compound interest under the MSME law, and a half-yearly return to the Registrar of Companies.
+
+## The payment time limit
+
+Under the Micro, Small and Medium Enterprises Development Act, 2006, a buyer must pay a micro or small supplier:
+
+- within the period **agreed in writing, which cannot exceed 45 days**, or
+- within **15 days** where there is no written agreement.
+
+Time runs from the day of acceptance, or deemed acceptance, of the goods or services.
+
+## Consequence 1: the tax deduction moves to the year of payment
+
+An amount payable to a micro or small enterprise is deductible in the year it is incurred **only if it is paid within the time limit above**. If it is paid later, the deduction is allowed in the year of actual payment.
+
+The rule was introduced as section 43B(h) of the Income-tax Act, 1961 and continues under the corresponding provision of the Income-tax Act, 2025.
+
+> **Example:** Goods are received from a small enterprise on 20 February, with 45 days' credit. The payment is due on 6 April. If it is paid by then, the expense is deductible in the year ending 31 March even though it was outstanding at year-end. If it is paid on 20 April, the deduction shifts to the following year.
+
+For a business with large year-end creditors, the timing difference can produce a significant, and avoidable, tax outflow.
+
+## Consequence 2: compound interest
+
+Where payment is delayed, the buyer is liable to pay **compound interest with monthly rests at three times the bank rate** notified by the Reserve Bank of India, whatever the contract says. This interest is **not deductible** for income-tax purposes, and it must be disclosed in the notes to the financial statements.
+
+## Consequence 3: Form MSME-1
+
+A company that has received goods or services from micro or small enterprises and whose payments are outstanding for **more than 45 days** must file **Form MSME-1** with the MCA every half-year:
+
+| Period | Due date |
+| --- | --- |
+| October to March | 30 April |
+| April to September | 31 October |
+
+The form lists the amounts due and the reasons for delay.
+
+## Who counts as micro or small
+
+| Category | Investment in plant and machinery | Turnover |
+| --- | --- | --- |
+| Micro | Up to ₹2.5 crore | Up to ₹10 crore |
+| Small | Up to ₹25 crore | Up to ₹100 crore |
+
+The limits above apply from 1 April 2025. **Medium enterprises are not covered** by the payment rule. The supplier's status is established by its **Udyam registration**. The position of suppliers registered as traders needs to be checked separately, as their registration is recognised for limited purposes.
+
+## What to put in place
+
+1. **Collect Udyam certificates.** Ask every supplier for its registration and category, and record both in the vendor master. Refresh the confirmation each year, because classifications change.
+2. **Tag micro and small vendors** in the accounting system so that their bills can be aged separately.
+3. **Put credit terms in writing.** Without a written agreement the limit is 15 days, not 45.
+4. **Record the acceptance date,** not just the invoice date, since the limit runs from acceptance.
+5. **Review ageing before year-end.** In March, list every micro and small creditor and the date by which each must be paid to preserve the deduction.
+6. **Compute interest on delays** for disclosure, and add it back in the tax computation.
+7. **File MSME-1** by 30 April and 31 October.
+
+## If you are the supplier
+
+Register on the Udyam portal, print the registration number on invoices, and state credit terms clearly. Delayed-payment disputes can be referred to the Micro and Small Enterprises Facilitation Council.
+
+## How we help
+
+We build MSME tagging and creditor ageing into monthly closing, run the year-end payment review and file MSME-1. See [Accounting, MIS & Virtual CFO](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/) and [Corporate & ROC Compliance](https://iodex99.github.io/tbc/services/corporate-roc-compliance/).
+
+---
+
+*This article is general information as of 11 December 2026, not professional advice. Tax and regulatory positions depend on facts and change by notification. Verify against the latest law before acting.*
+
+---
+
+<!-- source: https://iodex99.github.io/tbc/insights/virtual-cfo-when-a-growing-business-needs-one/ -->
+
+# Virtual CFO: when a growing business needs one, and what to expect
+
+> A Virtual CFO gives a growing company finance leadership without a full-time hire. The signs you need one and what the role covers month by month.
+
+Published 11 December 2026 · 3 min read · Category: Virtual CFO · By The Bassein Consultancy, Chartered Accountants
+
+Most businesses hire in a predictable order: first someone to raise invoices, then an accountant, then a finance manager. The chief financial officer comes last, often years after the business first needed one. A **Virtual CFO** fills that gap: part-time finance leadership from an outside professional, for companies that need the judgement of a finance head but not yet the full-time cost.
+
+## Accounting tells you what happened. A CFO asks what happens next.
+
+| | Accounting function | CFO function |
+| --- | --- | --- |
+| Question | What did we earn and owe? | What should we do about it? |
+| Output | Books, returns, financial statements | MIS, forecasts, decisions |
+| Horizon | Last month, last year | Next quarter, next three years |
+| Audience | Tax authorities, auditors | Owners, board, lenders, investors |
+
+Both are necessary. The first without the second produces compliant books that nobody uses.
+
+## Seven signs you have reached that point
+
+1. **You see your numbers once a year,** when the auditor sends the financial statements.
+2. **Profit is up but cash is tight,** and nobody can explain why in one page.
+3. **A lender or investor has asked for monthly reporting,** and producing it takes a week of late nights.
+4. **Pricing and hiring decisions are made on instinct,** without margin or break-even analysis.
+5. **You are planning to raise money** and do not have a model, a data room or a clean cap table.
+6. **Compliance is handled by several people and firms,** and no one has the whole picture.
+7. **The founder is the finance department.**
+
+## What a Virtual CFO actually does
+
+### Every month
+
+- Reviews the closing and signs off the MIS pack
+- Presents a one-page summary: revenue, margins, cash, receivables, and what changed
+- Updates the rolling cash-flow forecast, including tax, payroll and loan outflows
+- Checks statutory-compliance status across GST, TDS, payroll and MCA filings
+
+### Every quarter
+
+- Compares actuals with the budget and explains variances
+- Prepares board packs and lender or investor reports
+- Reviews working capital: debtor ageing, stock levels, creditor terms
+- Computes [advance tax](https://iodex99.github.io/tbc/insights/advance-tax-instalments-15-45-75-100/) ahead of the due date
+
+### Every year
+
+- Leads the budget and the annual plan
+- Coordinates the statutory audit and tax filings
+- Reviews banking arrangements, insurance and entity structure
+- Assesses the impact of new law, from GST rates to the Labour Codes
+
+### When it is needed
+
+- Fund-raising: model, valuation support, diligence preparation
+- Bank finance: project reports and CMA data
+- Systems: selecting and implementing accounting or ERP software
+- Hiring: helping recruit, and eventually hand over to, a full-time finance head
+
+## What to ask before engaging one
+
+- **Who will attend our review meetings?** Finance leadership cannot be delegated entirely to juniors.
+- **What will we receive, and on what date each month?** The MIS calendar should be written into the engagement letter.
+- **What do you need from us?** A Virtual CFO depends on timely data from sales, operations and the accounting team.
+- **Where does the role stop?** Be clear about decisions that remain with the owners.
+- **Is there a conflict?** A firm that is your statutory auditor cannot also act as your accountant or run your finance function.
+
+> **Key point:** The measure of a Virtual CFO is not the thickness of the MIS pack. It is whether a decision was made differently because of it.
+
+## How we help
+
+Our Virtual CFO engagements combine monthly MIS and board packs, budgets and forecasts, and lender and investor reporting, with a partner in the review. See [Accounting, MIS & Virtual CFO](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/) and our [engagement models](https://iodex99.github.io/tbc/approach/#engagement-models).
+
+---
+
+*This article is general information as of 11 December 2026, not professional advice. Tax and regulatory positions depend on facts and change by notification. Verify against the latest law before acting.*
+
+---
+
+<!-- source: https://iodex99.github.io/tbc/faq/ -->
+
+- [Home](https://iodex99.github.io/tbc/)
+- FAQs
+
+FAQs
+
+# Questions we are asked *most*
+
+About the firm, how an engagement runs, and the compliance changes of 2026 and 2027.
+
+## About the firm
+
+**What does The Bassein Consultancy do?**
+
+The Bassein Consultancy is a firm of Chartered Accountants providing audit and assurance, direct and indirect taxation, corporate compliance, accounting and advisory services. The work is organised into eight practice areas, from statutory audit and income tax to FEMA, forensic and governance work.
+
+**Who do you work with?**
+
+Owner-managed businesses, start-ups, professionals, NRIs, trusts and growing companies. We also offer focused support for four groups: start-ups and founders; NRIs and global Indians; NGOs, trusts and Section 8 companies; and families and high-net-worth individuals.
+
+**What does “partner-led” mean in practice?**
+
+A partner is involved from the first meeting to the final sign-off. Work is carried out by a dedicated team, reviewed by a senior, and every deliverable is reviewed by a partner before it leaves the firm. One partner remains accountable for the engagement throughout.
+
+**How is the firm regulated?**
+
+Every engagement is governed by the Code of Ethics of the Institute of Chartered Accountants of India (ICAI): integrity, objectivity, professional competence and due care, confidentiality and professional behaviour. This website is provided for information only, in line with that code.
+
+## Working with us
+
+**How does an engagement begin?**
+
+With a discovery meeting about your business, entities, people and current filings. That is followed by a written compliance health-check and an engagement letter that sets out scope, timelines, owners and a dated calendar. Only then does execution start.
+
+**What engagement models do you offer?**
+
+Four: a compliance retainer for businesses that want every filing handled all year; project assignments for defined pieces of work such as an audit, valuation or restructuring; Virtual CFO support for growing companies without a full-time finance head; and advisory on call for owners who want advice before they decide.
+
+**How are fees decided?**
+
+Fees depend on the scope, volume and complexity of the work and are agreed in writing in the engagement letter before work begins. In line with professional guidelines, we do not publish fee schedules on this website.
+
+**How quickly will you respond?**
+
+Every query is acknowledged within one working day. Where a full answer needs research or documents, the acknowledgement says when to expect it.
+
+**Can you work with clients in other cities or abroad?**
+
+Yes. Documents are exchanged through access-controlled cloud folders, meetings are held online and filings are made on government portals. Returns, refunds and notices for NRIs are handled remotely, end to end.
+
+**How do you handle our documents and data?**
+
+Documents are exchanged through access-controlled cloud folders instead of loose email attachments, and access is limited to the team working on your engagement. Confidentiality is a professional duty under the ICAI Code of Ethics, and our document handling is aligned with the DPDP Act.
+
+**We already have a chartered accountant. How does a change work?**
+
+A change of auditor follows a set professional process. The incoming auditor communicates with the outgoing auditor in writing before accepting the appointment, and the company completes the required resolutions and filings. For non-audit work such as accounting or advisory, a handover of records is usually all that is needed.
+
+## Compliance in 2026 and 2027
+
+**What has changed in Indian compliance since 2025?**
+
+A great deal. GST 2.0 rationalised rates from 22 September 2025; four Labour Codes took effect on 21 November 2025; DPDP rules were notified in November 2025 with full obligations from 13 May 2027; the Income-tax Act, 2025 replaced the 1961 Act from 1 April 2026; and non-audit business and professional returns are now due on 31 August.
+
+**Which dates should every business have on its calendar?**
+
+Every month: TDS deposit by the 7th, GSTR-1 by the 11th, PF and ESI by the 15th and GSTR-3B by the 20th. Through the year: advance tax on 15 June, 15 September, 15 December and 15 March, income-tax returns between 31 July and 30 November depending on the category, and the GST annual return by 31 December. The full list is on the compliance calendar.
+
+**Why do you insist on reconciling before filing?**
+
+Because the tax system does. The Annual Information Statement cross-checks reported income, GSTR-2B decides input-tax credit, and e-invoices reach the GST network in real time. A mismatch between your books and those records is what generates most notices, so we match them before anything is submitted.
+
+**What should we do if we receive a tax notice?**
+
+Note the section and the due date, download the complete notice from the portal, and avoid replying in haste. Share it with your chartered accountant along with the relevant return and workings. Most notices are resolved with a reconciliation and a reasoned reply filed on time.
+
+Each practice area has its own questions: [Audit & Assurance](https://iodex99.github.io/tbc/services/audit-assurance/#faq), [Direct Taxation](https://iodex99.github.io/tbc/services/direct-taxation/#faq), [GST & Indirect Taxes](https://iodex99.github.io/tbc/services/gst-indirect-taxes/#faq), [Corporate & ROC Compliance](https://iodex99.github.io/tbc/services/corporate-roc-compliance/#faq), [Accounting, MIS & Virtual CFO](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/#faq), [Advisory & Transactions](https://iodex99.github.io/tbc/services/advisory-transactions/#faq), [FEMA, International & NRI](https://iodex99.github.io/tbc/services/fema-international-nri/#faq), [Risk, Forensic & Governance](https://iodex99.github.io/tbc/services/risk-forensic-governance/#faq).
+
+---
+
+<!-- source: https://iodex99.github.io/tbc/glossary/ -->
+
+- [Home](https://iodex99.github.io/tbc/)
+- Glossary
+
+Glossary
+
+# Compliance terms, in *plain* words
+
+43 terms that appear in returns, notices and audit reports, each defined in a sentence or two.
+
+- A
+- B
+- C
+- D
+- E
+- F
+- G
+- H
+- I
+- M
+- O
+- P
+- S
+- T
+- U
+- V
+
+## A
+
+**Advance tax** — Income tax paid during the year in four instalments (15 June, 15 September, 15 December and 15 March) when the estimated liability after TDS is ₹10,000 or more. [More](https://iodex99.github.io/tbc/tools/advance-tax-calculator/)
+
+**AIS Annual Information Statement** — A statement on the income-tax portal listing income and transactions reported about a taxpayer by banks, employers, registrars, mutual funds and others. Returns are cross-checked against it.
+
+**AOC-4** — The MCA form in which a company files its financial statements, due within 30 days of the annual general meeting.
+
+## B
+
+**BRSR Business Responsibility and Sustainability Report** — SEBI’s ESG disclosure framework, mandatory for the largest listed companies by market capitalisation.
+
+## C
+
+**CARO Companies (Auditor’s Report) Order, 2020** — An order requiring auditors of specified companies to report on additional matters such as loans, inventory, statutory dues and fraud.
+
+**CIT(A) Commissioner of Income-tax (Appeals)** — The first appellate authority against an income-tax assessment order.
+
+**CMA data Credit Monitoring Arrangement data** — The set of past and projected financial statements that banks use to assess working-capital and term-loan proposals.
+
+**CSR-1** — The MCA registration form an NGO, trust or Section 8 company files to become eligible to receive CSR funds from companies.
+
+## D
+
+**DPDP Act Digital Personal Data Protection Act, 2023** — India’s data-protection law. Its rules were notified in November 2025, and all obligations and penalties apply from 13 May 2027.
+
+**DPIIT recognition** — Recognition of an entity as a start-up by the Department for Promotion of Industry and Internal Trade under the Start-up India scheme.
+
+**DPT-3** — An annual MCA return of deposits and of loans not treated as deposits, due by 30 June.
+
+**DTAA Double Taxation Avoidance Agreement** — A tax treaty between two countries that allocates taxing rights and provides relief so that the same income is not taxed twice.
+
+## E
+
+**E-invoice** — A business-to-business invoice reported to an Invoice Registration Portal, which returns a unique Invoice Reference Number and a signed QR code.
+
+**E-way bill** — An electronic document generated on the GST system for the movement of goods above the prescribed value.
+
+## F
+
+**Faceless assessment** — An income-tax assessment conducted entirely online, with notices and replies exchanged through the e-filing portal and no personal meeting.
+
+**FC-GPR** — The form in which an Indian company reports the issue of shares to a non-resident, filed on the RBI’s FIRMS portal within 30 days of allotment.
+
+**FC-TRS** — The form used to report a transfer of shares between a resident and a non-resident, filed within 60 days.
+
+**FCRA Foreign Contribution (Regulation) Act, 2010** — The law regulating the receipt and use of foreign donations by Indian organisations. Registration and annual returns are mandatory.
+
+**FLA return Foreign Liabilities and Assets return** — An annual return filed with the RBI by 15 July by entities that have received foreign investment or invested abroad.
+
+**Form 26AS** — The annual tax-credit statement showing tax deducted, collected and paid against a PAN.
+
+## G
+
+**GSTR-1** — The monthly or quarterly statement of outward supplies (sales) under GST, due by the 11th for monthly filers.
+
+**GSTR-2B** — An auto-generated monthly statement of input-tax credit available to a taxpayer, based on returns filed by its suppliers.
+
+**GSTR-3B** — The summary GST return in which tax is computed and paid, due by the 20th for monthly filers.
+
+**GSTR-9 / 9C** — The GST annual return and the self-certified reconciliation statement, due by 31 December after the financial year.
+
+## H
+
+**HUF Hindu Undivided Family** — A family unit recognised as a separate taxable person under income-tax law, with its own PAN and return.
+
+## I
+
+**IFC Internal financial controls** — The policies and procedures a company adopts to ensure orderly conduct of business, safeguard assets and produce reliable financial information.
+
+**IFF Invoice Furnishing Facility** — A facility for quarterly GST filers to upload business-to-business invoices in the first two months of a quarter so that customers receive credit on time.
+
+**Ind AS Indian Accounting Standards** — Accounting standards converged with IFRS, mandatory for listed companies and for unlisted companies above the prescribed net worth.
+
+**ITAT Income Tax Appellate Tribunal** — The second appellate authority in income-tax matters and the final fact-finding body.
+
+**ITC Input-tax credit** — Credit for GST paid on purchases, set off against GST payable on sales, subject to conditions including the invoice appearing in GSTR-2B.
+
+## M
+
+**MGT-7** — The annual return of a company filed with the MCA within 60 days of the annual general meeting. Small companies and one-person companies use MGT-7A.
+
+**MSME-1** — A half-yearly MCA return by companies that owe micro and small enterprises payments outstanding for more than 45 days.
+
+## O
+
+**ODI Overseas direct investment** — Investment by an Indian resident in the equity of a foreign entity, regulated under FEMA and reported to the RBI through an authorised dealer bank.
+
+## P
+
+**Presumptive taxation** — A scheme under which eligible small businesses and professionals declare income at a prescribed percentage of receipts instead of maintaining detailed books.
+
+## S
+
+**Statutory audit** — The annual audit of financial statements required by law, such as the audit of every company under the Companies Act, 2013.
+
+## T
+
+**Tax audit** — An audit required by income-tax law when turnover or professional receipts exceed prescribed limits, reported in a prescribed form.
+
+**Tax year** — The twelve months from 1 April to 31 March for which income is taxed under the Income-tax Act, 2025. It replaces the “previous year” and “assessment year” of the 1961 Act.
+
+**TCS Tax collected at source** — Tax collected by a seller from the buyer on specified transactions and deposited with the government.
+
+**TDS Tax deducted at source** — Tax withheld by the payer from specified payments such as salary, rent, interest, professional fees and contract payments.
+
+**TRACES** — The income-tax department’s portal for TDS and TCS: statements, defaults, corrections, certificates and refunds.
+
+## U
+
+**UDIN Unique Document Identification Number** — An 18-digit number generated on the ICAI portal for every certificate, report and audit document signed by a practising chartered accountant.
+
+**Udyam registration** — The government registration for micro, small and medium enterprises, based on investment and turnover.
+
+## V
+
+**Virtual CFO** — Part-time finance leadership provided by an outside professional: MIS, budgets, forecasts, and lender and investor reporting. [More](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/)
+
+No terms match that filter.
+
+---
+
+<!-- source: https://iodex99.github.io/tbc/tools/gst-calculator/ -->
+
+- [Home](https://iodex99.github.io/tbc/)
+- [Tools](https://iodex99.github.io/tbc/tools/)
+- GST calculator
+
+Tool
+
+# GST *calculator*
+
+Add GST to a net amount, or work backwards from a GST-inclusive amount. Rates reflect the GST 2.0 structure in force from 22 September 2025.
+
+Result
+
+**Taxable value** — ₹10,000.00
+
+**CGST 9%** — ₹900.00
+
+**SGST 9%** — ₹900.00
+
+**IGST 18%** — ₹1,800.00
+
+**Invoice total** — ₹11,800.00
+
+## How the calculation works
+
+- **Adding GST:** tax = amount × rate ÷ 100, and the invoice total is the amount plus tax.
+- **Extracting GST:** taxable value = amount × 100 ÷ (100 + rate), and tax is the difference.
+- **Within the state,** the tax is split equally between CGST and SGST. **Inter-state** supplies carry IGST at the full rate.
+
+The main slabs after GST 2.0 are 5% and 18%, with 40% for select goods. Some goods and services carry special rates, such as 3% on gold, or are exempt; use the custom rate for those. The rate that applies to a supply depends on its HSN or SAC classification. See [GST 2.0: what businesses should re-check](https://iodex99.github.io/tbc/insights/gst-2-0-rate-changes-what-to-recheck/) and our [GST practice](https://iodex99.github.io/tbc/services/gst-indirect-taxes/).
+
+This tool is for quick arithmetic. It does not determine the rate applicable to your product or service and is not professional advice.
+
+---
+
+<!-- source: https://iodex99.github.io/tbc/tools/advance-tax-calculator/ -->
+
+- [Home](https://iodex99.github.io/tbc/)
+- [Tools](https://iodex99.github.io/tbc/tools/)
+- Advance-tax calculator
+
+Tool
+
+# Advance-tax *calculator*
+
+Enter your estimated tax for the year and the TDS you expect. The calculator shows the four cumulative instalments and what to pay on each date.
+
+Your instalments
+
+Advance tax payable: **₹3,00,000**
+
+| Due date | Cumulative | Pay now |
+| --- | --- | --- |
+| 15 June | ₹45,000 15% | ₹45,000 |
+| 15 September | ₹1,35,000 45% | ₹90,000 |
+| 15 December | ₹2,25,000 75% | ₹90,000 |
+| 15 March | ₹3,00,000 100% | ₹75,000 |
+
+## How advance tax works
+
+- Advance tax applies when the estimated tax for the year, after TDS and TCS, is **₹10,000 or more**.
+- It is paid in four instalments: **15%** by 15 June, **45%** by 15 September, **75%** by 15 December and **100%** by 15 March. The percentages are cumulative.
+- Taxpayers using the presumptive taxation scheme pay the whole amount by 15 March.
+- A resident senior citizen with no business or professional income is not required to pay advance tax.
+- Short or late payment attracts interest at 1% per month.
+
+Re-estimate before each due date using actual results. For the detail and a worked example, read [Advance tax in four instalments](https://iodex99.github.io/tbc/insights/advance-tax-instalments-15-45-75-100/), or see the [compliance calendar](https://iodex99.github.io/tbc/compliance-calendar/).
+
+This tool schedules a tax figure you provide. It does not compute your tax liability and is not professional advice.
+
+---
+
+<!-- source: https://iodex99.github.io/tbc/careers/ -->
+
+- [Home](https://iodex99.github.io/tbc/)
+- Careers
+
+Careers
+
+# Work where every file gets a second *review*
+
+We are a partner-led practice across eight areas of audit, tax and advisory. People who join us work close to partners and close to clients.
+
+Who we look for
+
+## Three ways to *join*
+
+### Chartered Accountants
+
+Qualified professionals who want to own engagements across audit, direct tax, GST, corporate compliance or advisory, with a partner in the review.
+
+### Articleship and semi-qualified
+
+Article assistants and semi-qualified professionals who want broad exposure: statutory and tax audits, return filing, GST reconciliations and MCA work.
+
+### Accounts, payroll and support
+
+Accountants and payroll executives who are comfortable on Tally Prime, Zoho Books or QuickBooks and who care about closing on time.
+
+How we work
+
+## The principles are the *job description*
+
+01
+
+### Integrity
+
+The right answer over the convenient one, in every opinion we sign.
+
+02
+
+### Independence
+
+Our conclusions follow the evidence, never the relationship.
+
+03
+
+### Confidentiality
+
+Your information stays protected, by professional duty and by design.
+
+04
+
+### Excellence
+
+Technical depth, continuous learning and a second review on every file.
+
+05
+
+### Timeliness
+
+Statutory deadlines are fixed. We plan backwards from every due date.
+
+06
+
+### Client care
+
+Plain-language advice and relationships that last for years.
+
+## How to apply
+
+We do not list individual openings on this page. If the work described here interests you, write to us through the [contact page](https://iodex99.github.io/tbc/contact/) with a short note on your background, the practice area you are interested in and when you could start. Articleship applicants should mention their CA Intermediate status.
+
+---
+
+<!-- source: https://iodex99.github.io/tbc/contact/ -->
+
+- [Home](https://iodex99.github.io/tbc/)
+- Contact
+
+Contact
+
+# We would be glad to understand your *business*
+
+Tell us about your entities, your current filings and what is on your mind. Every query is acknowledged within one working day.
+
+## Contact details
+
+The office address, phone number and email will be listed here. In the meantime, the enquiry form on this page is the way to reach the firm.
+
+What happens next
+
+- **1** **Understand.** A discovery meeting on your business, entities, people and current filings.
+- **2** **Diagnose.** A compliance health-check: gaps, exposures and quick wins, in writing.
+- **3** **Plan.** An engagement letter with scope, timelines, owners and a dated calendar.
+
+[See all six steps](https://iodex99.github.io/tbc/approach/)
+
+Please do not send confidential documents, passwords or identity numbers through this form. This website is provided for information only, in line with the ICAI Code of Ethics, and an enquiry does not create a professional engagement.
+
+---
+
+<!-- source: https://iodex99.github.io/tbc/privacy/ -->
+
+- [Home](https://iodex99.github.io/tbc/)
+- Privacy Notice
+
+Privacy
+
+# Privacy *notice*
+
+This notice explains what personal information this website collects and how it is used. It applies to the website only; client engagements are governed by the engagement letter.
+
+## What this website collects
+
+- **Enquiries.** If you use the contact form, we receive the details you type: your name, email address, phone number, organisation and message.
+- **Calculators.** The GST and advance-tax calculators run entirely in your browser. The figures you enter are not sent to us or to anyone else.
+- **Server logs.** The hosting provider may record standard technical logs, such as IP address, browser type and pages requested, to operate and secure the service.
+
+## What it does not do
+
+- It does not set advertising or tracking cookies.
+- It does not use third-party analytics or advertising scripts.
+- Fonts, styles and scripts are served from this website itself, not from third-party networks.
+
+## How enquiry details are used
+
+Enquiry details are used only to respond to you and, if you engage the firm, to set up the engagement. They are not sold or shared for marketing. They are kept for as long as needed to deal with the enquiry and to meet legal and professional record-keeping requirements.
+
+## Confidentiality
+
+Chartered Accountants are bound by a professional duty of confidentiality under the ICAI Code of Ethics. Please do not send confidential documents, passwords or identity numbers through the website form.
+
+## Your choices
+
+You may ask what information the firm holds about you from an enquiry, ask for it to be corrected, or ask for it to be deleted, subject to legal and professional obligations. Use the [contact page](https://iodex99.github.io/tbc/contact/) to make a request.
+
+## Changes
+
+This notice will be updated if the website starts to collect information differently, for example if analytics are added. Last reviewed: 11 December 2026.
+
+---
+
+<!-- source: https://iodex99.github.io/tbc/disclaimer/ -->
+
+- [Home](https://iodex99.github.io/tbc/)
+- Disclaimer
+
+Disclaimer
+
+# Website *disclaimer*
+
+This website is provided for information only, in line with the Code of Ethics of the Institute of Chartered Accountants of India. It is not an offer, a solicitation or professional advice.
+
+## No solicitation
+
+The website is intended to provide information about the firm and its areas of practice to those who seek it. Nothing on it is an advertisement, an invitation or an inducement of any kind. By using the website you acknowledge that you are seeking information about the firm of your own accord.
+
+## No professional advice
+
+Articles, calculators, calendars and other material are general in nature. They do not take account of your circumstances and are not a substitute for professional advice. No professional relationship is created by using this website or by sending an enquiry. An engagement begins only when an engagement letter is signed.
+
+## Accuracy and currency
+
+Regulatory dates, rates and figures are stated as published at the time of writing and are indicative. Tax and regulatory law changes frequently and due dates are extended by notification. Verify every date and position against the latest law and notifications before relying on it. Statistics are attributed to their published sources on the [regulatory tracker](https://iodex99.github.io/tbc/regulatory-tracker/).
+
+## Liability
+
+The firm accepts no liability for any loss arising from reliance on the content of this website or from the use of its tools.
+
+## Third-party names and links
+
+Product and platform names mentioned on the website are trademarks of their respective owners and are referred to for identification only. Links to other websites are provided for convenience; the firm is not responsible for their content.
+
+## Copyright
+
+The content of this website belongs to The Bassein Consultancy. It may be quoted with attribution and a link to the source page.

@@ -1,0 +1,75 @@
+# Decisions
+
+Why things are the way they are. Add an entry when a choice is made that a later session might otherwise undo.
+
+## No framework, no dependencies
+
+The site is content pages with light interaction. A Node script and plain CSS and JS build in under a second, have
+nothing to update or audit, and produce small pages (one 81 kB stylesheet, 19 kB main script, no third-party
+requests). Fonts are self-hosted.
+
+## `dist/` is committed
+
+So the repository always contains a deployable site and GitHub Pages can serve it without a build step if wanted.
+Always rebuild before committing.
+
+## Relative links at build time
+
+The same output has to work at `https://iodex99.github.io/tbc/` and at a future domain root. Templates write
+root-absolute links and the build makes them relative, so nothing depends on the base path except the 404 page and
+the absolute SEO URLs, which come from `siteUrl`.
+
+## Placeholders are hidden, not filled
+
+The deck leaves phone, email, address, registration number, year, head counts and the partner's role and
+qualifications as bracketed placeholders. Inventing them would publish false statements about a regulated firm, so
+they are `null` and the templates omit them. The build prints which fields are unset.
+
+## ICAI Code of Ethics shapes the copy
+
+Chartered Accountants in India may not advertise or solicit. The site therefore has no testimonials, client names,
+fees, rankings or superlatives, describes services factually, and carries an information-only disclaimer. The deck's
+Appendix A (a reference comparison with large firms, marked "remove before sharing") is deliberately not used.
+
+## Article authorship and dates
+
+Articles are attributed to the firm, not to a named person, because no partner has reviewed them yet. All are dated
+11 December 2026, the day they were written, and each states that it is general information as of that date.
+
+## Search titles
+
+The brand suffix (" | The Bassein Consultancy") is added only when the whole title stays within about 65 characters.
+Articles can set a shorter `seoTitle` while keeping the full headline on the page.
+
+## AI crawlers are allowed
+
+`robots.txt` allows search and AI crawlers explicitly and sets `Content-Signal: search=yes, ai-input=yes,
+ai-train=yes`, because the owner wants AI assistants to read and cite the site. Change the signal there if the firm
+later prefers not to permit training.
+
+## Social images are JPEG
+
+36 images as PNG were 9.8 MB; as JPEG (quality 88) they are 2.3 MB with no visible difference at preview size.
+
+## The header menu opens on focus
+
+"Services" and "Resources" are links that also open a panel on hover and on keyboard focus. Enter follows the link;
+Tab moves into the panel; Escape closes it. On touch screens the first tap opens the panel and the second follows the
+link; the mobile menu replaces it below 1100 px.
+
+## `reference/` stays out of the repository
+
+The repository is public. The pitch deck is an internal document with unfilled placeholders and an appendix marked
+"remove before sharing", so `reference/` is listed in `.gitignore` and exists only on the owner's machine. Everything
+the site needs from it is already in `content/`. Remove the ignore line if the owner wants it tracked.
+
+## Builds are reproducible
+
+The output depends only on the repository contents: no build-time timestamps (the copyright year comes from
+`SITE_UPDATED`), and `.gitattributes` forces LF line endings so asset hashes match on Windows and Linux. CI rebuilds
+and fails if the committed `dist/` differs.
+
+## Nothing deployed without the owner
+
+Pushing code was asked for; publishing the site was not. Enabling hosting is left to the owner because contact details
+are still placeholders and the articles are unreviewed.

@@ -1,0 +1,44 @@
+# Browser tests
+
+The static checks (`npm run check`) need nothing but Node. These two scripts drive a real browser and are run by hand
+before a release.
+
+## Set-up (once)
+
+They use `playwright-core` and a Chromium build, kept outside the project so the site itself stays dependency-free.
+
+```
+mkdir ../tbc-tools && cd ../tbc-tools
+npm init -y && npm install playwright-core
+npx playwright-core install chromium
+```
+
+Then point two environment variables at them:
+
+```
+export PLAYWRIGHT_CORE="<path>/tbc-tools/node_modules/playwright-core"
+export CHROME_PATH="<path to chrome or chrome.exe>"
+```
+
+## Run
+
+```
+npm run build
+node build/serve.mjs &                 # http://localhost:4173
+node tests/sweep.mjs                   # every page, desktop + mobile
+node tests/interact.mjs                # 56 interaction checks
+
+node build/serve.mjs 4174 tbc &        # the same site under /tbc/
+node tests/sweep.mjs http://localhost:4174/tbc
+node tests/interact.mjs http://localhost:4174/tbc
+```
+
+- `sweep.mjs [baseUrl] [screenshotDir] [names|all]` reports console errors, failed requests, horizontal overflow and
+  reveal elements that never become visible. Pass page names (for example `home,contact`) or `all` as the third
+  argument to save screenshots. At a root-level server the 404 page reports missing assets, because it links to the
+  configured base path (`/tbc/`); that is expected. Under `/tbc/` the sweep is clean.
+- `interact.mjs [baseUrl] [screenshotDir]` covers the header menus, search palette, GST and advance-tax calculators,
+  calendar and article filters, table of contents, glossary, FAQ, contact form validation, mobile menu, reduced
+  motion and a no-JavaScript pass. Some checks depend on today's date (the current month is highlighted).
+
+Screenshots go to `test-results/`, which is ignored by git.

@@ -1,0 +1,57 @@
+# Content and launch to-do
+
+Things only the firm can supply or decide. Tick them off here as they are done.
+
+## 1. Firm details (`site.config.json`)
+
+The deck had bracketed placeholders for these, so they are `null` and hidden on the site. Fill in the real values and
+rebuild; each one appears automatically (header, footer, contact page, schema, llms.txt).
+
+| Field | Shows up as |
+| --- | --- |
+| `firm.phone` | Contact page, footer, schema `telephone` |
+| `firm.email` | Contact page, footer; also makes the enquiry form open the visitor's mail app |
+| `firm.address.street`, `locality`, `region`, `postalCode` | Contact page, footer, schema `address` |
+| `firm.city` | "Head office" on the about page and in llms.txt |
+| `firm.hours`, `firm.mapUrl` | Office hours and a map link on the contact page |
+| `firm.icaiFrn` | ICAI firm registration number, footer and about page |
+| `firm.established` | "Established" on the about page, schema `foundingDate` |
+| `firm.partners`, `firm.teamStrength`, `team.*` | Figures on the about page |
+| `people[0].role`, `qualifications`, `membershipNo`, `bio`, `photo` | Partner card on the about page, `Person` schema |
+| `formEndpoint` | Connects the enquiry form to an inbox (Formspree, Web3Forms or similar) |
+| `social.*` | Footer links and schema `sameAs` |
+| `googleSiteVerification`, `bingSiteVerification` | Search Console and Bing Webmaster verification tags |
+
+More partners or team members: add objects to `people` in the same shape.
+
+## 2. Partner review of the articles
+
+The 12 articles in `content/posts/` and the service-page FAQs were drafted from the deck and general knowledge of the
+law. **A Chartered Accountant must review each one before the site is promoted.** Check in particular:
+
+- dates, rates and thresholds (for example the e-invoicing turnover limit, MSME-1 periods, TDS rates on property sold
+  by non-residents, GSTR-9 and 9C thresholds);
+- anything that changed by notification after 11 December 2026;
+- that the wording fits the firm's house view.
+
+After review, add the reviewing partner as the author if the firm wants a named byline.
+
+## 3. Hosting
+
+Nothing is deployed yet. Options:
+
+- **GitHub Pages** at `iodex99.github.io/tbc`: enable Pages for the repository (Settings → Pages → GitHub Actions) and
+  run the "Deploy to GitHub Pages" workflow. Works as built.
+- **Custom domain** (recommended): `robots.txt`, `llms.txt` and `sitemap.xml` are only honoured at the root of a
+  host. Under `/tbc/` crawlers will not look for them. When a domain is chosen, set `siteUrl` in `site.config.json`
+  (or `SITE_URL` at build time), rebuild, and regenerate nothing else.
+
+After going live: add the site to Google Search Console and Bing Webmaster Tools, submit `sitemap.xml`, and fill in
+the two verification fields above.
+
+## 4. Nice to have
+
+- Real photographs (office, partner). The site uses none at present.
+- A Google Business Profile once the address is public, with the same name, address and phone as the site.
+- Decide whether the compliance calendar should be regenerated each April; dates are for a regular filer under
+  current law and can move by notification.

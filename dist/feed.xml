@@ -1,0 +1,359 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel>
+  <title>The Bassein Consultancy — Insights</title>
+  <link>https://iodex99.github.io/tbc/insights/</link>
+  <atom:link href="https://iodex99.github.io/tbc/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Plain-language guides on Indian tax, GST and compliance from The Bassein Consultancy, Chartered Accountants.</description>
+  <language>en-in</language>
+  <lastBuildDate>Fri, 11 Dec 2026 03:30:00 GMT</lastBuildDate>
+  <item>
+    <title>Income-tax Act, 2025: what changes from 1 April 2026, and what does not</title>
+    <link>https://iodex99.github.io/tbc/insights/income-tax-act-2025-what-changes/</link>
+    <guid isPermaLink="true">https://iodex99.github.io/tbc/insights/income-tax-act-2025-what-changes/</guid>
+    <pubDate>Fri, 11 Dec 2026 03:30:00 GMT</pubDate>
+    <category>Income tax</category>
+    <description>The Income-tax Act, 2025 replaces the 1961 Act from 1 April 2026 with 536 sections and a single tax year. What businesses and individuals need to re-map.</description>
+    <content:encoded><![CDATA[<p>The Income-tax Act, 2025 came into force on 1 April 2026. It replaces the Income-tax Act, 1961, which had governed direct tax in India for more than six decades. The new Act is shorter, flatter and easier to read: <strong>536 sections instead of 819</strong>, with tables and formulae where the old law used long provisos and explanations.</p>
+<p>It is a restructuring of the law, not a new tax policy. That distinction decides what you need to do about it.</p>
+<h2 id="what-has-changed">What has changed</h2>
+<p><strong>One "tax year".</strong> The 1961 Act taxed the income of a <em>previous year</em> in the following <em>assessment year</em>, and most people needed both terms explained to them more than once. The 2025 Act uses a single concept: the <strong>tax year</strong>, the twelve months from 1 April to 31 March in which the income is earned.</p>
+<p><strong>New section numbers throughout.</strong> Every familiar reference has moved. Sections that finance teams, payroll software and contracts have quoted for years now sit at different numbers, often consolidated with related provisions. TDS provisions that were spread over dozens of sections, for example, are now largely set out in tables.</p>
+<p><strong>Simpler drafting.</strong> Provisos and explanations have been folded into the main text or converted into tables. The law is easier to navigate, but anyone relying on memory of the old structure will need to re-learn where things are.</p>
+<p><strong>New rules and forms.</strong> A new Act needs new rules, forms and utilities. Form numbers and formats for returns, audit reports and certificates are being re-issued under the new framework.</p>
+<h2 id="what-has-not-changed">What has not changed</h2>
+<ul><li><strong>Rates and slabs</strong> are set by the annual Finance Act, as before. The new Act did not by itself raise or lower anyone's tax.</li><li><strong>The broad scheme</strong> of residence, heads of income, deductions, TDS, advance tax and assessment continues.</li><li><strong>Earlier years stay under the old law.</strong> Returns, assessments, appeals and penalties for periods before 1 April 2026 continue under the 1961 Act. In practice, both Acts will be in daily use for several years.</li></ul>
+<aside class="callout callout--key-point"><p class="callout__label">Key point</p><p>Returns filed during 2026 related to income of FY 2025-26 and were governed by the 1961 Act. The first tax year under the new Act is 2026-27.</p></aside>
+<h2 id="a-re-mapping-checklist">A re-mapping checklist</h2>
+<ol><li><strong>Section references.</strong> List every place a section number appears: invoice footers, TDS declarations, vendor contracts, loan agreements, board resolutions, policies and letter templates. Update them to the 2025 Act for transactions from 1 April 2026.</li><li><strong>Accounting and payroll software.</strong> Confirm that your software vendor has released the mapping for TDS sections, challan codes and return formats, and that the update has been applied.</li><li><strong>TDS and TCS masters.</strong> Re-check the nature-of-payment codes attached to each vendor and expense head. A consolidation of sections is a good moment to correct old misclassifications.</li><li><strong>Checklists and working papers.</strong> Tax-audit checklists, year-end closing lists and internal controls that quote the 1961 Act need a second column.</li><li><strong>Open proceedings.</strong> Keep a separate tracker for assessments, appeals and rectifications under the old Act. Their time limits and procedures have not changed.</li><li><strong>People.</strong> Brief the finance and HR teams. Most errors in a transition year come from someone quoting the right section of the wrong Act.</li></ol>
+<h2 id="common-questions">Common questions</h2>
+<p><strong>Do I need to do anything if I am a salaried individual?</strong> Very little. Your employer's payroll will use the new references, and return forms will reflect the tax year. Check your Annual Information Statement before filing, as before.</p>
+<p><strong>Will my carried-forward losses and credits survive?</strong> The new Act contains savings provisions for rights and liabilities that arose under the old one. Carry-forwards should be traced to the corresponding new provision and documented.</p>
+<p><strong>Has the tax-audit requirement changed?</strong> The requirement continues under the new Act, in re-numbered provisions and re-issued forms. Thresholds are set by the law as amended from time to time, so confirm the limits for the year in question.</p>
+<h2 id="how-we-help">How we help</h2>
+<p>We prepare a <strong>section-mapping note</strong> for each client's recurring transactions, update TDS masters and templates, and keep proceedings under both Acts on one tracker. See <a href="https://iodex99.github.io/tbc/services/direct-taxation/">Direct Taxation</a> or the <a href="https://iodex99.github.io/tbc/compliance-calendar/">compliance calendar</a> for the dates that follow from the new law.</p>]]></content:encoded>
+  </item>
+  <item>
+    <title>GST 2.0: the 5%, 18% and 40% structure, and what businesses should re-check</title>
+    <link>https://iodex99.github.io/tbc/insights/gst-2-0-rate-changes-what-to-recheck/</link>
+    <guid isPermaLink="true">https://iodex99.github.io/tbc/insights/gst-2-0-rate-changes-what-to-recheck/</guid>
+    <pubDate>Fri, 11 Dec 2026 03:30:00 GMT</pubDate>
+    <category>GST</category>
+    <description>GST rates were rationalised from 22 September 2025 to two main slabs, 5% and 18%, with 40% for select goods. A checklist of masters, contracts and credits.</description>
+    <content:encoded><![CDATA[<p>On 22 September 2025 the GST rate structure was rationalised to <strong>two main slabs, 5% and 18%, with a 40% rate for select goods</strong>. The change, widely called GST 2.0, removed the old 12% and 28% slabs for most items and moved goods and services into the remaining rates.</p>
+<p>More than a year on, the rates themselves are well understood. What still causes trouble is everything around the rate: masters that were updated in a hurry, contracts that were not, and credit that no longer matches the tax charged on sales.</p>
+<h2 id="seven-things-worth-re-checking">Seven things worth re-checking</h2>
+<h3 id="1-hsn-and-sac-rate-masters">1. HSN and SAC rate masters</h3>
+<p>Rate changes are applied by HSN or SAC code, and many businesses carry codes that were assigned years ago by whoever set up the item. Review the code for each product or service line against the current rate notifications. A wrong code that happened to carry the right rate before September 2025 may not do so now.</p>
+<h3 id="2-invoices-around-the-changeover-date">2. Invoices around the changeover date</h3>
+<p>For supplies that straddled 22 September 2025, the applicable rate depends on the time of supply: the dates of the invoice, the payment and the supply itself. Test a sample of invoices and advances from the weeks either side of the change, and correct any that were charged at the wrong rate through credit or debit notes.</p>
+<h3 id="3-price-lists-and-contracts">3. Price lists and contracts</h3>
+<p>Check whether long-term contracts are priced inclusive or exclusive of GST, and whether they contain a tax-variation clause. Where the rate fell and the price was inclusive, customers may expect the benefit to be passed on. Where it rose, you may be absorbing the difference.</p>
+<h3 id="4-input-tax-credit-and-inverted-duty">4. Input-tax credit and inverted duty</h3>
+<p>When the rate on your output falls but the rate on your inputs does not, credit accumulates. Identify product lines where input tax now exceeds output tax, and consider whether a refund under the inverted-duty provisions is available or whether procurement needs to change.</p>
+<h3 id="5-stock-held-on-the-changeover-date">5. Stock held on the changeover date</h3>
+<p>Stock bought at one rate and sold at another is not an error, but it does affect margins and credit balances. Reconcile the credit taken on opening stock with what has since been utilised.</p>
+<h3 id="6-e-invoicing-e-way-bill-and-billing-software">6. E-invoicing, e-way bill and billing software</h3>
+<p>Confirm that the billing system, the e-invoice integration and the e-way bill process all use the same updated item master. A mismatch between the invoice and the e-way bill is easy for the system to detect.</p>
+<h3 id="7-marketplace-and-aggregator-listings">7. Marketplace and aggregator listings</h3>
+<p>Sellers on e-commerce platforms should check that the tax rate configured on each listing matches their own master. The platform's settlement reports and TCS statements will follow whatever was configured.</p>
+<aside class="callout callout--action"><p class="callout__label">Action</p><p>If you have not done a rate review since the change, do it before the annual return. GSTR-9 and GSTR-9C for the year are due by 31 December, and they are the last convenient point to correct rate errors yourself.</p></aside>
+<h2 id="the-monthly-discipline-has-not-changed">The monthly discipline has not changed</h2>
+<p>GST 2.0 changed rates, not the rhythm. GSTR-1 is still due by the 11th and GSTR-3B by the 20th for monthly filers, and input-tax credit is still limited to what appears in GSTR-2B. A <a href="https://iodex99.github.io/tbc/insights/reconcile-before-you-file-ais-26as-gstr-2b/">monthly reconciliation</a> between your purchase register and GSTR-2B remains the most useful GST control a business can have.</p>
+<p>To check a figure quickly, use the <a href="https://iodex99.github.io/tbc/tools/gst-calculator/">GST calculator</a>, which adds or extracts tax at 5%, 18%, 40% or a custom rate.</p>
+<h2 id="how-we-help">How we help</h2>
+<p>We review rate masters line by line, test changeover invoices, quantify accumulated credit and file refund claims where they are available. See <a href="https://iodex99.github.io/tbc/services/gst-indirect-taxes/">GST &amp; Indirect Taxes</a>.</p>]]></content:encoded>
+  </item>
+  <item>
+    <title>Labour Codes and your payroll: why salary structures need a second look</title>
+    <link>https://iodex99.github.io/tbc/insights/labour-codes-payroll-wage-structure/</link>
+    <guid isPermaLink="true">https://iodex99.github.io/tbc/insights/labour-codes-payroll-wage-structure/</guid>
+    <pubDate>Fri, 11 Dec 2026 03:30:00 GMT</pubDate>
+    <category>Payroll &amp; labour law</category>
+    <description>India's four Labour Codes took effect on 21 November 2025. The common definition of wages can raise PF, gratuity and leave costs. How to review salary structures.</description>
+    <content:encoded><![CDATA[<p>India's four Labour Codes took effect on <strong>21 November 2025</strong>, replacing 29 central labour laws:</p>
+<ul><li>the <strong>Code on Wages, 2019</strong></li><li>the <strong>Industrial Relations Code, 2020</strong></li><li>the <strong>Code on Social Security, 2020</strong></li><li>the <strong>Occupational Safety, Health and Working Conditions (OSH) Code, 2020</strong></li></ul>
+<p>For most employers the change that reaches the payroll first is a single definition.</p>
+<h2 id="one-definition-of-wages">One definition of "wages"</h2>
+<p>Earlier laws each defined wages differently, and many salary structures were designed around those differences: a modest basic salary, with the rest paid as allowances that did not count for provident fund or gratuity.</p>
+<p>The Codes use a common definition. Wages include basic pay, dearness allowance and retaining allowance. Specified components such as house-rent allowance, conveyance, overtime and employer contributions are excluded, <strong>but only up to a point</strong>: if the excluded components add up to more than half of total remuneration, the excess is added back and treated as wages.</p>
+<p>In short, wages are expected to be at least 50% of what an employee is paid.</p>
+<aside class="callout callout--example"><p class="callout__label">Example</p><p>An employee earns ₹1,00,000 a month, of which basic pay is ₹30,000 and allowances are ₹70,000. The allowances exceed half of total remuneration by ₹20,000. That ₹20,000 is added back, and wages for the purposes of the Codes are ₹50,000, not ₹30,000.</p></aside>
+<h2 id="where-the-cost-shows-up">Where the cost shows up</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table"><table><thead><tr><th scope="col">Area</th><th scope="col">Effect of a higher wage base</th></tr></thead><tbody><tr><td>Gratuity</td><td>Computed on wages, so the liability and the provision in your accounts may rise</td></tr><tr><td>Leave encashment</td><td>Paid on wages; the accumulated liability needs re-measurement</td></tr><tr><td>Provident fund</td><td>The contribution base may increase, depending on how contributions are currently computed</td></tr><tr><td>Overtime and bonus</td><td>Calculated with reference to wages</td></tr><tr><td>Full-and-final settlement</td><td>Time limits for paying dues on exit are tighter</td></tr></tbody></table></div>
+<p>Two further points deserve attention. <strong>Fixed-term employees</strong> become eligible for gratuity on a pro-rata basis after one year, without waiting for five. And provisions for gratuity and leave in your financial statements should be re-valued by an actuary using the new wage base, because the increase is a past-service cost that affects profit.</p>
+<h2 id="a-review-in-five-steps">A review in five steps</h2>
+<ol><li><strong>Extract the current structure.</strong> For each grade, list every pay component and classify it as included in or excluded from wages.</li><li><strong>Run the 50% test.</strong> Identify employees for whom excluded components exceed half of remuneration, and compute the add-back.</li><li><strong>Quantify the impact.</strong> Model the change in PF, gratuity, leave and bonus cost per employee and for the company, on both a monthly and an accumulated basis.</li><li><strong>Decide the response.</strong> Options include restructuring pay within the same cost-to-company, absorbing the cost, or a combination. Each has a different effect on take-home pay and should be communicated carefully.</li><li><strong>Update the paperwork.</strong> Appointment letters, HR policies, payroll software, registers and contractor agreements all refer to the old laws and need revision.</li></ol>
+<h2 id="do-not-forget-contractors-and-state-rules">Do not forget contractors and state rules</h2>
+<p>The Codes also change responsibilities towards contract labour, gig and platform workers, and inter-state migrant workers. Labour is a concurrent subject, so the rules framed by each state matter. Confirm the position for every state in which you employ people.</p>
+<h2 id="how-we-help">How we help</h2>
+<p>We run the wage-definition test across your payroll, quantify the cost, coordinate the actuarial valuation and help redesign structures. See <a href="https://iodex99.github.io/tbc/services/risk-forensic-governance/">Risk, Forensic &amp; Governance</a> and <a href="https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/">Accounting, MIS &amp; Virtual CFO</a> for payroll support.</p>]]></content:encoded>
+  </item>
+  <item>
+    <title>GSTR-9 and GSTR-9C by 31 December: a year-end reconciliation checklist</title>
+    <link>https://iodex99.github.io/tbc/insights/gstr-9-9c-year-end-reconciliation-checklist/</link>
+    <guid isPermaLink="true">https://iodex99.github.io/tbc/insights/gstr-9-9c-year-end-reconciliation-checklist/</guid>
+    <pubDate>Fri, 11 Dec 2026 03:30:00 GMT</pubDate>
+    <category>GST</category>
+    <description>The GST annual return and reconciliation statement are due by 31 December. Who must file, what to reconcile first and how to deal with differences.</description>
+    <content:encoded><![CDATA[<p>The GST annual return, <strong>GSTR-9</strong>, and the reconciliation statement, <strong>GSTR-9C</strong>, are due by <strong>31 December</strong> following the financial year. Unlike the monthly returns, they cannot be revised once filed. They are also the document a GST officer is most likely to open first in an audit or scrutiny.</p>
+<h2 id="who-has-to-file">Who has to file</h2>
+<ul><li><strong>GSTR-9</strong> applies to regular registered taxpayers. Under notifications issued for recent years it has been optional for those with aggregate turnover up to ₹2 crore.</li><li><strong>GSTR-9C</strong> is a self-certified reconciliation between the audited financial statements and the annual return. It applies where aggregate turnover exceeds ₹5 crore.</li></ul>
+<p>Aggregate turnover is computed per PAN across India, but the returns are filed <strong>for each GSTIN</strong>. Confirm the thresholds notified for the year you are filing.</p>
+<h2 id="what-the-annual-return-can-and-cannot-do">What the annual return can and cannot do</h2>
+<p>GSTR-9 is a consolidation of what was reported during the year, with room to disclose what was missed.</p>
+<ul><li><strong>Additional tax</strong> that was not paid in the monthly returns can be declared and paid, through Form DRC-03.</li><li><strong>Input-tax credit that was not claimed cannot be claimed through GSTR-9.</strong> The time limit for claiming credit for a financial year ends on 30 November of the following year.</li><li><strong>Amendments to invoices</strong> of the year had to be made in the returns filed up to the same date.</li></ul>
+<p>So by the time GSTR-9 is being prepared, the window for claiming more credit has closed. The purpose of the exercise is accuracy, not recovery.</p>
+<h2 id="reconcile-in-this-order">Reconcile in this order</h2>
+<h3 id="1-turnover">1. Turnover</h3>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table"><table><thead><tr><th scope="col">Compare</th><th scope="col">With</th></tr></thead><tbody><tr><td>Revenue in the financial statements</td><td>Outward supplies in GSTR-1</td></tr><tr><td>GSTR-1</td><td>GSTR-3B</td></tr><tr><td>E-invoices and e-way bills</td><td>Sales register</td></tr></tbody></table></div>
+<p>Explain each difference: unbilled revenue, advances, credit notes, exempt and non-GST income, stock transfers between your own registrations, and sales of fixed assets.</p>
+<h3 id="2-tax-paid">2. Tax paid</h3>
+<p>Agree output tax in the books with tax paid in GSTR-3B, rate by rate. Check <strong>reverse-charge</strong> liabilities separately, including legal fees, goods transport, director-related payments where applicable and imports of services. These are the most frequently missed.</p>
+<h3 id="3-input-tax-credit">3. Input-tax credit</h3>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table"><table><thead><tr><th scope="col">Compare</th><th scope="col">With</th></tr></thead><tbody><tr><td>ITC in the books</td><td>ITC claimed in GSTR-3B</td></tr><tr><td>ITC claimed in GSTR-3B</td><td>ITC available in GSTR-2B</td></tr></tbody></table></div>
+<p>Then test the conditions: credit on blocked items, credit attributable to exempt supplies, credit reversed for suppliers not paid within 180 days, and credit re-claimed after payment.</p>
+<h3 id="4-hsn-summary">4. HSN summary</h3>
+<p>The HSN-wise summary of outward supplies should agree with turnover and with the rates charged. After the <a href="https://iodex99.github.io/tbc/insights/gst-2-0-rate-changes-what-to-recheck/">GST 2.0 rate changes</a>, a year that spans 22 September 2025 will have the same HSN at two rates. Check that the split is right.</p>
+<h2 id="dealing-with-differences">Dealing with differences</h2>
+<ul><li><strong>Short-paid tax:</strong> pay through DRC-03 with interest, and disclose it in the return. Voluntary payment before a notice is far cheaper than after.</li><li><strong>Excess credit claimed:</strong> reverse it and pay interest where the credit was utilised.</li><li><strong>Unreconciled items:</strong> GSTR-9C requires reasons for each unreconciled difference. Write them carefully; they are a signed statement.</li></ul>
+<h2 id="late-fees-and-consequences">Late fees and consequences</h2>
+<p>A late fee accrues for each day of delay, subject to a cap linked to turnover. More significant than the fee, a missing or inconsistent annual return invites scrutiny of the whole year.</p>
+<aside class="callout callout--action"><p class="callout__label">Action</p><p>If today is in December and the reconciliation has not started, begin with turnover and reverse charge. Those two areas account for most of the tax that annual returns bring to light.</p></aside>
+<h2 id="a-simple-timetable-for-next-year">A simple timetable for next year</h2>
+<ol><li><strong>Monthly:</strong> reconcile GSTR-2B with purchases and GSTR-1 with sales.</li><li><strong>October:</strong> do a full-year review while credit can still be claimed and invoices amended, up to 30 November.</li><li><strong>After the audit is signed:</strong> prepare GSTR-9C from the audited financial statements.</li><li><strong>Early December:</strong> file, leaving time for portal delays.</li></ol>
+<h2 id="how-we-help">How we help</h2>
+<p>We prepare GSTR-9 and GSTR-9C with a complete books-to-returns reconciliation, and build the monthly matching that makes the annual return a formality. See <a href="https://iodex99.github.io/tbc/services/gst-indirect-taxes/">GST &amp; Indirect Taxes</a>.</p>]]></content:encoded>
+  </item>
+  <item>
+    <title>ITR due dates after 2026: the new 31 August deadline explained</title>
+    <link>https://iodex99.github.io/tbc/insights/itr-due-dates-31-august-deadline/</link>
+    <guid isPermaLink="true">https://iodex99.github.io/tbc/insights/itr-due-dates-31-august-deadline/</guid>
+    <pubDate>Fri, 11 Dec 2026 03:30:00 GMT</pubDate>
+    <category>Income tax</category>
+    <description>Non-audit business and professional returns (ITR-3 and ITR-4) are now due on 31 August, a month after other individual returns. The full filing calendar.</description>
+    <content:encoded><![CDATA[<p>For years, almost every individual and non-audit taxpayer shared a single income-tax deadline: 31 July. From 2026 that date has been split. Returns with <strong>business or professional income that do not require an audit</strong>, typically filed in ITR-3 or ITR-4, are now due on <strong>31 August</strong>.</p>
+<p>The change recognises something practitioners have long known: a return with a profit and loss account behind it takes longer to prepare than one built from a Form 16.</p>
+<h2 id="the-filing-calendar-at-a-glance">The filing calendar at a glance</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table"><table><thead><tr><th scope="col">Category of taxpayer</th><th scope="col">Indicative due date</th></tr></thead><tbody><tr><td>Individuals and others with no business income</td><td>31 July</td></tr><tr><td>Non-audit business and professional returns (ITR-3 / ITR-4)</td><td>31 August (new from 2026)</td></tr><tr><td>Tax-audit report</td><td>30 September</td></tr><tr><td>Returns of taxpayers whose accounts are audited</td><td>31 October</td></tr><tr><td>Returns in transfer-pricing cases</td><td>30 November</td></tr><tr><td>Belated return</td><td>31 December</td></tr><tr><td>Revised return</td><td>31 March</td></tr></tbody></table></div>
+<p>These are the dates for regular filers under current law. <strong>Dates can be extended by notification.</strong> For FY 2025-26, for example, the CBDT moved the tax-audit report to 21 October 2026 and audit-case returns to 21 November 2026. Always confirm the position for the year you are filing.</p>
+<h2 id="who-gets-the-extra-month">Who gets the extra month</h2>
+<p>The 31 August date applies to taxpayers who have income under the head of business or profession and are <strong>not</strong> required to have their accounts audited. That includes:</p>
+<ul><li>proprietors and freelancers maintaining regular books below the audit threshold</li><li>professionals and small businesses using the presumptive taxation scheme</li><li>partners in firms, where the firm itself is not subject to audit</li></ul>
+<p>Salaried individuals, pensioners and those with only house-property, capital-gains or other-source income remain on 31 July.</p>
+<h2 id="why-the-date-you-file-on-still-matters">Why the date you file on still matters</h2>
+<p>Filing by the due date is not only about avoiding a late fee.</p>
+<ul><li><strong>Interest</strong> runs on unpaid tax from the due date.</li><li><strong>Losses</strong> under most heads can be carried forward only if the return is filed on time.</li><li><strong>Refunds</strong> are processed sooner, and interest on refunds depends on the filing date.</li><li><strong>Regime and deduction choices</strong> can be restricted in a belated return.</li></ul>
+<h2 id="a-workable-timetable-for-business-returns">A workable timetable for business returns</h2>
+<p>An extra month helps only if it is used for reconciliation and not for delay. A timetable that works:</p>
+<ol><li><strong>By 30 April:</strong> close the books for the year and finalise stock, debtors and creditors.</li><li><strong>By 31 May:</strong> Q4 TDS returns are filed by deductors. From early June, your Form 26AS and Annual Information Statement are substantially complete.</li><li><strong>June:</strong> <a href="https://iodex99.github.io/tbc/insights/reconcile-before-you-file-ais-26as-gstr-2b/">reconcile AIS, Form 26AS and GST returns with the books</a>. Turnover in the income-tax return should be explainable against turnover in GSTR-3B.</li><li><strong>July:</strong> finalise the computation, pay any self-assessment tax, and file.</li><li><strong>August:</strong> keep as a buffer, not as the plan.</li></ol>
+<aside class="callout callout--note"><p class="callout__label">Note</p><p>The first <a href="https://iodex99.github.io/tbc/insights/advance-tax-instalments-15-45-75-100/">advance-tax instalment</a> for the next year falls on 15 June, in the middle of return season. Plan cash for both.</p></aside>
+<h2 id="how-we-help">How we help</h2>
+<p>We run return season on a calendar: document requests in April, reconciliation in June, filing well before the due date. See <a href="https://iodex99.github.io/tbc/services/direct-taxation/">Direct Taxation</a> and the full <a href="https://iodex99.github.io/tbc/compliance-calendar/">compliance calendar</a>.</p>]]></content:encoded>
+  </item>
+  <item>
+    <title>Reconcile before you file: AIS, Form 26AS, GSTR-2B and your books</title>
+    <link>https://iodex99.github.io/tbc/insights/reconcile-before-you-file-ais-26as-gstr-2b/</link>
+    <guid isPermaLink="true">https://iodex99.github.io/tbc/insights/reconcile-before-you-file-ais-26as-gstr-2b/</guid>
+    <pubDate>Fri, 11 Dec 2026 03:30:00 GMT</pubDate>
+    <category>Compliance</category>
+    <description>Tax notices are increasingly generated by automated data matching. How to reconcile AIS, Form 26AS and GSTR-2B with your books before you file.</description>
+    <content:encoded><![CDATA[<p>Compliance in India now runs at national scale. More than <strong>7.8 crore</strong> income-tax returns were filed for AY 2026-27, there are about <strong>1.67 crore</strong> active GST taxpayers, and over <strong>155 crore</strong> e-way bills were generated in FY 2025-26. Returns, GST filings, e-invoices and e-way bills flow into connected government systems.</p>
+<p>At that scale nobody reads your return. A system compares it with what others have reported about you, flags the differences, and a notice follows. <strong>Reconciled books are the first line of defence.</strong></p>
+<h2 id="the-three-statements-that-matter">The three statements that matter</h2>
+<h3 id="annual-information-statement-ais">Annual Information Statement (AIS)</h3>
+<p>The AIS lists what third parties have reported against your PAN: salary, interest, dividends, securities and mutual-fund transactions, property purchases and sales, foreign remittances, high-value spending and more. It is the department's view of your year.</p>
+<h3 id="form-26as">Form 26AS</h3>
+<p>The tax-credit statement: tax deducted at source, tax collected at source, advance tax and self-assessment tax paid. Credit claimed in the return should agree with it.</p>
+<h3 id="gstr-2b">GSTR-2B</h3>
+<p>The auto-generated statement of input-tax credit, built from your suppliers' filings. Credit is available only for invoices that appear in it.</p>
+<h2 id="what-to-match-and-with-what">What to match, and with what</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table"><table><thead><tr><th scope="col">Compare</th><th scope="col">With</th><th scope="col">Typical differences</th></tr></thead><tbody><tr><td>Turnover in the books</td><td>GSTR-1 and GSTR-3B</td><td>Advances, credit notes, exempt and non-GST income, timing</td></tr><tr><td>Turnover in the income-tax return</td><td>GST turnover and receipts in Form 26AS</td><td>Reimbursements, GST component, year-end cut-off</td></tr><tr><td>TDS receivable in the books</td><td>Form 26AS</td><td>Deductor has not filed, wrong PAN, wrong year</td></tr><tr><td>Interest and dividend income</td><td>AIS</td><td>Accrued interest, joint accounts, reinvested dividends</td></tr><tr><td>Capital gains</td><td>AIS and broker statements</td><td>Cost of acquisition missing, corporate actions</td></tr><tr><td>Purchase register</td><td>GSTR-2B</td><td>Supplier has not filed, wrong GSTIN, invoice in a later month</td></tr><tr><td>E-invoices and e-way bills</td><td>Sales register</td><td>Cancelled invoices, value or quantity mismatch</td></tr></tbody></table></div>
+<h2 id="a-monthly-routine">A monthly routine</h2>
+<ol><li><strong>Download GSTR-2B</strong> when it is generated each month and match it to the purchase register, invoice by invoice.</li><li><strong>List missing invoices by supplier</strong> and follow up before claiming credit.</li><li><strong>Tie GSTR-1 to the sales ledger</strong> before filing, and GSTR-3B to GSTR-1.</li><li><strong>Check TDS credits quarterly</strong> in Form 26AS, after deductors have filed their returns.</li><li><strong>Review the AIS</strong> at least twice: once in the last quarter for planning, and again before filing the return.</li></ol>
+<h2 id="when-the-ais-is-wrong">When the AIS is wrong</h2>
+<p>The AIS is not always right. Duplicate entries, transactions of a joint holder and wrongly quoted PANs are common. The portal allows you to submit feedback on each entry, for example that the information relates to another person or is a duplicate. Do this <strong>before</strong> filing, and keep your working, so that the reason for any difference is on record.</p>
+<aside class="callout callout--key-point"><p class="callout__label">Key point</p><p>A difference is not a problem. An <em>unexplained</em> difference is. The aim of reconciliation is a file in which every gap between your books and the government's data has a reason written next to it.</p></aside>
+<h2 id="what-good-looks-like-at-year-end">What good looks like at year-end</h2>
+<ul><li>A turnover reconciliation between the financial statements, GST returns and the income-tax return</li><li>An ITC reconciliation between the books, GSTR-2B and GSTR-3B</li><li>A TDS reconciliation between receivables in the books and Form 26AS</li><li>An AIS review note explaining each entry that is not in the return as reported</li></ul>
+<p>With these four documents on file, most notices can be answered the day they arrive.</p>
+<h2 id="how-we-help">How we help</h2>
+<p>Monthly closing, GST matching and pre-filing AIS reviews are built into our engagements. See <a href="https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/">Accounting, MIS &amp; Virtual CFO</a>, <a href="https://iodex99.github.io/tbc/services/gst-indirect-taxes/">GST &amp; Indirect Taxes</a> and <a href="https://iodex99.github.io/tbc/services/direct-taxation/">Direct Taxation</a>.</p>]]></content:encoded>
+  </item>
+  <item>
+    <title>Advance tax in four instalments: 15%, 45%, 75% and 100%</title>
+    <link>https://iodex99.github.io/tbc/insights/advance-tax-instalments-15-45-75-100/</link>
+    <guid isPermaLink="true">https://iodex99.github.io/tbc/insights/advance-tax-instalments-15-45-75-100/</guid>
+    <pubDate>Fri, 11 Dec 2026 03:30:00 GMT</pubDate>
+    <category>Income tax</category>
+    <description>Who has to pay advance tax, the four due dates, how each instalment is computed and how interest applies when payments fall short. With a worked example.</description>
+    <content:encoded><![CDATA[<p>Advance tax is income tax paid during the year in which the income is earned, instead of in one amount when the return is filed. It applies when your <strong>estimated tax liability for the year, after TDS and TCS, is ₹10,000 or more</strong>.</p>
+<p>Salaried employees rarely notice it, because the employer deducts tax every month. Businesses, professionals, investors with capital gains, landlords and anyone with significant income on which tax is not deducted need to plan for it.</p>
+<h2 id="the-four-due-dates">The four due dates</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table"><table><thead><tr><th scope="col">Due date</th><th scope="col">Cumulative tax to be paid</th></tr></thead><tbody><tr><td>15 June</td><td>15% of the year's liability</td></tr><tr><td>15 September</td><td>45%</td></tr><tr><td>15 December</td><td>75%</td></tr><tr><td>15 March</td><td>100%</td></tr></tbody></table></div>
+<p>The percentages are cumulative. By 15 September you should have paid 45% of the year's estimated tax in total, not 45% in addition to the first 15%.</p>
+<h2 id="who-is-treated-differently">Who is treated differently</h2>
+<ul><li><strong>Presumptive taxation:</strong> eligible businesses and professionals who opt for the presumptive scheme pay the whole of their advance tax in one instalment, by <strong>15 March</strong>.</li><li><strong>Senior citizens:</strong> a resident individual aged 60 or above with no income from business or profession is not required to pay advance tax.</li><li><strong>Salaried employees:</strong> where all income is salary and tax is deducted correctly, nothing further is due. Other income, such as interest, rent or capital gains, should be reported to the employer or covered by advance tax.</li></ul>
+<h2 id="a-worked-example">A worked example</h2>
+<p>A consultant estimates total tax for the year at ₹4,00,000. Clients are expected to deduct TDS of ₹1,00,000. The advance-tax liability is therefore ₹3,00,000.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table"><table><thead><tr><th scope="col">By</th><th scope="col">Cumulative</th><th scope="col">Instalment</th></tr></thead><tbody><tr><td>15 June</td><td>₹45,000</td><td>₹45,000</td></tr><tr><td>15 September</td><td>₹1,35,000</td><td>₹90,000</td></tr><tr><td>15 December</td><td>₹2,25,000</td><td>₹90,000</td></tr><tr><td>15 March</td><td>₹3,00,000</td><td>₹75,000</td></tr></tbody></table></div>
+<p>You can run your own numbers in the <a href="https://iodex99.github.io/tbc/tools/advance-tax-calculator/">advance-tax calculator</a>.</p>
+<h2 id="what-happens-if-you-pay-late-or-short">What happens if you pay late or short</h2>
+<p>Interest is charged at <strong>1% per month</strong> in two ways:</p>
+<ul><li><strong>For deferring an instalment:</strong> where the amount paid by a due date is less than the required cumulative percentage, interest applies on the shortfall for that instalment period.</li><li><strong>For an overall shortfall:</strong> where advance tax paid during the year is less than 90% of the assessed tax, interest applies on the shortfall from 1 April after the year-end until the tax is paid.</li></ul>
+<p>Both are simple interest and neither is deductible. A limited relief exists for income that could not have been foreseen, such as a capital gain arising late in the year: if tax on it is paid in the remaining instalments, or by 31 March where no instalment remains, interest for deferment is not charged on that part.</p>
+<h2 id="estimating-well">Estimating well</h2>
+<p>Advance tax is paid on an estimate, and the estimate will change. A workable approach:</p>
+<ol><li><strong>Start from last year's tax</strong> and adjust for known changes in income and rates.</li><li><strong>Re-estimate before each due date</strong> using actual results to date. The September and December instalments are the chance to correct the June figure.</li><li><strong>Add one-off income as it arises:</strong> a property sale, a large redemption, a bonus.</li><li><strong>Deduct only TDS you are confident of.</strong> Check Form 26AS; tax that a client has deducted but not deposited is not yet credit.</li><li><strong>Keep the working.</strong> A short note on the assumptions behind each instalment is useful if interest is later questioned.</li></ol>
+<aside class="callout callout--note"><p class="callout__label">Note</p><p>15 June falls within return season and 15 March within year-end closing. Put all four dates in your cash-flow forecast at the start of the year.</p></aside>
+<h2 id="how-we-help">How we help</h2>
+<p>We compute each instalment ahead of the due date, with a note on the assumptions used, and track payments against the <a href="https://iodex99.github.io/tbc/compliance-calendar/">compliance calendar</a>. See <a href="https://iodex99.github.io/tbc/services/direct-taxation/">Direct Taxation</a>.</p>]]></content:encoded>
+  </item>
+  <item>
+    <title>DPDP Act readiness for finance and HR teams: a plan to 13 May 2027</title>
+    <link>https://iodex99.github.io/tbc/insights/dpdp-act-readiness-finance-hr/</link>
+    <guid isPermaLink="true">https://iodex99.github.io/tbc/insights/dpdp-act-readiness-finance-hr/</guid>
+    <pubDate>Fri, 11 Dec 2026 03:30:00 GMT</pubDate>
+    <category>Data protection</category>
+    <description>India's data-protection rules were notified in November 2025; all obligations and penalties apply from 13 May 2027. What finance and HR teams should do now.</description>
+    <content:encoded><![CDATA[<p>The rules under the Digital Personal Data Protection Act, 2023 were notified in <strong>November 2025</strong>, starting an 18-month runway. From <strong>13 May 2027</strong>, all obligations and penalties under the Act apply.</p>
+<p>Data protection is often treated as an IT or legal project. In most small and mid-sized businesses, though, the largest stores of personal data sit with two teams: <strong>finance and HR</strong>.</p>
+<h2 id="what-finance-and-hr-actually-hold">What finance and HR actually hold</h2>
+<ul><li><strong>Payroll records:</strong> names, addresses, PAN, Aadhaar, bank accounts, salaries, family and nominee details</li><li><strong>Recruitment files:</strong> CVs, background checks, previous salary slips</li><li><strong>Vendor and customer KYC:</strong> identity documents and bank details of proprietors, partners and directors</li><li><strong>Expense claims and travel records</strong></li><li><strong>Medical information</strong> collected for insurance and leave</li><li><strong>Tax documents:</strong> Form 16s, investment proofs, rent receipts with landlord PANs</li></ul>
+<p>All of this is personal data. Much of it has been collected for years, copied into spreadsheets and email, and never deleted.</p>
+<h2 id="the-core-obligations-in-plain-terms">The core obligations, in plain terms</h2>
+<p><strong>Tell people what you collect and why.</strong> Individuals must be given a clear notice describing the personal data being collected and the purpose.</p>
+<p><strong>Have a lawful basis.</strong> Processing needs consent or must fall within the legitimate uses the Act recognises, which include certain employment purposes and compliance with law. Do not assume that everything an employer does is automatically covered.</p>
+<p><strong>Keep it secure.</strong> Reasonable security safeguards are mandatory. A failure here carries the heaviest penalty in the Act, which can extend to ₹250 crore.</p>
+<p><strong>Do not keep it forever.</strong> Personal data should be erased once the purpose is served and no law requires it to be retained. Tax and company law prescribe retention periods for many records; beyond those, there should be a deletion routine.</p>
+<p><strong>Report breaches.</strong> A personal-data breach must be notified to the Data Protection Board and to the affected individuals.</p>
+<p><strong>Control your processors.</strong> Payroll bureaus, HR software providers, background-check agencies and outsourced accountants process data on your behalf. You remain responsible, and the contract with each should say what they may do with the data and how they protect it.</p>
+<h2 id="a-readiness-plan">A readiness plan</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table"><table><thead><tr><th scope="col">When</th><th scope="col">What to do</th></tr></thead><tbody><tr><td>Now</td><td>Build a data inventory: what personal data finance and HR hold, where it is stored, who can access it and who it is shared with</td></tr><tr><td>Next 2 months</td><td>Draft or update privacy notices for employees, candidates, vendors and customers</td></tr><tr><td>Next 3 months</td><td>Restrict access, move files out of email and personal drives, and enable basic controls such as multi-factor authentication</td></tr><tr><td>Next 4 months</td><td>Review contracts with payroll, HR-tech and accounting vendors and add data-protection clauses</td></tr><tr><td>Before May 2027</td><td>Set retention periods, run the first deletion cycle, and test the breach-response process</td></tr></tbody></table></div>
+<aside class="callout callout--note"><p class="callout__label">Note</p><p>Your chartered accountants are also a processor of your data. Ask how documents are exchanged and stored. Ours are handled through access-controlled cloud folders, not loose email attachments.</p></aside>
+<h2 id="three-quick-wins">Three quick wins</h2>
+<ol><li><strong>Stop emailing payroll files.</strong> Share them through a folder with named access.</li><li><strong>Mask what you do not need.</strong> A vendor master rarely needs a full Aadhaar number.</li><li><strong>Delete old recruitment data.</strong> CVs of candidates who were not hired are among the easiest records to justify removing.</li></ol>
+<h2 id="how-we-help">How we help</h2>
+<p>We run DPDP gap assessments for finance and HR data: the inventory, the notices, the access review and a dated action plan. See <a href="https://iodex99.github.io/tbc/services/risk-forensic-governance/">Risk, Forensic &amp; Governance</a>.</p>]]></content:encoded>
+  </item>
+  <item>
+    <title>NRI selling property in India: TDS, capital gains and repatriation</title>
+    <link>https://iodex99.github.io/tbc/insights/nri-selling-property-in-india-tds-capital-gains-repatriation/</link>
+    <guid isPermaLink="true">https://iodex99.github.io/tbc/insights/nri-selling-property-in-india-tds-capital-gains-repatriation/</guid>
+    <pubDate>Fri, 11 Dec 2026 03:30:00 GMT</pubDate>
+    <category>NRI &amp; FEMA</category>
+    <description>For non-residents selling property in India: how the buyer withholds tax, how a lower-deduction certificate reduces it, and how to send the money abroad.</description>
+    <content:encoded><![CDATA[<p>Selling a house or a plot in India is simple enough for a resident. For a non-resident Indian the same sale involves three separate questions: how much tax the buyer must withhold, how much tax is actually due, and how the money can leave the country. They are best answered in that order, and <strong>before</strong> the agreement to sell is signed.</p>
+<h2 id="1-the-buyer-withholds-tax-and-on-what-amount">1. The buyer withholds tax, and on what amount</h2>
+<p>When the seller is a non-resident, the buyer is required to deduct tax at source at the <strong>rates in force</strong> on the sum paid. This is different from, and much higher than, the 1% that applies when a resident sells property.</p>
+<p>Unless something is done beforehand, buyers and their advisers commonly apply the rate to the <strong>entire sale consideration</strong>, not to the gain. On a property held for decades the tax withheld can be several times the tax actually payable. The excess comes back only as a refund, after a return is filed and processed.</p>
+<p>Two practical points for the buyer: the buyer needs a TAN to deduct and deposit this tax, must file a TDS return, and must issue a TDS certificate to the seller.</p>
+<h2 id="2-the-lower-deduction-certificate">2. The lower-deduction certificate</h2>
+<p>The remedy is a <strong>certificate for lower or nil deduction</strong>, applied for online by the seller to the income-tax department. The application sets out the sale price, the cost of acquisition and the computation of the gain. If satisfied, the officer issues a certificate specifying the rate at which the buyer should deduct.</p>
+<ul><li>Apply as soon as the price and the buyer are settled. Processing takes several weeks.</li><li>The certificate is issued for a specific buyer and transaction. Share the buyer's TAN in the application.</li><li>Keep the purchase deed, payment proofs, improvement bills and, for inherited property, the previous owner's documents ready.</li></ul>
+<h2 id="3-computing-the-capital-gain">3. Computing the capital gain</h2>
+<ul><li><strong>Holding period:</strong> immovable property held for more than 24 months is a long-term capital asset.</li><li><strong>Rate:</strong> long-term gains on property are currently taxed at 12.5% without indexation, plus applicable surcharge and cess. Short-term gains are taxed at the slab rates.</li><li><strong>Inherited property:</strong> the cost and the holding period of the previous owner are taken into account.</li><li><strong>Reinvestment reliefs:</strong> exemptions may be available for reinvesting in a residential house in India or in specified bonds, subject to conditions, limits and time periods.</li><li><strong>Treaty:</strong> gains on immovable property are generally taxable in the country where the property is located. Your country of residence may also tax the gain and allow a credit for Indian tax.</li></ul>
+<aside class="callout callout--note"><p class="callout__label">Note</p><p>Section numbers changed when the Income-tax Act, 2025 replaced the 1961 Act on 1 April 2026. If you are reading older guidance, map its references to the new Act for sales in tax year 2026-27 onwards.</p></aside>
+<h2 id="4-repatriating-the-proceeds">4. Repatriating the proceeds</h2>
+<p>Sale proceeds are credited to the seller's <strong>NRO account</strong>. Under current FEMA rules, an NRI can remit up to <strong>USD 1 million per financial year</strong> from NRO balances, including sale proceeds of assets, subject to payment of taxes.</p>
+<p>The bank will ask for:</p>
+<ul><li><strong>Form 15CA</strong>, an online declaration by the remitter</li><li><strong>Form 15CB</strong>, a chartered accountant's certificate on the taxability of the remittance, where required</li><li>the sale deed, the TDS certificate and proof of the source of the original purchase</li></ul>
+<p>Where the property was bought with foreign-exchange funds, separate rules allow repatriation of the amount originally remitted, for a limited number of residential properties.</p>
+<h2 id="5-file-the-return">5. File the return</h2>
+<p>Even where tax was deducted at the right rate, the seller should file an Indian income-tax return for the year of sale. It reports the gain, claims exemptions and the credit for tax withheld, and is the only way to obtain a refund.</p>
+<h2 id="a-timeline-that-works">A timeline that works</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table"><table><thead><tr><th scope="col">Stage</th><th scope="col">Action</th></tr></thead><tbody><tr><td>Before listing</td><td>Confirm residential status; collect title and cost documents</td></tr><tr><td>On agreeing a price</td><td>Apply for the lower-deduction certificate</td></tr><tr><td>At registration</td><td>Buyer deducts tax at the certified rate and deposits it</td></tr><tr><td>After the sale</td><td>Obtain the TDS certificate; plan any reinvestment within the time limits</td></tr><tr><td>For remittance</td><td>Forms 15CA and 15CB; submit documents to the bank</td></tr><tr><td>After year-end</td><td>File the return and track any refund</td></tr></tbody></table></div>
+<h2 id="how-we-help">How we help</h2>
+<p>We handle the certificate application, the capital-gains computation, Forms 15CA and 15CB and the return, remotely and end to end. See <a href="https://iodex99.github.io/tbc/services/fema-international-nri/">FEMA, International &amp; NRI</a> and our page for <a href="https://iodex99.github.io/tbc/who-we-serve/#nris-global-indians">NRIs and global Indians</a>.</p>]]></content:encoded>
+  </item>
+  <item>
+    <title>Start-up compliance checklist: from incorporation to the first funding round</title>
+    <link>https://iodex99.github.io/tbc/insights/start-up-compliance-checklist-incorporation-to-funding/</link>
+    <guid isPermaLink="true">https://iodex99.github.io/tbc/insights/start-up-compliance-checklist-incorporation-to-funding/</guid>
+    <pubDate>Fri, 11 Dec 2026 03:30:00 GMT</pubDate>
+    <category>Start-ups</category>
+    <description>What a private limited start-up must do in its first 30, 60 and 180 days, every year after, and when it raises money: company-law, tax and FEMA steps.</description>
+    <content:encoded><![CDATA[<p>Investors do not expect a young company to be profitable. They do expect it to be clean: shares issued properly, filings up to date, and books that reconcile. Almost every problem found in early-stage due diligence traces back to a step that was skipped in the first year.</p>
+<p>This checklist assumes a <strong>private limited company</strong>, the form most start-ups choose when they plan to raise equity.</p>
+<h2 id="the-first-180-days">The first 180 days</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table"><table><thead><tr><th scope="col">When</th><th scope="col">What</th></tr></thead><tbody><tr><td>Within 30 days of incorporation</td><td>Hold the first board meeting; appoint the first auditor</td></tr><tr><td>Within 60 days</td><td>Issue share certificates to the subscribers, after their subscription money is received</td></tr><tr><td>Within 180 days</td><td>File the declaration of commencement of business (Form INC-20A)</td></tr><tr><td>As soon as practical</td><td>Open the bank account, set up statutory registers, obtain GST registration if required, and register under the applicable shops-and-establishments and professional-tax laws</td></tr></tbody></table></div>
+<p>Two voluntary registrations are worth doing early: <strong>Udyam</strong> registration as an MSME, and <strong>DPIIT recognition</strong> under Start-up India, which is the gateway to several start-up benefits.</p>
+<h2 id="every-year">Every year</h2>
+<ul><li><strong>Board meetings:</strong> a company that qualifies as a start-up or small company may hold one meeting in each half of the calendar year, at least 90 days apart. Others need four a year.</li><li><strong>Annual general meeting:</strong> within six months of the year-end, that is, by 30 September.</li><li><strong>AOC-4:</strong> financial statements, within 30 days of the AGM.</li><li><strong>MGT-7 or MGT-7A:</strong> annual return, within 60 days of the AGM.</li><li><strong>DIR-3 KYC:</strong> for every director, by 30 September.</li><li><strong>DPT-3:</strong> return of deposits and exempted loans, by 30 June.</li><li><strong>Income-tax return</strong> and, where applicable, tax audit and transfer-pricing reports.</li><li><strong>Monthly and quarterly:</strong> GST returns, TDS deposits and returns, PF and ESI.</li></ul>
+<p>The dates are on our <a href="https://iodex99.github.io/tbc/compliance-calendar/">compliance calendar</a>.</p>
+<h2 id="when-you-raise-money">When you raise money</h2>
+<p>A funding round is a sequence of filings, each with its own deadline.</p>
+<ol><li><strong>Check the authorised capital.</strong> Increase it first if the new shares will not fit, and file the increase with the MCA within 30 days.</li><li><strong>Get the valuation.</strong> A valuation report is needed for the issue of shares, and the pricing guidelines under FEMA apply when the investor is a non-resident.</li><li><strong>Pass the resolutions.</strong> Board and shareholder approvals, with the special resolution filed with the MCA.</li><li><strong>Issue the offer letter</strong> for a private placement, and receive the money in a <strong>separate bank account</strong> through banking channels, from the investor's own account.</li><li><strong>Allot the shares</strong> within the permitted period and file the <strong>return of allotment (PAS-3) within 15 days</strong> of allotment. The money cannot be used until this is filed.</li><li><strong>Report foreign investment</strong> in <strong>Form FC-GPR within 30 days</strong> of allotment, if any investor is a non-resident.</li><li><strong>Issue share certificates</strong> or credit the shares in dematerialised form, and update the register of members.</li></ol>
+<aside class="callout callout--caution"><p class="callout__label">Caution</p><p>The most common diligence finding in early-stage companies is money received from an investor before the paperwork was in place. If shares are not allotted within the permitted period, the money has to be refunded, and unallotted share application money can be treated as a deposit.</p></aside>
+<h2 id="esops">ESOPs</h2>
+<p>An employee stock option plan needs a scheme approved by a special resolution, a valuation, and disclosures in the board's report. Options are taxed in the employee's hands as a perquisite when they are exercised, and again as capital gains when the shares are sold. Eligible start-ups can defer the perquisite tax. Keep a grant register from the first grant: reconstructing vesting schedules later is slow and error-prone.</p>
+<h2 id="tax-points-founders-ask-about">Tax points founders ask about</h2>
+<ul><li><strong>Start-up tax holiday:</strong> an eligible, DPIIT-recognised start-up can apply for a deduction of profits for three consecutive years out of its first ten. It requires a separate certification, and it helps only once there are profits.</li><li><strong>Angel tax:</strong> the provision that taxed share premium above fair value was withdrawn from financial year 2024-25. Valuation is still required under company law and FEMA.</li><li><strong>TDS:</strong> start-ups regularly miss tax deduction on rent, contractor payments, professional fees and payments to non-residents. Set up TDS from the first month.</li></ul>
+<h2 id="what-investors-will-ask-for">What investors will ask for</h2>
+<ul><li>Incorporation documents, registers and minutes</li><li>A cap table that agrees with MCA filings</li><li>Founder agreements, employment contracts and IP assignments</li><li>Financial statements, MIS and tax filings to date</li><li>Proof that statutory dues are paid</li></ul>
+<h2 id="how-we-help">How we help</h2>
+<p>We incorporate start-ups, keep their records and books investor-ready, and run the filings around each round. See <a href="https://iodex99.github.io/tbc/services/corporate-roc-compliance/">Corporate &amp; ROC Compliance</a>, <a href="https://iodex99.github.io/tbc/services/advisory-transactions/">Advisory &amp; Transactions</a> and our page for <a href="https://iodex99.github.io/tbc/who-we-serve/#start-ups-founders">start-ups and founders</a>.</p>]]></content:encoded>
+  </item>
+  <item>
+    <title>The MSME 45-day payment rule and Form MSME-1: what buyers must track</title>
+    <link>https://iodex99.github.io/tbc/insights/msme-45-day-payment-rule-and-msme-1/</link>
+    <guid isPermaLink="true">https://iodex99.github.io/tbc/insights/msme-45-day-payment-rule-and-msme-1/</guid>
+    <pubDate>Fri, 11 Dec 2026 03:30:00 GMT</pubDate>
+    <category>Compliance</category>
+    <description>Delayed payments to micro and small enterprises can cost a buyer its tax deduction, attract compound interest and require half-yearly reporting in MSME-1.</description>
+    <content:encoded><![CDATA[<p>Paying suppliers late used to be a matter between buyer and seller. When the supplier is a <strong>micro or small enterprise</strong>, it now has three separate consequences for the buyer: a disallowance in the income-tax computation, compound interest under the MSME law, and a half-yearly return to the Registrar of Companies.</p>
+<h2 id="the-payment-time-limit">The payment time limit</h2>
+<p>Under the Micro, Small and Medium Enterprises Development Act, 2006, a buyer must pay a micro or small supplier:</p>
+<ul><li>within the period <strong>agreed in writing, which cannot exceed 45 days</strong>, or</li><li>within <strong>15 days</strong> where there is no written agreement.</li></ul>
+<p>Time runs from the day of acceptance, or deemed acceptance, of the goods or services.</p>
+<h2 id="consequence-1-the-tax-deduction-moves-to-the-year-of-payment">Consequence 1: the tax deduction moves to the year of payment</h2>
+<p>An amount payable to a micro or small enterprise is deductible in the year it is incurred <strong>only if it is paid within the time limit above</strong>. If it is paid later, the deduction is allowed in the year of actual payment.</p>
+<p>The rule was introduced as section 43B(h) of the Income-tax Act, 1961 and continues under the corresponding provision of the Income-tax Act, 2025.</p>
+<aside class="callout callout--example"><p class="callout__label">Example</p><p>Goods are received from a small enterprise on 20 February, with 45 days' credit. The payment is due on 6 April. If it is paid by then, the expense is deductible in the year ending 31 March even though it was outstanding at year-end. If it is paid on 20 April, the deduction shifts to the following year.</p></aside>
+<p>For a business with large year-end creditors, the timing difference can produce a significant, and avoidable, tax outflow.</p>
+<h2 id="consequence-2-compound-interest">Consequence 2: compound interest</h2>
+<p>Where payment is delayed, the buyer is liable to pay <strong>compound interest with monthly rests at three times the bank rate</strong> notified by the Reserve Bank of India, whatever the contract says. This interest is <strong>not deductible</strong> for income-tax purposes, and it must be disclosed in the notes to the financial statements.</p>
+<h2 id="consequence-3-form-msme-1">Consequence 3: Form MSME-1</h2>
+<p>A company that has received goods or services from micro or small enterprises and whose payments are outstanding for <strong>more than 45 days</strong> must file <strong>Form MSME-1</strong> with the MCA every half-year:</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table"><table><thead><tr><th scope="col">Period</th><th scope="col">Due date</th></tr></thead><tbody><tr><td>October to March</td><td>30 April</td></tr><tr><td>April to September</td><td>31 October</td></tr></tbody></table></div>
+<p>The form lists the amounts due and the reasons for delay.</p>
+<h2 id="who-counts-as-micro-or-small">Who counts as micro or small</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table"><table><thead><tr><th scope="col">Category</th><th scope="col">Investment in plant and machinery</th><th scope="col">Turnover</th></tr></thead><tbody><tr><td>Micro</td><td>Up to ₹2.5 crore</td><td>Up to ₹10 crore</td></tr><tr><td>Small</td><td>Up to ₹25 crore</td><td>Up to ₹100 crore</td></tr></tbody></table></div>
+<p>The limits above apply from 1 April 2025. <strong>Medium enterprises are not covered</strong> by the payment rule. The supplier's status is established by its <strong>Udyam registration</strong>. The position of suppliers registered as traders needs to be checked separately, as their registration is recognised for limited purposes.</p>
+<h2 id="what-to-put-in-place">What to put in place</h2>
+<ol><li><strong>Collect Udyam certificates.</strong> Ask every supplier for its registration and category, and record both in the vendor master. Refresh the confirmation each year, because classifications change.</li><li><strong>Tag micro and small vendors</strong> in the accounting system so that their bills can be aged separately.</li><li><strong>Put credit terms in writing.</strong> Without a written agreement the limit is 15 days, not 45.</li><li><strong>Record the acceptance date,</strong> not just the invoice date, since the limit runs from acceptance.</li><li><strong>Review ageing before year-end.</strong> In March, list every micro and small creditor and the date by which each must be paid to preserve the deduction.</li><li><strong>Compute interest on delays</strong> for disclosure, and add it back in the tax computation.</li><li><strong>File MSME-1</strong> by 30 April and 31 October.</li></ol>
+<h2 id="if-you-are-the-supplier">If you are the supplier</h2>
+<p>Register on the Udyam portal, print the registration number on invoices, and state credit terms clearly. Delayed-payment disputes can be referred to the Micro and Small Enterprises Facilitation Council.</p>
+<h2 id="how-we-help">How we help</h2>
+<p>We build MSME tagging and creditor ageing into monthly closing, run the year-end payment review and file MSME-1. See <a href="https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/">Accounting, MIS &amp; Virtual CFO</a> and <a href="https://iodex99.github.io/tbc/services/corporate-roc-compliance/">Corporate &amp; ROC Compliance</a>.</p>]]></content:encoded>
+  </item>
+  <item>
+    <title>Virtual CFO: when a growing business needs one, and what to expect</title>
+    <link>https://iodex99.github.io/tbc/insights/virtual-cfo-when-a-growing-business-needs-one/</link>
+    <guid isPermaLink="true">https://iodex99.github.io/tbc/insights/virtual-cfo-when-a-growing-business-needs-one/</guid>
+    <pubDate>Fri, 11 Dec 2026 03:30:00 GMT</pubDate>
+    <category>Virtual CFO</category>
+    <description>A Virtual CFO gives a growing company finance leadership without a full-time hire. The signs you need one and what the role covers month by month.</description>
+    <content:encoded><![CDATA[<p>Most businesses hire in a predictable order: first someone to raise invoices, then an accountant, then a finance manager. The chief financial officer comes last, often years after the business first needed one. A <strong>Virtual CFO</strong> fills that gap: part-time finance leadership from an outside professional, for companies that need the judgement of a finance head but not yet the full-time cost.</p>
+<h2 id="accounting-tells-you-what-happened-a-cfo-asks-what-happens-next">Accounting tells you what happened. A CFO asks what happens next.</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table"><table><thead><tr><th scope="col"></th><th scope="col">Accounting function</th><th scope="col">CFO function</th></tr></thead><tbody><tr><td>Question</td><td>What did we earn and owe?</td><td>What should we do about it?</td></tr><tr><td>Output</td><td>Books, returns, financial statements</td><td>MIS, forecasts, decisions</td></tr><tr><td>Horizon</td><td>Last month, last year</td><td>Next quarter, next three years</td></tr><tr><td>Audience</td><td>Tax authorities, auditors</td><td>Owners, board, lenders, investors</td></tr></tbody></table></div>
+<p>Both are necessary. The first without the second produces compliant books that nobody uses.</p>
+<h2 id="seven-signs-you-have-reached-that-point">Seven signs you have reached that point</h2>
+<ol><li><strong>You see your numbers once a year,</strong> when the auditor sends the financial statements.</li><li><strong>Profit is up but cash is tight,</strong> and nobody can explain why in one page.</li><li><strong>A lender or investor has asked for monthly reporting,</strong> and producing it takes a week of late nights.</li><li><strong>Pricing and hiring decisions are made on instinct,</strong> without margin or break-even analysis.</li><li><strong>You are planning to raise money</strong> and do not have a model, a data room or a clean cap table.</li><li><strong>Compliance is handled by several people and firms,</strong> and no one has the whole picture.</li><li><strong>The founder is the finance department.</strong></li></ol>
+<h2 id="what-a-virtual-cfo-actually-does">What a Virtual CFO actually does</h2>
+<h3 id="every-month">Every month</h3>
+<ul><li>Reviews the closing and signs off the MIS pack</li><li>Presents a one-page summary: revenue, margins, cash, receivables, and what changed</li><li>Updates the rolling cash-flow forecast, including tax, payroll and loan outflows</li><li>Checks statutory-compliance status across GST, TDS, payroll and MCA filings</li></ul>
+<h3 id="every-quarter">Every quarter</h3>
+<ul><li>Compares actuals with the budget and explains variances</li><li>Prepares board packs and lender or investor reports</li><li>Reviews working capital: debtor ageing, stock levels, creditor terms</li><li>Computes <a href="https://iodex99.github.io/tbc/insights/advance-tax-instalments-15-45-75-100/">advance tax</a> ahead of the due date</li></ul>
+<h3 id="every-year">Every year</h3>
+<ul><li>Leads the budget and the annual plan</li><li>Coordinates the statutory audit and tax filings</li><li>Reviews banking arrangements, insurance and entity structure</li><li>Assesses the impact of new law, from GST rates to the Labour Codes</li></ul>
+<h3 id="when-it-is-needed">When it is needed</h3>
+<ul><li>Fund-raising: model, valuation support, diligence preparation</li><li>Bank finance: project reports and CMA data</li><li>Systems: selecting and implementing accounting or ERP software</li><li>Hiring: helping recruit, and eventually hand over to, a full-time finance head</li></ul>
+<h2 id="what-to-ask-before-engaging-one">What to ask before engaging one</h2>
+<ul><li><strong>Who will attend our review meetings?</strong> Finance leadership cannot be delegated entirely to juniors.</li><li><strong>What will we receive, and on what date each month?</strong> The MIS calendar should be written into the engagement letter.</li><li><strong>What do you need from us?</strong> A Virtual CFO depends on timely data from sales, operations and the accounting team.</li><li><strong>Where does the role stop?</strong> Be clear about decisions that remain with the owners.</li><li><strong>Is there a conflict?</strong> A firm that is your statutory auditor cannot also act as your accountant or run your finance function.</li></ul>
+<aside class="callout callout--key-point"><p class="callout__label">Key point</p><p>The measure of a Virtual CFO is not the thickness of the MIS pack. It is whether a decision was made differently because of it.</p></aside>
+<h2 id="how-we-help">How we help</h2>
+<p>Our Virtual CFO engagements combine monthly MIS and board packs, budgets and forecasts, and lender and investor reporting, with a partner in the review. See <a href="https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/">Accounting, MIS &amp; Virtual CFO</a> and our <a href="https://iodex99.github.io/tbc/approach/#engagement-models">engagement models</a>.</p>]]></content:encoded>
+  </item>
+</channel>
+</rss>

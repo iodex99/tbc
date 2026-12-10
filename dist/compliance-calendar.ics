@@ -1,0 +1,327 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Bassein Consultancy//Compliance Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Statutory due dates (India)
+X-WR-CALDESC:Indicative due dates for regular filers under current law. Dates can be extended by notification.
+BEGIN:VEVENT
+UID:monthly-7-tds-tcs-deposit@iodex99.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+RRULE:FREQ=MONTHLY;BYMONTHDAY=7
+SUMMARY:TDS / TCS deposit due
+DESCRIPTION:Tax deducted or collected in the previous month. Indicative due date for regular filers under current law. Dates can be extended by notification. Source: The Bassein Consultancy compliance calendar.
+URL:https://iodex99.github.io/tbc/compliance-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:monthly-11-gstr-1@iodex99.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+RRULE:FREQ=MONTHLY;BYMONTHDAY=11
+SUMMARY:GSTR-1 due
+DESCRIPTION:Statement of outward supplies for monthly filers. Indicative due date for regular filers under current law. Dates can be extended by notification. Source: The Bassein Consultancy compliance calendar.
+URL:https://iodex99.github.io/tbc/compliance-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:monthly-15-pf-and-esi@iodex99.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+RRULE:FREQ=MONTHLY;BYMONTHDAY=15
+SUMMARY:PF & ESI due
+DESCRIPTION:Provident fund and ESI contributions for the previous month. Indicative due date for regular filers under current law. Dates can be extended by notification. Source: The Bassein Consultancy compliance calendar.
+URL:https://iodex99.github.io/tbc/compliance-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:monthly-20-gstr-3b@iodex99.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+RRULE:FREQ=MONTHLY;BYMONTHDAY=20
+SUMMARY:GSTR-3B due
+DESCRIPTION:Summary return and tax payment for monthly filers. Indicative due date for regular filers under current law. Dates can be extended by notification. Source: The Bassein Consultancy compliance calendar.
+URL:https://iodex99.github.io/tbc/compliance-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:annual-4-30-tds-deposit-for-march@iodex99.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=30
+SUMMARY:TDS deposit for March
+DESCRIPTION:Indicative due date for regular filers under current law. Dates can be extended by notification. Source: The Bassein Consultancy compliance calendar.
+URL:https://iodex99.github.io/tbc/compliance-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:annual-4-30-msme-1-oct-mar@iodex99.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=30
+SUMMARY:MSME-1 (Oct–Mar)
+DESCRIPTION:Indicative due date for regular filers under current law. Dates can be extended by notification. Source: The Bassein Consultancy compliance calendar.
+URL:https://iodex99.github.io/tbc/compliance-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:annual-5-30-llp-annual-return-form-11@iodex99.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=30
+SUMMARY:LLP annual return (Form 11)
+DESCRIPTION:Indicative due date for regular filers under current law. Dates can be extended by notification. Source: The Bassein Consultancy compliance calendar.
+URL:https://iodex99.github.io/tbc/compliance-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:annual-5-31-q4-tds-returns@iodex99.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=31
+SUMMARY:Q4 TDS returns
+DESCRIPTION:Indicative due date for regular filers under current law. Dates can be extended by notification. Source: The Bassein Consultancy compliance calendar.
+URL:https://iodex99.github.io/tbc/compliance-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:annual-6-15-advance-tax-15@iodex99.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=15
+SUMMARY:Advance tax: 15%
+DESCRIPTION:Indicative due date for regular filers under current law. Dates can be extended by notification. Source: The Bassein Consultancy compliance calendar.
+URL:https://iodex99.github.io/tbc/compliance-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:annual-6-30-dpt-3-company-deposits@iodex99.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=30
+SUMMARY:DPT-3 (company deposits)
+DESCRIPTION:Indicative due date for regular filers under current law. Dates can be extended by notification. Source: The Bassein Consultancy compliance calendar.
+URL:https://iodex99.github.io/tbc/compliance-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:annual-7-31-itr-no-business-income@iodex99.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=31
+SUMMARY:ITR: no business income
+DESCRIPTION:Indicative due date for regular filers under current law. Dates can be extended by notification. Source: The Bassein Consultancy compliance calendar.
+URL:https://iodex99.github.io/tbc/compliance-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:annual-7-31-q1-tds-returns@iodex99.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=31
+SUMMARY:Q1 TDS returns
+DESCRIPTION:Indicative due date for regular filers under current law. Dates can be extended by notification. Source: The Bassein Consultancy compliance calendar.
+URL:https://iodex99.github.io/tbc/compliance-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:annual-8-31-itr-non-audit-business-and-professionals@iodex99.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=31
+SUMMARY:ITR: non-audit business & professionals
+DESCRIPTION:Indicative due date for regular filers under current law. Dates can be extended by notification. Source: The Bassein Consultancy compliance calendar.
+URL:https://iodex99.github.io/tbc/compliance-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:annual-9-15-advance-tax-45@iodex99.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=15
+SUMMARY:Advance tax: 45%
+DESCRIPTION:Indicative due date for regular filers under current law. Dates can be extended by notification. Source: The Bassein Consultancy compliance calendar.
+URL:https://iodex99.github.io/tbc/compliance-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:annual-9-30-tax-audit-report@iodex99.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=30
+SUMMARY:Tax-audit report
+DESCRIPTION:Indicative due date for regular filers under current law. Dates can be extended by notification. Source: The Bassein Consultancy compliance calendar.
+URL:https://iodex99.github.io/tbc/compliance-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:annual-9-30-agm-companies@iodex99.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=30
+SUMMARY:AGM (companies)
+DESCRIPTION:Indicative due date for regular filers under current law. Dates can be extended by notification. Source: The Bassein Consultancy compliance calendar.
+URL:https://iodex99.github.io/tbc/compliance-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:annual-10-30-llp-form-8-aoc-4@iodex99.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=30
+SUMMARY:LLP Form 8 · AOC-4
+DESCRIPTION:Indicative due date for regular filers under current law. Dates can be extended by notification. Source: The Bassein Consultancy compliance calendar.
+URL:https://iodex99.github.io/tbc/compliance-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:annual-10-31-itr-audit-cases@iodex99.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=31
+SUMMARY:ITR: audit cases
+DESCRIPTION:Indicative due date for regular filers under current law. Dates can be extended by notification. Source: The Bassein Consultancy compliance calendar.
+URL:https://iodex99.github.io/tbc/compliance-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:annual-10-31-q2-tds-returns@iodex99.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=31
+SUMMARY:Q2 TDS returns
+DESCRIPTION:Indicative due date for regular filers under current law. Dates can be extended by notification. Source: The Bassein Consultancy compliance calendar.
+URL:https://iodex99.github.io/tbc/compliance-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:annual-10-31-msme-1-apr-sep@iodex99.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=31
+SUMMARY:MSME-1 (Apr–Sep)
+DESCRIPTION:Indicative due date for regular filers under current law. Dates can be extended by notification. Source: The Bassein Consultancy compliance calendar.
+URL:https://iodex99.github.io/tbc/compliance-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:annual-11-29-mgt-7-annual-return@iodex99.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=29
+SUMMARY:MGT-7 annual return
+DESCRIPTION:Indicative due date for regular filers under current law. Dates can be extended by notification. Source: The Bassein Consultancy compliance calendar.
+URL:https://iodex99.github.io/tbc/compliance-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:annual-11-30-itr-transfer-pricing-cases@iodex99.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=30
+SUMMARY:ITR: transfer-pricing cases
+DESCRIPTION:Indicative due date for regular filers under current law. Dates can be extended by notification. Source: The Bassein Consultancy compliance calendar.
+URL:https://iodex99.github.io/tbc/compliance-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:annual-12-15-advance-tax-75@iodex99.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=15
+SUMMARY:Advance tax: 75%
+DESCRIPTION:Indicative due date for regular filers under current law. Dates can be extended by notification. Source: The Bassein Consultancy compliance calendar.
+URL:https://iodex99.github.io/tbc/compliance-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:annual-12-31-gstr-9-9c-annual-return@iodex99.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=31
+SUMMARY:GSTR-9 / 9C annual return
+DESCRIPTION:Indicative due date for regular filers under current law. Dates can be extended by notification. Source: The Bassein Consultancy compliance calendar.
+URL:https://iodex99.github.io/tbc/compliance-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:annual-12-31-belated-itr@iodex99.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=31
+SUMMARY:Belated ITR
+DESCRIPTION:Indicative due date for regular filers under current law. Dates can be extended by notification. Source: The Bassein Consultancy compliance calendar.
+URL:https://iodex99.github.io/tbc/compliance-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:annual-1-31-q3-tds-returns@iodex99.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+RRULE:FREQ=YEARLY;BYMONTH=1;BYMONTHDAY=31
+SUMMARY:Q3 TDS returns
+DESCRIPTION:Indicative due date for regular filers under current law. Dates can be extended by notification. Source: The Bassein Consultancy compliance calendar.
+URL:https://iodex99.github.io/tbc/compliance-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:annual-2-1-union-budget-review-the-changes@iodex99.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=1
+SUMMARY:Union Budget: review the changes
+DESCRIPTION:Indicative due date for regular filers under current law. Dates can be extended by notification. Source: The Bassein Consultancy compliance calendar.
+URL:https://iodex99.github.io/tbc/compliance-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:annual-3-15-advance-tax-100@iodex99.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=15
+SUMMARY:Advance tax: 100%
+DESCRIPTION:Indicative due date for regular filers under current law. Dates can be extended by notification. Source: The Bassein Consultancy compliance calendar.
+URL:https://iodex99.github.io/tbc/compliance-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:annual-3-31-revised-itr-year-end-planning@iodex99.github.io
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=31
+SUMMARY:Revised ITR · year-end planning
+DESCRIPTION:Indicative due date for regular filers under current law. Dates can be extended by notification. Source: The Bassein Consultancy compliance calendar.
+URL:https://iodex99.github.io/tbc/compliance-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

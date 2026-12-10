@@ -1,0 +1,15 @@
+{
+  "name": "tbc-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website of The Bassein Consultancy, Chartered Accountants. Zero-dependency static site generator.",
+  "type": "module",
+  "scripts": {
+    "build": "node build/build.mjs",
+    "check": "node build/check.mjs",
+    "dev": "node build/build.mjs && node build/serve.mjs",
+    "serve": "node build/serve.mjs",
+    "test": "node build/build.mjs && node build/check.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

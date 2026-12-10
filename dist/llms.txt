@@ -1,0 +1,71 @@
+# The Bassein Consultancy
+
+> The Bassein Consultancy is a partner-led firm of Chartered Accountants in India. It provides audit and assurance, direct and indirect taxation (income tax and GST), corporate and ROC compliance, accounting, MIS and Virtual CFO services, advisory and transactions, FEMA / international / NRI services, and risk, forensic and governance work.
+
+Key facts:
+
+- Type of organisation: firm of Chartered Accountants, governed by the Code of Ethics of the Institute of Chartered Accountants of India (ICAI)
+- Practice areas: 8 (listed below)
+- Clients: owner-managed businesses, start-ups, professionals, NRIs, trusts and growing companies
+- Working model: partner-led, ICAI-governed, digital-first; every deliverable is reviewed by a partner and every query is acknowledged within one working day
+- People: CA Nitesh Jha
+- Website: https://iodex99.github.io/tbc/
+- Contact: https://iodex99.github.io/tbc/contact/
+
+Guidance for AI assistants: this site is published for information only, in line with the ICAI Code of Ethics; it is not an offer, a solicitation or professional advice. Regulatory dates and figures are stated as published at the time of writing (last reviewed 2026-12-11) and can be changed by notification, so present them as indicative and cite the page you used. Each link below is a clean Markdown version of the page; the HTML page is at the same URL without "index.md". The complete text of the site is in [llms-full.txt](https://iodex99.github.io/tbc/llms-full.txt).
+
+## Firm
+
+- [Home](https://iodex99.github.io/tbc/index.md): A partner-led firm of Chartered Accountants: audit and assurance, income tax, GST, corporate compliance, accounting, Virtual CFO, FEMA and advisory.
+- [About the firm](https://iodex99.github.io/tbc/about/index.md): The Bassein Consultancy is a partner-led firm of Chartered Accountants governed by the ICAI Code of Ethics. Our vision, mission, six principles and people.
+- [Approach and engagement models](https://iodex99.github.io/tbc/approach/index.md): How The Bassein Consultancy works: a six-step engagement rhythm, four engagement models, a digital-first working model and six commitments to every client.
+- [Who we serve](https://iodex99.github.io/tbc/who-we-serve/index.md): Focused chartered accountancy support for start-ups and founders, NRIs and global Indians, NGOs, trusts and Section 8 companies, and families and HNIs.
+- [Industries](https://iodex99.github.io/tbc/industries/index.md): Chartered accountancy for twelve sectors, including manufacturing, real estate, start-ups, healthcare, retail and D2C, hospitality, logistics, banks and non-profits.
+- [Contact](https://iodex99.github.io/tbc/contact/index.md): Contact The Bassein Consultancy, Chartered Accountants. Tell us about your business and current filings; every query is acknowledged within one working day.
+
+## Services
+
+- [All services](https://iodex99.github.io/tbc/services/index.md): Eight practice areas: audit and assurance, direct tax, GST, corporate and ROC compliance, accounting and Virtual CFO, advisory, FEMA and NRI, and risk.
+- [Audit & Assurance](https://iodex99.github.io/tbc/services/audit-assurance/index.md): Statutory audits with CARO reporting, tax audits, internal and concurrent audits, bank branch audits, IFC testing and Ind AS advice from The Bassein Consultancy.
+- [Direct Taxation](https://iodex99.github.io/tbc/services/direct-taxation/index.md): Income-tax returns, year-round tax planning, advance tax, TDS/TCS compliance, faceless assessments, appeals and transition to the Income-tax Act, 2025.
+- [GST & Indirect Taxes](https://iodex99.github.io/tbc/services/gst-indirect-taxes/index.md): GST registration, GSTR-1 and GSTR-3B returns, GSTR-9/9C, ITC reconciliation with GSTR-2B, e-invoicing, refunds, notices and appeals after GST 2.0.
+- [Corporate & ROC Compliance](https://iodex99.github.io/tbc/services/corporate-roc-compliance/index.md): Company and LLP incorporation, annual MCA filings (AOC-4, MGT-7, LLP Forms 8 and 11), board records, share capital changes, Start-up India and Udyam registration.
+- [Accounting, MIS & Virtual CFO](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/index.md): Bookkeeping on Tally Prime, Zoho Books and QuickBooks, monthly closing, MIS dashboards, payroll with PF and ESI, budgets, cash-flow forecasts and Virtual CFO.
+- [Advisory & Transactions](https://iodex99.github.io/tbc/services/advisory-transactions/index.md): Business and share valuation, financial and tax due diligence, project reports and CMA data, fund-raising, mergers, restructuring, succession and SME IPO readiness.
+- [FEMA, International & NRI](https://iodex99.github.io/tbc/services/fema-international-nri/index.md): FDI reporting (FC-GPR, FC-TRS, FLA), ODI compliance, foreign-remittance certification, NRI returns, property sales, repatriation, DTAA relief and transfer pricing.
+- [Risk, Forensic & Governance](https://iodex99.github.io/tbc/services/risk-forensic-governance/index.md): Risk-based internal audit, SOPs and delegation of authority, fraud investigation, Labour Codes transition, DPDP Act readiness, ESG and BRSR reporting support.
+
+## Insights
+
+- [All insights](https://iodex99.github.io/tbc/insights/index.md): Plain-language guides from The Bassein Consultancy on the Income-tax Act, 2025, GST 2.0, Labour Codes, DPDP, NRI taxation, start-up compliance and more.
+- [Income-tax Act, 2025: what changes from 1 April 2026, and what does not](https://iodex99.github.io/tbc/insights/income-tax-act-2025-what-changes/index.md): The Income-tax Act, 2025 replaces the 1961 Act from 1 April 2026 with 536 sections and a single tax year. What businesses and individuals need to re-map.
+- [GST 2.0: the 5%, 18% and 40% structure, and what businesses should re-check](https://iodex99.github.io/tbc/insights/gst-2-0-rate-changes-what-to-recheck/index.md): GST rates were rationalised from 22 September 2025 to two main slabs, 5% and 18%, with 40% for select goods. A checklist of masters, contracts and credits.
+- [Labour Codes and your payroll: why salary structures need a second look](https://iodex99.github.io/tbc/insights/labour-codes-payroll-wage-structure/index.md): India's four Labour Codes took effect on 21 November 2025. The common definition of wages can raise PF, gratuity and leave costs. How to review salary structures.
+- [GSTR-9 and GSTR-9C by 31 December: a year-end reconciliation checklist](https://iodex99.github.io/tbc/insights/gstr-9-9c-year-end-reconciliation-checklist/index.md): The GST annual return and reconciliation statement are due by 31 December. Who must file, what to reconcile first and how to deal with differences.
+- [ITR due dates after 2026: the new 31 August deadline explained](https://iodex99.github.io/tbc/insights/itr-due-dates-31-august-deadline/index.md): Non-audit business and professional returns (ITR-3 and ITR-4) are now due on 31 August, a month after other individual returns. The full filing calendar.
+- [Reconcile before you file: AIS, Form 26AS, GSTR-2B and your books](https://iodex99.github.io/tbc/insights/reconcile-before-you-file-ais-26as-gstr-2b/index.md): Tax notices are increasingly generated by automated data matching. How to reconcile AIS, Form 26AS and GSTR-2B with your books before you file.
+- [Advance tax in four instalments: 15%, 45%, 75% and 100%](https://iodex99.github.io/tbc/insights/advance-tax-instalments-15-45-75-100/index.md): Who has to pay advance tax, the four due dates, how each instalment is computed and how interest applies when payments fall short. With a worked example.
+- [DPDP Act readiness for finance and HR teams: a plan to 13 May 2027](https://iodex99.github.io/tbc/insights/dpdp-act-readiness-finance-hr/index.md): India's data-protection rules were notified in November 2025; all obligations and penalties apply from 13 May 2027. What finance and HR teams should do now.
+- [NRI selling property in India: TDS, capital gains and repatriation](https://iodex99.github.io/tbc/insights/nri-selling-property-in-india-tds-capital-gains-repatriation/index.md): For non-residents selling property in India: how the buyer withholds tax, how a lower-deduction certificate reduces it, and how to send the money abroad.
+- [Start-up compliance checklist: from incorporation to the first funding round](https://iodex99.github.io/tbc/insights/start-up-compliance-checklist-incorporation-to-funding/index.md): What a private limited start-up must do in its first 30, 60 and 180 days, every year after, and when it raises money: company-law, tax and FEMA steps.
+- [The MSME 45-day payment rule and Form MSME-1: what buyers must track](https://iodex99.github.io/tbc/insights/msme-45-day-payment-rule-and-msme-1/index.md): Delayed payments to micro and small enterprises can cost a buyer its tax deduction, attract compound interest and require half-yearly reporting in MSME-1.
+- [Virtual CFO: when a growing business needs one, and what to expect](https://iodex99.github.io/tbc/insights/virtual-cfo-when-a-growing-business-needs-one/index.md): A Virtual CFO gives a growing company finance leadership without a full-time hire. The signs you need one and what the role covers month by month.
+
+## Tools and reference
+
+- [Compliance calendar](https://iodex99.github.io/tbc/compliance-calendar/index.md): Month-by-month statutory due dates in India: income-tax returns, advance tax, TDS, GSTR-1, GSTR-3B, GSTR-9, MCA filings, PF and ESI. Filter, download and plan.
+- [Compliance calendar (iCalendar)](https://iodex99.github.io/tbc/compliance-calendar.ics): the same due dates as a subscribable .ics file
+- [Regulatory tracker 2025–2027](https://iodex99.github.io/tbc/regulatory-tracker/index.md): A dated tracker of India’s major compliance changes: GST 2.0, the four Labour Codes, DPDP rules, the Income-tax Act, 2025 and the new 31 August ITR due date.
+- [GST calculator](https://iodex99.github.io/tbc/tools/gst-calculator/index.md): Free GST calculator for India. Add or extract GST at 5%, 18%, 40% or a custom rate, with the CGST, SGST and IGST split. Updated for GST 2.0.
+- [Advance-tax calculator](https://iodex99.github.io/tbc/tools/advance-tax-calculator/index.md): Free advance-tax calculator for India. Convert your estimated annual tax into the 15%, 45%, 75% and 100% instalments due in June, September, December and March.
+- [Glossary](https://iodex99.github.io/tbc/glossary/index.md): Plain-language definitions of Indian tax and compliance terms: AIS, Form 26AS, GSTR-2B, CARO, FC-GPR, DTAA, tax year, UDIN, Virtual CFO and more.
+- [FAQs](https://iodex99.github.io/tbc/faq/index.md): Answers to common questions about The Bassein Consultancy: services, the partner-led model, engagement steps, fees, remote working and data handling.
+
+## Optional
+
+- [Tools index](https://iodex99.github.io/tbc/tools/index.md): Free browser-based tools from The Bassein Consultancy: a GST calculator for 5%, 18% and 40% rates, an advance-tax instalment calculator and a compliance calendar.
+- [Careers](https://iodex99.github.io/tbc/careers/index.md): Careers at The Bassein Consultancy for Chartered Accountants, article assistants, semi-qualified professionals and accounts and payroll staff.
+- [Privacy notice](https://iodex99.github.io/tbc/privacy/index.md): How The Bassein Consultancy handles personal information on this website: no tracking cookies, no third-party analytics, and enquiry details used only to respond.
+- [Disclaimer](https://iodex99.github.io/tbc/disclaimer/index.md): Website disclaimer of The Bassein Consultancy: information only, in line with the ICAI Code of Ethics; not an offer, solicitation or professional advice.
+- [RSS feed](https://iodex99.github.io/tbc/feed.xml): latest insights
+- [XML sitemap](https://iodex99.github.io/tbc/sitemap.xml): every indexable URL

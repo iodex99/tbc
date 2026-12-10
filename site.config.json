@@ -1,0 +1,35 @@
+{
+  "siteUrl": "https://iodex99.github.io/tbc",
+  "name": "The Bassein Consultancy",
+  "shortName": "TBC",
+  "descriptor": "Chartered Accountants",
+  "tagline": "Audit and assurance, direct and indirect tax, corporate compliance and advisory for owner-managed businesses, start-ups, NRIs, trusts and families.",
+  "language": "en-IN",
+  "firm": {
+    "established": null,
+    "partners": null,
+    "teamStrength": null,
+    "city": null,
+    "icaiFrn": null,
+    "phone": null,
+    "email": null,
+    "address": { "street": null, "locality": null, "region": null, "postalCode": null, "country": "IN" },
+    "hours": null,
+    "mapUrl": null
+  },
+  "people": [
+    {
+      "name": "CA Nitesh Jha",
+      "role": null,
+      "qualifications": null,
+      "membershipNo": null,
+      "bio": null,
+      "photo": null
+    }
+  ],
+  "team": { "charteredAccountants": null, "semiQualified": null, "supportStaff": null },
+  "social": { "linkedin": null, "x": null, "youtube": null, "instagram": null },
+  "formEndpoint": null,
+  "googleSiteVerification": null,
+  "bingSiteVerification": null
+}
