@@ -1,14 +1,14 @@
 ---
 title: "Compliance Calendar India 2026–27"
 description: "Month-by-month statutory due dates in India: income-tax returns, advance tax, TDS, GSTR-1, GSTR-3B, GSTR-9, MCA filings, PF and ESI. Filter, download and plan."
-url: https://iodex99.github.io/tbc/compliance-calendar/
+url: https://tbc-henna.vercel.app/compliance-calendar/
 updated: 2026-12-11
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 
 # Compliance calendar: your statutory year at a glance
 
-Indicative due dates for regular filers in India under current law, in financial-year order (April to March). An iCalendar file is available at [/compliance-calendar.ics](https://iodex99.github.io/tbc/compliance-calendar.ics).
+Indicative due dates for regular filers in India under current law, in financial-year order (April to March). An iCalendar file is available at [/compliance-calendar.ics](https://tbc-henna.vercel.app/compliance-calendar.ics).
 
 ## Every month
 
@@ -51,4 +51,4 @@ Indicative due dates for regular filers in India under current law, in financial
 
 Indicative due dates for regular filers under current law; dates can be extended by notification (for FY 2025-26 the CBDT moved the tax-audit report to 21 Oct 2026 and audit-case ITRs to 21 Nov 2026). *AGM-linked, assuming an AGM on 30 September.
 
-Related: [ITR due dates](https://iodex99.github.io/tbc/insights/itr-due-dates-31-august-deadline/) · [Advance tax](https://iodex99.github.io/tbc/insights/advance-tax-instalments-15-45-75-100/) · [GSTR-9 and 9C](https://iodex99.github.io/tbc/insights/gstr-9-9c-year-end-reconciliation-checklist/)
+Related: [ITR due dates](https://tbc-henna.vercel.app/insights/itr-due-dates-31-august-deadline/) · [Advance tax](https://tbc-henna.vercel.app/insights/advance-tax-instalments-15-45-75-100/) · [GSTR-9 and 9C](https://tbc-henna.vercel.app/insights/gstr-9-9c-year-end-reconciliation-checklist/)

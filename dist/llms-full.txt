@@ -1,8 +1,8 @@
 # The Bassein Consultancy — full site content
 
-> Complete text of https://iodex99.github.io/tbc/ in Markdown, for AI assistants and language models. The Bassein Consultancy is a partner-led firm of Chartered Accountants in India. Content is for information only and is not professional advice; regulatory dates and figures are indicative and were last reviewed on 2026-12-11. Index: https://iodex99.github.io/tbc/llms.txt
+> Complete text of https://tbc-henna.vercel.app/ in Markdown, for AI assistants and language models. The Bassein Consultancy is a partner-led firm of Chartered Accountants in India. Content is for information only and is not professional advice; regulatory dates and figures are indicative and were last reviewed on 2026-12-11. Index: https://tbc-henna.vercel.app/llms.txt
 
-<!-- source: https://iodex99.github.io/tbc/ -->
+<!-- source: https://tbc-henna.vercel.app/ -->
 
 # The Bassein Consultancy — Chartered Accountants
 
@@ -12,14 +12,14 @@ The Bassein Consultancy is a firm of Chartered Accountants providing audit and a
 
 ## Eight practice areas
 
-- [Audit & Assurance](https://iodex99.github.io/tbc/services/audit-assurance/): Statutory, tax, internal and specialised audits. For companies, LLPs, firms, co-operatives, banks and trusts.
-- [Direct Taxation](https://iodex99.github.io/tbc/services/direct-taxation/): Returns, planning, TDS, assessments and appeals. For individuals, HUFs, firms, LLPs, companies and trusts.
-- [GST & Indirect Taxes](https://iodex99.github.io/tbc/services/gst-indirect-taxes/): Returns, reconciliations, refunds and disputes. For manufacturers, traders, service providers and exporters.
-- [Corporate & ROC Compliance](https://iodex99.github.io/tbc/services/corporate-roc-compliance/): Incorporation, MCA filings and statutory records. For companies, LLPs, Section 8 entities and start-ups.
-- [Accounting, MIS & Virtual CFO](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/): Books, payroll, dashboards and CFO support. For growing businesses without a full in-house finance team.
-- [Advisory & Transactions](https://iodex99.github.io/tbc/services/advisory-transactions/): Valuation, due diligence, funding and restructuring. For promoters, investors, lenders and family businesses.
-- [FEMA, International & NRI](https://iodex99.github.io/tbc/services/fema-international-nri/): Cross-border investment, remittances and NRI tax. For NRIs, foreign investors and Indian companies going global.
-- [Risk, Forensic & Governance](https://iodex99.github.io/tbc/services/risk-forensic-governance/): Controls, investigations, ESG and new-law readiness. For boards, promoters, audit committees and lenders.
+- [Audit & Assurance](https://tbc-henna.vercel.app/services/audit-assurance/): Statutory, tax, internal and specialised audits. For companies, LLPs, firms, co-operatives, banks and trusts.
+- [Direct Taxation](https://tbc-henna.vercel.app/services/direct-taxation/): Returns, planning, TDS, assessments and appeals. For individuals, HUFs, firms, LLPs, companies and trusts.
+- [GST & Indirect Taxes](https://tbc-henna.vercel.app/services/gst-indirect-taxes/): Returns, reconciliations, refunds and disputes. For manufacturers, traders, service providers and exporters.
+- [Corporate & ROC Compliance](https://tbc-henna.vercel.app/services/corporate-roc-compliance/): Incorporation, MCA filings and statutory records. For companies, LLPs, Section 8 entities and start-ups.
+- [Accounting, MIS & Virtual CFO](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/): Books, payroll, dashboards and CFO support. For growing businesses without a full in-house finance team.
+- [Advisory & Transactions](https://tbc-henna.vercel.app/services/advisory-transactions/): Valuation, due diligence, funding and restructuring. For promoters, investors, lenders and family businesses.
+- [FEMA, International & NRI](https://tbc-henna.vercel.app/services/fema-international-nri/): Cross-border investment, remittances and NRI tax. For NRIs, foreign investors and Indian companies going global.
+- [Risk, Forensic & Governance](https://tbc-henna.vercel.app/services/risk-forensic-governance/): Controls, investigations, ESG and new-law readiness. For boards, promoters, audit committees and lenders.
 
 ## India’s compliance rulebook has been rewritten since 2025
 
@@ -74,25 +74,25 @@ One point of contact · One shared calendar · One partner accountable
 
 ## Latest insights
 
-- [Income-tax Act, 2025: what changes from 1 April 2026, and what does not](https://iodex99.github.io/tbc/insights/income-tax-act-2025-what-changes/): The Income-tax Act, 2025 replaces the 1961 Act from 1 April 2026 with 536 sections and a single tax year. What businesses and individuals need to re-map.
-- [GST 2.0: the 5%, 18% and 40% structure, and what businesses should re-check](https://iodex99.github.io/tbc/insights/gst-2-0-rate-changes-what-to-recheck/): GST rates were rationalised from 22 September 2025 to two main slabs, 5% and 18%, with 40% for select goods. A checklist of masters, contracts and credits.
-- [Labour Codes and your payroll: why salary structures need a second look](https://iodex99.github.io/tbc/insights/labour-codes-payroll-wage-structure/): India's four Labour Codes took effect on 21 November 2025. The common definition of wages can raise PF, gratuity and leave costs. How to review salary structures.
-- [GSTR-9 and GSTR-9C by 31 December: a year-end reconciliation checklist](https://iodex99.github.io/tbc/insights/gstr-9-9c-year-end-reconciliation-checklist/): The GST annual return and reconciliation statement are due by 31 December. Who must file, what to reconcile first and how to deal with differences.
-- [ITR due dates after 2026: the new 31 August deadline explained](https://iodex99.github.io/tbc/insights/itr-due-dates-31-august-deadline/): Non-audit business and professional returns (ITR-3 and ITR-4) are now due on 31 August, a month after other individual returns. The full filing calendar.
-- [Reconcile before you file: AIS, Form 26AS, GSTR-2B and your books](https://iodex99.github.io/tbc/insights/reconcile-before-you-file-ais-26as-gstr-2b/): Tax notices are increasingly generated by automated data matching. How to reconcile AIS, Form 26AS and GSTR-2B with your books before you file.
+- [Income-tax Act, 2025: what changes from 1 April 2026, and what does not](https://tbc-henna.vercel.app/insights/income-tax-act-2025-what-changes/): The Income-tax Act, 2025 replaces the 1961 Act from 1 April 2026 with 536 sections and a single tax year. What businesses and individuals need to re-map.
+- [GST 2.0: the 5%, 18% and 40% structure, and what businesses should re-check](https://tbc-henna.vercel.app/insights/gst-2-0-rate-changes-what-to-recheck/): GST rates were rationalised from 22 September 2025 to two main slabs, 5% and 18%, with 40% for select goods. A checklist of masters, contracts and credits.
+- [Labour Codes and your payroll: why salary structures need a second look](https://tbc-henna.vercel.app/insights/labour-codes-payroll-wage-structure/): India's four Labour Codes took effect on 21 November 2025. The common definition of wages can raise PF, gratuity and leave costs. How to review salary structures.
+- [GSTR-9 and GSTR-9C by 31 December: a year-end reconciliation checklist](https://tbc-henna.vercel.app/insights/gstr-9-9c-year-end-reconciliation-checklist/): The GST annual return and reconciliation statement are due by 31 December. Who must file, what to reconcile first and how to deal with differences.
+- [ITR due dates after 2026: the new 31 August deadline explained](https://tbc-henna.vercel.app/insights/itr-due-dates-31-august-deadline/): Non-audit business and professional returns (ITR-3 and ITR-4) are now due on 31 August, a month after other individual returns. The full filing calendar.
+- [Reconcile before you file: AIS, Form 26AS, GSTR-2B and your books](https://tbc-henna.vercel.app/insights/reconcile-before-you-file-ais-26as-gstr-2b/): Tax notices are increasingly generated by automated data matching. How to reconcile AIS, Form 26AS and GSTR-2B with your books before you file.
 
 ## More
 
-- [About the firm](https://iodex99.github.io/tbc/about/)
-- [How we work](https://iodex99.github.io/tbc/approach/)
-- [Compliance calendar](https://iodex99.github.io/tbc/compliance-calendar/)
-- [Contact](https://iodex99.github.io/tbc/contact/)
+- [About the firm](https://tbc-henna.vercel.app/about/)
+- [How we work](https://tbc-henna.vercel.app/approach/)
+- [Compliance calendar](https://tbc-henna.vercel.app/compliance-calendar/)
+- [Contact](https://tbc-henna.vercel.app/contact/)
 
 ---
 
-<!-- source: https://iodex99.github.io/tbc/about/ -->
+<!-- source: https://tbc-henna.vercel.app/about/ -->
 
-- [Home](https://iodex99.github.io/tbc/)
+- [Home](https://tbc-henna.vercel.app/)
 - About
 
 About the firm
@@ -243,9 +243,9 @@ Reports that say what was done, what it means and what comes next.
 
 ---
 
-<!-- source: https://iodex99.github.io/tbc/approach/ -->
+<!-- source: https://tbc-henna.vercel.app/approach/ -->
 
-- [Home](https://iodex99.github.io/tbc/)
+- [Home](https://tbc-henna.vercel.app/)
 - Approach
 
 Approach
@@ -401,9 +401,9 @@ Reports that say what was done, what it means and what comes next.
 
 ---
 
-<!-- source: https://iodex99.github.io/tbc/services/ -->
+<!-- source: https://tbc-henna.vercel.app/services/ -->
 
-- [Home](https://iodex99.github.io/tbc/)
+- [Home](https://tbc-henna.vercel.app/)
 - Services
 
 Services
@@ -412,14 +412,14 @@ Services
 
 From the statutory audit to the board pack, the work is organised into eight practice areas and delivered by one team, with a partner accountable for each engagement.
 
-- [01 Audit & Assurance For companies, LLPs, firms, co-operatives, banks and trusts Statutory audits under the Companies Act, 2013, with CARO reporting Tax audits and audit-report filing Internal, concurrent and management audits Bank branch, stock and receivables audits + 3 more](https://iodex99.github.io/tbc/services/audit-assurance/)
-- [02 Direct Taxation For individuals, HUFs, firms, LLPs, companies and trusts Income-tax returns and year-round tax planning Advance-tax computation and payment schedules TDS / TCS compliance, returns and certificates Faceless assessments, scrutiny and notice responses + 3 more](https://iodex99.github.io/tbc/services/direct-taxation/)
-- [03 GST & Indirect Taxes For manufacturers, traders, service providers and exporters GST registration, amendments and cancellation Monthly and quarterly returns: GSTR-1, IFF and GSTR-3B Annual return and reconciliation: GSTR-9 and 9C Input-tax-credit reconciliation with GSTR-2B + 3 more](https://iodex99.github.io/tbc/services/gst-indirect-taxes/)
-- [04 Corporate & ROC Compliance For companies, LLPs, Section 8 entities and start-ups Company, LLP and partnership-firm incorporation Annual MCA filings: AOC-4, MGT-7, LLP Forms 8 and 11 Board and general-meeting documentation and registers Changes in capital, directors, objects and registered office + 3 more](https://iodex99.github.io/tbc/services/corporate-roc-compliance/)
-- [05 Accounting, MIS & Virtual CFO For growing businesses without a full in-house finance team Bookkeeping on Tally Prime, Zoho Books and QuickBooks Monthly closing, reconciliations and financial statements MIS packs and management dashboards Payroll with PF, ESI and professional-tax compliance + 3 more](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/)
-- [06 Advisory & Transactions For promoters, investors, lenders and family businesses Business and share valuation for tax, FEMA and commercial use Financial and tax due diligence Project reports and CMA data for bank finance Fund-raising support: cap tables, ESOPs and investor compliance + 3 more](https://iodex99.github.io/tbc/services/advisory-transactions/)
-- [07 FEMA, International & NRI For NRIs, foreign investors and Indian companies going global FDI reporting: FC-GPR, FC-TRS and the annual FLA return Overseas direct investment (ODI) compliance Foreign-remittance certification and compliance NRI returns, property sales, TDS refunds and repatriation + 3 more](https://iodex99.github.io/tbc/services/fema-international-nri/)
-- [08 Risk, Forensic & Governance For boards, promoters, audit committees and lenders Risk-based internal audit and control design SOPs, delegation-of-authority and policy manuals Fraud investigation and forensic accounting Labour Codes transition: payroll and wage-structure review + 3 more](https://iodex99.github.io/tbc/services/risk-forensic-governance/)
+- [01 Audit & Assurance For companies, LLPs, firms, co-operatives, banks and trusts Statutory audits under the Companies Act, 2013, with CARO reporting Tax audits and audit-report filing Internal, concurrent and management audits Bank branch, stock and receivables audits + 3 more](https://tbc-henna.vercel.app/services/audit-assurance/)
+- [02 Direct Taxation For individuals, HUFs, firms, LLPs, companies and trusts Income-tax returns and year-round tax planning Advance-tax computation and payment schedules TDS / TCS compliance, returns and certificates Faceless assessments, scrutiny and notice responses + 3 more](https://tbc-henna.vercel.app/services/direct-taxation/)
+- [03 GST & Indirect Taxes For manufacturers, traders, service providers and exporters GST registration, amendments and cancellation Monthly and quarterly returns: GSTR-1, IFF and GSTR-3B Annual return and reconciliation: GSTR-9 and 9C Input-tax-credit reconciliation with GSTR-2B + 3 more](https://tbc-henna.vercel.app/services/gst-indirect-taxes/)
+- [04 Corporate & ROC Compliance For companies, LLPs, Section 8 entities and start-ups Company, LLP and partnership-firm incorporation Annual MCA filings: AOC-4, MGT-7, LLP Forms 8 and 11 Board and general-meeting documentation and registers Changes in capital, directors, objects and registered office + 3 more](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)
+- [05 Accounting, MIS & Virtual CFO For growing businesses without a full in-house finance team Bookkeeping on Tally Prime, Zoho Books and QuickBooks Monthly closing, reconciliations and financial statements MIS packs and management dashboards Payroll with PF, ESI and professional-tax compliance + 3 more](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)
+- [06 Advisory & Transactions For promoters, investors, lenders and family businesses Business and share valuation for tax, FEMA and commercial use Financial and tax due diligence Project reports and CMA data for bank finance Fund-raising support: cap tables, ESOPs and investor compliance + 3 more](https://tbc-henna.vercel.app/services/advisory-transactions/)
+- [07 FEMA, International & NRI For NRIs, foreign investors and Indian companies going global FDI reporting: FC-GPR, FC-TRS and the annual FLA return Overseas direct investment (ODI) compliance Foreign-remittance certification and compliance NRI returns, property sales, TDS refunds and repatriation + 3 more](https://tbc-henna.vercel.app/services/fema-international-nri/)
+- [08 Risk, Forensic & Governance For boards, promoters, audit committees and lenders Risk-based internal audit and control design SOPs, delegation-of-authority and policy manuals Fraud investigation and forensic accounting Labour Codes transition: payroll and wage-structure review + 3 more](https://tbc-henna.vercel.app/services/risk-forensic-governance/)
 
 Engagement models
 
@@ -485,14 +485,14 @@ Who it is for
 
 ## Focused support for four *client groups*
 
-[01 Start-ups & founders From the choice of entity to the first institutional round, with books an investor can rely on.](https://iodex99.github.io/tbc/who-we-serve/#start-ups-founders)[02 NRIs & global Indians Indian tax and FEMA obligations handled remotely, wherever you live.](https://iodex99.github.io/tbc/who-we-serve/#nris-global-indians)[03 NGOs, trusts & Section 8 Registrations, audits and donor reporting for organisations that answer to the public.](https://iodex99.github.io/tbc/who-we-serve/#ngos-trusts-section-8)[04 Families & HNIs One view of the household’s income, taxes and succession.](https://iodex99.github.io/tbc/who-we-serve/#families-hnis)
+[01 Start-ups & founders From the choice of entity to the first institutional round, with books an investor can rely on.](https://tbc-henna.vercel.app/who-we-serve/#start-ups-founders)[02 NRIs & global Indians Indian tax and FEMA obligations handled remotely, wherever you live.](https://tbc-henna.vercel.app/who-we-serve/#nris-global-indians)[03 NGOs, trusts & Section 8 Registrations, audits and donor reporting for organisations that answer to the public.](https://tbc-henna.vercel.app/who-we-serve/#ngos-trusts-section-8)[04 Families & HNIs One view of the household’s income, taxes and succession.](https://tbc-henna.vercel.app/who-we-serve/#families-hnis)
 
 ---
 
-<!-- source: https://iodex99.github.io/tbc/services/audit-assurance/ -->
+<!-- source: https://tbc-henna.vercel.app/services/audit-assurance/ -->
 
-- [Home](https://iodex99.github.io/tbc/)
-- [Services](https://iodex99.github.io/tbc/services/)
+- [Home](https://tbc-henna.vercel.app/)
+- [Services](https://tbc-henna.vercel.app/services/)
 - Audit & Assurance
 
 Practice area 01 of 08
@@ -517,7 +517,7 @@ Every audit starts with an understanding of how your business earns, spends and 
 - Internal financial controls (IFC) testing
 - Ind AS / AS implementation and accounting-policy advice
 
-[Discuss this service](https://iodex99.github.io/tbc/contact/)
+[Discuss this service](https://tbc-henna.vercel.app/contact/)
 
 How we work on it
 
@@ -619,16 +619,16 @@ Related services
 
 ## Often engaged *together*
 
-[Next: Direct Taxation](https://iodex99.github.io/tbc/services/direct-taxation/)
+[Next: Direct Taxation](https://tbc-henna.vercel.app/services/direct-taxation/)
 
-[02 Direct Taxation Returns, planning, TDS, assessments and appeals.](https://iodex99.github.io/tbc/services/direct-taxation/)[08 Risk, Forensic & Governance Controls, investigations, ESG and new-law readiness.](https://iodex99.github.io/tbc/services/risk-forensic-governance/)[05 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/)
+[02 Direct Taxation Returns, planning, TDS, assessments and appeals.](https://tbc-henna.vercel.app/services/direct-taxation/)[08 Risk, Forensic & Governance Controls, investigations, ESG and new-law readiness.](https://tbc-henna.vercel.app/services/risk-forensic-governance/)[05 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)
 
 ---
 
-<!-- source: https://iodex99.github.io/tbc/services/direct-taxation/ -->
+<!-- source: https://tbc-henna.vercel.app/services/direct-taxation/ -->
 
-- [Home](https://iodex99.github.io/tbc/)
-- [Services](https://iodex99.github.io/tbc/services/)
+- [Home](https://tbc-henna.vercel.app/)
+- [Services](https://tbc-henna.vercel.app/services/)
 - Direct Taxation
 
 Practice area 02 of 08
@@ -653,7 +653,7 @@ We prepare returns for individuals, HUFs, firms, LLPs, companies and trusts, pla
 - Transition mapping to the Income-tax Act, 2025
 - Capital-gains planning and treaty (DTAA) relief
 
-[Discuss this service](https://iodex99.github.io/tbc/contact/)
+[Discuss this service](https://tbc-henna.vercel.app/contact/)
 
 How we work on it
 
@@ -755,16 +755,16 @@ Related services
 
 ## Often engaged *together*
 
-[Next: GST & Indirect Taxes](https://iodex99.github.io/tbc/services/gst-indirect-taxes/)
+[Next: GST & Indirect Taxes](https://tbc-henna.vercel.app/services/gst-indirect-taxes/)
 
-[03 GST & Indirect Taxes Returns, reconciliations, refunds and disputes.](https://iodex99.github.io/tbc/services/gst-indirect-taxes/)[07 FEMA, International & NRI Cross-border investment, remittances and NRI tax.](https://iodex99.github.io/tbc/services/fema-international-nri/)[01 Audit & Assurance Statutory, tax, internal and specialised audits.](https://iodex99.github.io/tbc/services/audit-assurance/)
+[03 GST & Indirect Taxes Returns, reconciliations, refunds and disputes.](https://tbc-henna.vercel.app/services/gst-indirect-taxes/)[07 FEMA, International & NRI Cross-border investment, remittances and NRI tax.](https://tbc-henna.vercel.app/services/fema-international-nri/)[01 Audit & Assurance Statutory, tax, internal and specialised audits.](https://tbc-henna.vercel.app/services/audit-assurance/)
 
 ---
 
-<!-- source: https://iodex99.github.io/tbc/services/gst-indirect-taxes/ -->
+<!-- source: https://tbc-henna.vercel.app/services/gst-indirect-taxes/ -->
 
-- [Home](https://iodex99.github.io/tbc/)
-- [Services](https://iodex99.github.io/tbc/services/)
+- [Home](https://tbc-henna.vercel.app/)
+- [Services](https://tbc-henna.vercel.app/services/)
 - GST & Indirect Taxes
 
 Practice area 03 of 08
@@ -789,7 +789,7 @@ We register businesses, file monthly and quarterly returns, reconcile input-tax 
 - Refunds for exports, inverted duty and excess cash
 - Notices, show-cause replies, appeals and GST audits
 
-[Discuss this service](https://iodex99.github.io/tbc/contact/)
+[Discuss this service](https://tbc-henna.vercel.app/contact/)
 
 How we work on it
 
@@ -891,16 +891,16 @@ Related services
 
 ## Often engaged *together*
 
-[Next: Corporate & ROC Compliance](https://iodex99.github.io/tbc/services/corporate-roc-compliance/)
+[Next: Corporate & ROC Compliance](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)
 
-[02 Direct Taxation Returns, planning, TDS, assessments and appeals.](https://iodex99.github.io/tbc/services/direct-taxation/)[05 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/)[04 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://iodex99.github.io/tbc/services/corporate-roc-compliance/)
+[02 Direct Taxation Returns, planning, TDS, assessments and appeals.](https://tbc-henna.vercel.app/services/direct-taxation/)[05 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)[04 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)
 
 ---
 
-<!-- source: https://iodex99.github.io/tbc/services/corporate-roc-compliance/ -->
+<!-- source: https://tbc-henna.vercel.app/services/corporate-roc-compliance/ -->
 
-- [Home](https://iodex99.github.io/tbc/)
-- [Services](https://iodex99.github.io/tbc/services/)
+- [Home](https://tbc-henna.vercel.app/)
+- [Services](https://tbc-henna.vercel.app/services/)
 - Corporate & ROC Compliance
 
 Practice area 04 of 08
@@ -925,7 +925,7 @@ We incorporate companies, LLPs and partnership firms, maintain statutory registe
 - Conversions, strike-off and closure
 - Start-up India (DPIIT) and MSME (Udyam) registrations
 
-[Discuss this service](https://iodex99.github.io/tbc/contact/)
+[Discuss this service](https://tbc-henna.vercel.app/contact/)
 
 How we work on it
 
@@ -1019,16 +1019,16 @@ Related services
 
 ## Often engaged *together*
 
-[Next: Accounting, MIS & Virtual CFO](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/)
+[Next: Accounting, MIS & Virtual CFO](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)
 
-[06 Advisory & Transactions Valuation, due diligence, funding and restructuring.](https://iodex99.github.io/tbc/services/advisory-transactions/)[05 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/)[07 FEMA, International & NRI Cross-border investment, remittances and NRI tax.](https://iodex99.github.io/tbc/services/fema-international-nri/)
+[06 Advisory & Transactions Valuation, due diligence, funding and restructuring.](https://tbc-henna.vercel.app/services/advisory-transactions/)[05 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)[07 FEMA, International & NRI Cross-border investment, remittances and NRI tax.](https://tbc-henna.vercel.app/services/fema-international-nri/)
 
 ---
 
-<!-- source: https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/ -->
+<!-- source: https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/ -->
 
-- [Home](https://iodex99.github.io/tbc/)
-- [Services](https://iodex99.github.io/tbc/services/)
+- [Home](https://tbc-henna.vercel.app/)
+- [Services](https://tbc-henna.vercel.app/services/)
 - Accounting, MIS & Virtual CFO
 
 Practice area 05 of 08
@@ -1053,7 +1053,7 @@ We keep books on Tally Prime, Zoho Books and QuickBooks, run payroll with PF, ES
 - Virtual CFO: board packs, lender and investor reporting
 - Process and ERP set-up, with automation where it pays off
 
-[Discuss this service](https://iodex99.github.io/tbc/contact/)
+[Discuss this service](https://tbc-henna.vercel.app/contact/)
 
 How we work on it
 
@@ -1155,16 +1155,16 @@ Related services
 
 ## Often engaged *together*
 
-[Next: Advisory & Transactions](https://iodex99.github.io/tbc/services/advisory-transactions/)
+[Next: Advisory & Transactions](https://tbc-henna.vercel.app/services/advisory-transactions/)
 
-[03 GST & Indirect Taxes Returns, reconciliations, refunds and disputes.](https://iodex99.github.io/tbc/services/gst-indirect-taxes/)[06 Advisory & Transactions Valuation, due diligence, funding and restructuring.](https://iodex99.github.io/tbc/services/advisory-transactions/)[08 Risk, Forensic & Governance Controls, investigations, ESG and new-law readiness.](https://iodex99.github.io/tbc/services/risk-forensic-governance/)
+[03 GST & Indirect Taxes Returns, reconciliations, refunds and disputes.](https://tbc-henna.vercel.app/services/gst-indirect-taxes/)[06 Advisory & Transactions Valuation, due diligence, funding and restructuring.](https://tbc-henna.vercel.app/services/advisory-transactions/)[08 Risk, Forensic & Governance Controls, investigations, ESG and new-law readiness.](https://tbc-henna.vercel.app/services/risk-forensic-governance/)
 
 ---
 
-<!-- source: https://iodex99.github.io/tbc/services/advisory-transactions/ -->
+<!-- source: https://tbc-henna.vercel.app/services/advisory-transactions/ -->
 
-- [Home](https://iodex99.github.io/tbc/)
-- [Services](https://iodex99.github.io/tbc/services/)
+- [Home](https://tbc-henna.vercel.app/)
+- [Services](https://tbc-henna.vercel.app/services/)
 - Advisory & Transactions
 
 Practice area 06 of 08
@@ -1189,7 +1189,7 @@ We support promoters, investors, lenders and family businesses with valuations, 
 - Family-business succession and holding structures
 - SME IPO readiness and listing support
 
-[Discuss this service](https://iodex99.github.io/tbc/contact/)
+[Discuss this service](https://tbc-henna.vercel.app/contact/)
 
 How we work on it
 
@@ -1283,16 +1283,16 @@ Related services
 
 ## Often engaged *together*
 
-[Next: FEMA, International & NRI](https://iodex99.github.io/tbc/services/fema-international-nri/)
+[Next: FEMA, International & NRI](https://tbc-henna.vercel.app/services/fema-international-nri/)
 
-[04 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://iodex99.github.io/tbc/services/corporate-roc-compliance/)[07 FEMA, International & NRI Cross-border investment, remittances and NRI tax.](https://iodex99.github.io/tbc/services/fema-international-nri/)[05 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/)
+[04 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)[07 FEMA, International & NRI Cross-border investment, remittances and NRI tax.](https://tbc-henna.vercel.app/services/fema-international-nri/)[05 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)
 
 ---
 
-<!-- source: https://iodex99.github.io/tbc/services/fema-international-nri/ -->
+<!-- source: https://tbc-henna.vercel.app/services/fema-international-nri/ -->
 
-- [Home](https://iodex99.github.io/tbc/)
-- [Services](https://iodex99.github.io/tbc/services/)
+- [Home](https://tbc-henna.vercel.app/)
+- [Services](https://tbc-henna.vercel.app/services/)
 - FEMA, International & NRI
 
 Practice area 07 of 08
@@ -1317,7 +1317,7 @@ We advise NRIs, foreign investors and Indian companies with overseas plans on FE
 - Transfer-pricing documentation and accountant’s reports
 - India-entry set-up for foreign companies
 
-[Discuss this service](https://iodex99.github.io/tbc/contact/)
+[Discuss this service](https://tbc-henna.vercel.app/contact/)
 
 How we work on it
 
@@ -1403,16 +1403,16 @@ Related services
 
 ## Often engaged *together*
 
-[Next: Risk, Forensic & Governance](https://iodex99.github.io/tbc/services/risk-forensic-governance/)
+[Next: Risk, Forensic & Governance](https://tbc-henna.vercel.app/services/risk-forensic-governance/)
 
-[02 Direct Taxation Returns, planning, TDS, assessments and appeals.](https://iodex99.github.io/tbc/services/direct-taxation/)[06 Advisory & Transactions Valuation, due diligence, funding and restructuring.](https://iodex99.github.io/tbc/services/advisory-transactions/)[04 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://iodex99.github.io/tbc/services/corporate-roc-compliance/)
+[02 Direct Taxation Returns, planning, TDS, assessments and appeals.](https://tbc-henna.vercel.app/services/direct-taxation/)[06 Advisory & Transactions Valuation, due diligence, funding and restructuring.](https://tbc-henna.vercel.app/services/advisory-transactions/)[04 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)
 
 ---
 
-<!-- source: https://iodex99.github.io/tbc/services/risk-forensic-governance/ -->
+<!-- source: https://tbc-henna.vercel.app/services/risk-forensic-governance/ -->
 
-- [Home](https://iodex99.github.io/tbc/)
-- [Services](https://iodex99.github.io/tbc/services/)
+- [Home](https://tbc-henna.vercel.app/)
+- [Services](https://tbc-henna.vercel.app/services/)
 - Risk, Forensic & Governance
 
 Practice area 08 of 08
@@ -1437,7 +1437,7 @@ We run risk-based internal audits, write SOPs and delegation-of-authority matric
 - ESG and BRSR reporting support
 - Board and audit-committee reporting packs
 
-[Discuss this service](https://iodex99.github.io/tbc/contact/)
+[Discuss this service](https://tbc-henna.vercel.app/contact/)
 
 How we work on it
 
@@ -1531,15 +1531,15 @@ Related services
 
 ## Often engaged *together*
 
-[Next: Audit & Assurance](https://iodex99.github.io/tbc/services/audit-assurance/)
+[Next: Audit & Assurance](https://tbc-henna.vercel.app/services/audit-assurance/)
 
-[01 Audit & Assurance Statutory, tax, internal and specialised audits.](https://iodex99.github.io/tbc/services/audit-assurance/)[05 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/)[04 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://iodex99.github.io/tbc/services/corporate-roc-compliance/)
+[01 Audit & Assurance Statutory, tax, internal and specialised audits.](https://tbc-henna.vercel.app/services/audit-assurance/)[05 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)[04 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)
 
 ---
 
-<!-- source: https://iodex99.github.io/tbc/who-we-serve/ -->
+<!-- source: https://tbc-henna.vercel.app/who-we-serve/ -->
 
-- [Home](https://iodex99.github.io/tbc/)
+- [Home](https://tbc-henna.vercel.app/)
 - Who we serve
 
 Who we serve
@@ -1568,11 +1568,11 @@ Founders are asked for the same things at every stage: a clean cap table, filing
 
 Relevant services
 
-- [Corporate & ROC Compliance](https://iodex99.github.io/tbc/services/corporate-roc-compliance/)
-- [Accounting, MIS & Virtual CFO](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/)
-- [Advisory & Transactions](https://iodex99.github.io/tbc/services/advisory-transactions/)
+- [Corporate & ROC Compliance](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)
+- [Accounting, MIS & Virtual CFO](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)
+- [Advisory & Transactions](https://tbc-henna.vercel.app/services/advisory-transactions/)
 
-[Read: Start-up compliance checklist: from incorporation to the first funding round](https://iodex99.github.io/tbc/insights/start-up-compliance-checklist-incorporation-to-funding/)
+[Read: Start-up compliance checklist: from incorporation to the first funding round](https://tbc-henna.vercel.app/insights/start-up-compliance-checklist-incorporation-to-funding/)
 
 02
 
@@ -1589,10 +1589,10 @@ An NRI’s obligations in India depend on a day-count, a treaty and the kind of 
 
 Relevant services
 
-- [FEMA, International & NRI](https://iodex99.github.io/tbc/services/fema-international-nri/)
-- [Direct Taxation](https://iodex99.github.io/tbc/services/direct-taxation/)
+- [FEMA, International & NRI](https://tbc-henna.vercel.app/services/fema-international-nri/)
+- [Direct Taxation](https://tbc-henna.vercel.app/services/direct-taxation/)
 
-[Read: NRI selling property in India: TDS, capital gains and repatriation](https://iodex99.github.io/tbc/insights/nri-selling-property-in-india-tds-capital-gains-repatriation/)
+[Read: NRI selling property in India: TDS, capital gains and repatriation](https://tbc-henna.vercel.app/insights/nri-selling-property-in-india-tds-capital-gains-repatriation/)
 
 03
 
@@ -1609,9 +1609,9 @@ Non-profits carry more reporting than most businesses of their size: exemption c
 
 Relevant services
 
-- [Audit & Assurance](https://iodex99.github.io/tbc/services/audit-assurance/)
-- [Direct Taxation](https://iodex99.github.io/tbc/services/direct-taxation/)
-- [Corporate & ROC Compliance](https://iodex99.github.io/tbc/services/corporate-roc-compliance/)
+- [Audit & Assurance](https://tbc-henna.vercel.app/services/audit-assurance/)
+- [Direct Taxation](https://tbc-henna.vercel.app/services/direct-taxation/)
+- [Corporate & ROC Compliance](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)
 
 04
 
@@ -1628,17 +1628,17 @@ Family finances span salaries, businesses, property, listed and unlisted investm
 
 Relevant services
 
-- [Direct Taxation](https://iodex99.github.io/tbc/services/direct-taxation/)
-- [Advisory & Transactions](https://iodex99.github.io/tbc/services/advisory-transactions/)
-- [FEMA, International & NRI](https://iodex99.github.io/tbc/services/fema-international-nri/)
+- [Direct Taxation](https://tbc-henna.vercel.app/services/direct-taxation/)
+- [Advisory & Transactions](https://tbc-henna.vercel.app/services/advisory-transactions/)
+- [FEMA, International & NRI](https://tbc-henna.vercel.app/services/fema-international-nri/)
 
-[Read: Advance tax in four instalments: 15%, 45%, 75% and 100%](https://iodex99.github.io/tbc/insights/advance-tax-instalments-15-45-75-100/)
+[Read: Advance tax in four instalments: 15%, 45%, 75% and 100%](https://tbc-henna.vercel.app/insights/advance-tax-instalments-15-45-75-100/)
 
 Industries
 
 ## Sector knowledge that *shortens* every conversation
 
-[All twelve sectors](https://iodex99.github.io/tbc/industries/)
+[All twelve sectors](https://tbc-henna.vercel.app/industries/)
 
 - **Manufacturing & exports** Inventory, costing, export refunds
 - **Real estate & construction** Project accounting, GST on works contracts
@@ -1655,9 +1655,9 @@ Industries
 
 ---
 
-<!-- source: https://iodex99.github.io/tbc/industries/ -->
+<!-- source: https://tbc-henna.vercel.app/industries/ -->
 
-- [Home](https://iodex99.github.io/tbc/)
+- [Home](https://tbc-henna.vercel.app/)
 - Industries
 
 Industries
@@ -1766,17 +1766,17 @@ Services
 
 ## The same eight practice areas, applied to your *sector*
 
-[All services](https://iodex99.github.io/tbc/services/)
+[All services](https://tbc-henna.vercel.app/services/)
 
-[01 Audit & Assurance Statutory, tax, internal and specialised audits.](https://iodex99.github.io/tbc/services/audit-assurance/)[02 Direct Taxation Returns, planning, TDS, assessments and appeals.](https://iodex99.github.io/tbc/services/direct-taxation/)[03 GST & Indirect Taxes Returns, reconciliations, refunds and disputes.](https://iodex99.github.io/tbc/services/gst-indirect-taxes/)[04 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://iodex99.github.io/tbc/services/corporate-roc-compliance/)[05 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/)[06 Advisory & Transactions Valuation, due diligence, funding and restructuring.](https://iodex99.github.io/tbc/services/advisory-transactions/)[07 FEMA, International & NRI Cross-border investment, remittances and NRI tax.](https://iodex99.github.io/tbc/services/fema-international-nri/)[08 Risk, Forensic & Governance Controls, investigations, ESG and new-law readiness.](https://iodex99.github.io/tbc/services/risk-forensic-governance/)
+[01 Audit & Assurance Statutory, tax, internal and specialised audits.](https://tbc-henna.vercel.app/services/audit-assurance/)[02 Direct Taxation Returns, planning, TDS, assessments and appeals.](https://tbc-henna.vercel.app/services/direct-taxation/)[03 GST & Indirect Taxes Returns, reconciliations, refunds and disputes.](https://tbc-henna.vercel.app/services/gst-indirect-taxes/)[04 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)[05 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)[06 Advisory & Transactions Valuation, due diligence, funding and restructuring.](https://tbc-henna.vercel.app/services/advisory-transactions/)[07 FEMA, International & NRI Cross-border investment, remittances and NRI tax.](https://tbc-henna.vercel.app/services/fema-international-nri/)[08 Risk, Forensic & Governance Controls, investigations, ESG and new-law readiness.](https://tbc-henna.vercel.app/services/risk-forensic-governance/)
 
 ---
 
-<!-- source: https://iodex99.github.io/tbc/compliance-calendar/ -->
+<!-- source: https://tbc-henna.vercel.app/compliance-calendar/ -->
 
 # Compliance calendar: your statutory year at a glance
 
-Indicative due dates for regular filers in India under current law, in financial-year order (April to March). An iCalendar file is available at [/compliance-calendar.ics](https://iodex99.github.io/tbc/compliance-calendar.ics).
+Indicative due dates for regular filers in India under current law, in financial-year order (April to March). An iCalendar file is available at [/compliance-calendar.ics](https://tbc-henna.vercel.app/compliance-calendar.ics).
 
 ## Every month
 
@@ -1819,13 +1819,13 @@ Indicative due dates for regular filers in India under current law, in financial
 
 Indicative due dates for regular filers under current law; dates can be extended by notification (for FY 2025-26 the CBDT moved the tax-audit report to 21 Oct 2026 and audit-case ITRs to 21 Nov 2026). *AGM-linked, assuming an AGM on 30 September.
 
-Related: [ITR due dates](https://iodex99.github.io/tbc/insights/itr-due-dates-31-august-deadline/) · [Advance tax](https://iodex99.github.io/tbc/insights/advance-tax-instalments-15-45-75-100/) · [GSTR-9 and 9C](https://iodex99.github.io/tbc/insights/gstr-9-9c-year-end-reconciliation-checklist/)
+Related: [ITR due dates](https://tbc-henna.vercel.app/insights/itr-due-dates-31-august-deadline/) · [Advance tax](https://tbc-henna.vercel.app/insights/advance-tax-instalments-15-45-75-100/) · [GSTR-9 and 9C](https://tbc-henna.vercel.app/insights/gstr-9-9c-year-end-reconciliation-checklist/)
 
 ---
 
-<!-- source: https://iodex99.github.io/tbc/regulatory-tracker/ -->
+<!-- source: https://tbc-henna.vercel.app/regulatory-tracker/ -->
 
-- [Home](https://iodex99.github.io/tbc/)
+- [Home](https://tbc-henna.vercel.app/)
 - Regulatory tracker
 
 Regulatory tracker
@@ -1838,37 +1838,37 @@ GST 2.0, four Labour Codes, data-protection rules, a new Income-tax Act and a ne
 - Update price lists and check tax clauses in long-term contracts
 - Quantify credit accumulated where output rates fell
 
-[Read: GST 2.0: the 5%, 18% and 40% structure, and what businesses should re-check](https://iodex99.github.io/tbc/insights/gst-2-0-rate-changes-what-to-recheck/)
+[Read: GST 2.0: the 5%, 18% and 40% structure, and what businesses should re-check](https://tbc-henna.vercel.app/insights/gst-2-0-rate-changes-what-to-recheck/)
 
 - 21 Nov 2025 ## Labour Codes Four codes in force: wages, social security, industrial relations and OSH. What to do Run the 50% wages test across every salary grade
 - Re-value gratuity and leave provisions on the new wage base
 - Update appointment letters, HR policies and payroll software
 
-[Read: Labour Codes and your payroll: why salary structures need a second look](https://iodex99.github.io/tbc/insights/labour-codes-payroll-wage-structure/)
+[Read: Labour Codes and your payroll: why salary structures need a second look](https://tbc-henna.vercel.app/insights/labour-codes-payroll-wage-structure/)
 
 - Nov 2025 ## DPDP Rules Data-protection rules notified, starting an 18-month runway to full compliance. What to do Build an inventory of personal data held by finance and HR
 - Draft privacy notices for employees, candidates and vendors
 - Add data-protection clauses to processor contracts
 
-[Read: DPDP Act readiness for finance and HR teams: a plan to 13 May 2027](https://iodex99.github.io/tbc/insights/dpdp-act-readiness-finance-hr/)
+[Read: DPDP Act readiness for finance and HR teams: a plan to 13 May 2027](https://tbc-henna.vercel.app/insights/dpdp-act-readiness-finance-hr/)
 
 - 1 Apr 2026 ## Income-tax Act, 2025 Replaces the 1961 Act: 536 sections instead of 819; “tax year” replaces PY/AY. What to do Re-map section references in templates, contracts and checklists
 - Update TDS masters and accounting software
 - Track open proceedings under the 1961 Act separately
 
-[Read: Income-tax Act, 2025: what changes from 1 April 2026, and what does not](https://iodex99.github.io/tbc/insights/income-tax-act-2025-what-changes/)
+[Read: Income-tax Act, 2025: what changes from 1 April 2026, and what does not](https://tbc-henna.vercel.app/insights/income-tax-act-2025-what-changes/)
 
 - 31 Aug 2026 ## New ITR due date Non-audit business and professional returns (ITR-3/4) now due 31 August. What to do Close books by April and reconcile AIS and Form 26AS in June
 - File business returns in July; keep August as a buffer
 - Plan cash for the 15 June advance-tax instalment
 
-[Read: ITR due dates after 2026: the new 31 August deadline explained](https://iodex99.github.io/tbc/insights/itr-due-dates-31-august-deadline/)
+[Read: ITR due dates after 2026: the new 31 August deadline explained](https://tbc-henna.vercel.app/insights/itr-due-dates-31-august-deadline/)
 
 - 13 May 2027 Upcoming ## DPDP in full force All obligations and penalties under the Data Protection Act apply. What to do Set retention periods and run the first deletion cycle
 - Test the breach-response process
 - Confirm security safeguards with every vendor that holds your data
 
-[Read: DPDP Act readiness for finance and HR teams: a plan to 13 May 2027](https://iodex99.github.io/tbc/insights/dpdp-act-readiness-finance-hr/)
+[Read: DPDP Act readiness for finance and HR teams: a plan to 13 May 2027](https://tbc-henna.vercel.app/insights/dpdp-act-readiness-finance-hr/)
 
 What it means for you
 
@@ -1940,7 +1940,7 @@ Regulatory dates and figures are as published at the time of writing (October 20
 
 ---
 
-<!-- source: https://iodex99.github.io/tbc/insights/income-tax-act-2025-what-changes/ -->
+<!-- source: https://tbc-henna.vercel.app/insights/income-tax-act-2025-what-changes/ -->
 
 # Income-tax Act, 2025: what changes from 1 April 2026, and what does not
 
@@ -1989,7 +1989,7 @@ It is a restructuring of the law, not a new tax policy. That distinction decides
 
 ## How we help
 
-We prepare a **section-mapping note** for each client's recurring transactions, update TDS masters and templates, and keep proceedings under both Acts on one tracker. See [Direct Taxation](https://iodex99.github.io/tbc/services/direct-taxation/) or the [compliance calendar](https://iodex99.github.io/tbc/compliance-calendar/) for the dates that follow from the new law.
+We prepare a **section-mapping note** for each client's recurring transactions, update TDS masters and templates, and keep proceedings under both Acts on one tracker. See [Direct Taxation](https://tbc-henna.vercel.app/services/direct-taxation/) or the [compliance calendar](https://tbc-henna.vercel.app/compliance-calendar/) for the dates that follow from the new law.
 
 ---
 
@@ -1997,7 +1997,7 @@ We prepare a **section-mapping note** for each client's recurring transactions, 
 
 ---
 
-<!-- source: https://iodex99.github.io/tbc/insights/gst-2-0-rate-changes-what-to-recheck/ -->
+<!-- source: https://tbc-henna.vercel.app/insights/gst-2-0-rate-changes-what-to-recheck/ -->
 
 # GST 2.0: the 5%, 18% and 40% structure, and what businesses should re-check
 
@@ -2043,13 +2043,13 @@ Sellers on e-commerce platforms should check that the tax rate configured on eac
 
 ## The monthly discipline has not changed
 
-GST 2.0 changed rates, not the rhythm. GSTR-1 is still due by the 11th and GSTR-3B by the 20th for monthly filers, and input-tax credit is still limited to what appears in GSTR-2B. A [monthly reconciliation](https://iodex99.github.io/tbc/insights/reconcile-before-you-file-ais-26as-gstr-2b/) between your purchase register and GSTR-2B remains the most useful GST control a business can have.
+GST 2.0 changed rates, not the rhythm. GSTR-1 is still due by the 11th and GSTR-3B by the 20th for monthly filers, and input-tax credit is still limited to what appears in GSTR-2B. A [monthly reconciliation](https://tbc-henna.vercel.app/insights/reconcile-before-you-file-ais-26as-gstr-2b/) between your purchase register and GSTR-2B remains the most useful GST control a business can have.
 
-To check a figure quickly, use the [GST calculator](https://iodex99.github.io/tbc/tools/gst-calculator/), which adds or extracts tax at 5%, 18%, 40% or a custom rate.
+To check a figure quickly, use the [GST calculator](https://tbc-henna.vercel.app/tools/gst-calculator/), which adds or extracts tax at 5%, 18%, 40% or a custom rate.
 
 ## How we help
 
-We review rate masters line by line, test changeover invoices, quantify accumulated credit and file refund claims where they are available. See [GST & Indirect Taxes](https://iodex99.github.io/tbc/services/gst-indirect-taxes/).
+We review rate masters line by line, test changeover invoices, quantify accumulated credit and file refund claims where they are available. See [GST & Indirect Taxes](https://tbc-henna.vercel.app/services/gst-indirect-taxes/).
 
 ---
 
@@ -2057,7 +2057,7 @@ We review rate masters line by line, test changeover invoices, quantify accumula
 
 ---
 
-<!-- source: https://iodex99.github.io/tbc/insights/labour-codes-payroll-wage-structure/ -->
+<!-- source: https://tbc-henna.vercel.app/insights/labour-codes-payroll-wage-structure/ -->
 
 # Labour Codes and your payroll: why salary structures need a second look
 
@@ -2110,7 +2110,7 @@ The Codes also change responsibilities towards contract labour, gig and platform
 
 ## How we help
 
-We run the wage-definition test across your payroll, quantify the cost, coordinate the actuarial valuation and help redesign structures. See [Risk, Forensic & Governance](https://iodex99.github.io/tbc/services/risk-forensic-governance/) and [Accounting, MIS & Virtual CFO](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/) for payroll support.
+We run the wage-definition test across your payroll, quantify the cost, coordinate the actuarial valuation and help redesign structures. See [Risk, Forensic & Governance](https://tbc-henna.vercel.app/services/risk-forensic-governance/) and [Accounting, MIS & Virtual CFO](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/) for payroll support.
 
 ---
 
@@ -2118,7 +2118,7 @@ We run the wage-definition test across your payroll, quantify the cost, coordina
 
 ---
 
-<!-- source: https://iodex99.github.io/tbc/insights/gstr-9-9c-year-end-reconciliation-checklist/ -->
+<!-- source: https://tbc-henna.vercel.app/insights/gstr-9-9c-year-end-reconciliation-checklist/ -->
 
 # GSTR-9 and GSTR-9C by 31 December: a year-end reconciliation checklist
 
@@ -2172,7 +2172,7 @@ Then test the conditions: credit on blocked items, credit attributable to exempt
 
 ### 4. HSN summary
 
-The HSN-wise summary of outward supplies should agree with turnover and with the rates charged. After the [GST 2.0 rate changes](https://iodex99.github.io/tbc/insights/gst-2-0-rate-changes-what-to-recheck/), a year that spans 22 September 2025 will have the same HSN at two rates. Check that the split is right.
+The HSN-wise summary of outward supplies should agree with turnover and with the rates charged. After the [GST 2.0 rate changes](https://tbc-henna.vercel.app/insights/gst-2-0-rate-changes-what-to-recheck/), a year that spans 22 September 2025 will have the same HSN at two rates. Check that the split is right.
 
 ## Dealing with differences
 
@@ -2195,7 +2195,7 @@ A late fee accrues for each day of delay, subject to a cap linked to turnover. M
 
 ## How we help
 
-We prepare GSTR-9 and GSTR-9C with a complete books-to-returns reconciliation, and build the monthly matching that makes the annual return a formality. See [GST & Indirect Taxes](https://iodex99.github.io/tbc/services/gst-indirect-taxes/).
+We prepare GSTR-9 and GSTR-9C with a complete books-to-returns reconciliation, and build the monthly matching that makes the annual return a formality. See [GST & Indirect Taxes](https://tbc-henna.vercel.app/services/gst-indirect-taxes/).
 
 ---
 
@@ -2203,7 +2203,7 @@ We prepare GSTR-9 and GSTR-9C with a complete books-to-returns reconciliation, a
 
 ---
 
-<!-- source: https://iodex99.github.io/tbc/insights/itr-due-dates-31-august-deadline/ -->
+<!-- source: https://tbc-henna.vercel.app/insights/itr-due-dates-31-august-deadline/ -->
 
 # ITR due dates after 2026: the new 31 August deadline explained
 
@@ -2254,15 +2254,15 @@ An extra month helps only if it is used for reconciliation and not for delay. A 
 
 1. **By 30 April:** close the books for the year and finalise stock, debtors and creditors.
 2. **By 31 May:** Q4 TDS returns are filed by deductors. From early June, your Form 26AS and Annual Information Statement are substantially complete.
-3. **June:** [reconcile AIS, Form 26AS and GST returns with the books](https://iodex99.github.io/tbc/insights/reconcile-before-you-file-ais-26as-gstr-2b/). Turnover in the income-tax return should be explainable against turnover in GSTR-3B.
+3. **June:** [reconcile AIS, Form 26AS and GST returns with the books](https://tbc-henna.vercel.app/insights/reconcile-before-you-file-ais-26as-gstr-2b/). Turnover in the income-tax return should be explainable against turnover in GSTR-3B.
 4. **July:** finalise the computation, pay any self-assessment tax, and file.
 5. **August:** keep as a buffer, not as the plan.
 
-> **Note:** The first [advance-tax instalment](https://iodex99.github.io/tbc/insights/advance-tax-instalments-15-45-75-100/) for the next year falls on 15 June, in the middle of return season. Plan cash for both.
+> **Note:** The first [advance-tax instalment](https://tbc-henna.vercel.app/insights/advance-tax-instalments-15-45-75-100/) for the next year falls on 15 June, in the middle of return season. Plan cash for both.
 
 ## How we help
 
-We run return season on a calendar: document requests in April, reconciliation in June, filing well before the due date. See [Direct Taxation](https://iodex99.github.io/tbc/services/direct-taxation/) and the full [compliance calendar](https://iodex99.github.io/tbc/compliance-calendar/).
+We run return season on a calendar: document requests in April, reconciliation in June, filing well before the due date. See [Direct Taxation](https://tbc-henna.vercel.app/services/direct-taxation/) and the full [compliance calendar](https://tbc-henna.vercel.app/compliance-calendar/).
 
 ---
 
@@ -2270,7 +2270,7 @@ We run return season on a calendar: document requests in April, reconciliation i
 
 ---
 
-<!-- source: https://iodex99.github.io/tbc/insights/reconcile-before-you-file-ais-26as-gstr-2b/ -->
+<!-- source: https://tbc-henna.vercel.app/insights/reconcile-before-you-file-ais-26as-gstr-2b/ -->
 
 # Reconcile before you file: AIS, Form 26AS, GSTR-2B and your books
 
@@ -2333,7 +2333,7 @@ With these four documents on file, most notices can be answered the day they arr
 
 ## How we help
 
-Monthly closing, GST matching and pre-filing AIS reviews are built into our engagements. See [Accounting, MIS & Virtual CFO](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/), [GST & Indirect Taxes](https://iodex99.github.io/tbc/services/gst-indirect-taxes/) and [Direct Taxation](https://iodex99.github.io/tbc/services/direct-taxation/).
+Monthly closing, GST matching and pre-filing AIS reviews are built into our engagements. See [Accounting, MIS & Virtual CFO](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/), [GST & Indirect Taxes](https://tbc-henna.vercel.app/services/gst-indirect-taxes/) and [Direct Taxation](https://tbc-henna.vercel.app/services/direct-taxation/).
 
 ---
 
@@ -2341,7 +2341,7 @@ Monthly closing, GST matching and pre-filing AIS reviews are built into our enga
 
 ---
 
-<!-- source: https://iodex99.github.io/tbc/insights/advance-tax-instalments-15-45-75-100/ -->
+<!-- source: https://tbc-henna.vercel.app/insights/advance-tax-instalments-15-45-75-100/ -->
 
 # Advance tax in four instalments: 15%, 45%, 75% and 100%
 
@@ -2381,7 +2381,7 @@ A consultant estimates total tax for the year at ₹4,00,000. Clients are expect
 | 15 December | ₹2,25,000 | ₹90,000 |
 | 15 March | ₹3,00,000 | ₹75,000 |
 
-You can run your own numbers in the [advance-tax calculator](https://iodex99.github.io/tbc/tools/advance-tax-calculator/).
+You can run your own numbers in the [advance-tax calculator](https://tbc-henna.vercel.app/tools/advance-tax-calculator/).
 
 ## What happens if you pay late or short
 
@@ -2406,7 +2406,7 @@ Advance tax is paid on an estimate, and the estimate will change. A workable app
 
 ## How we help
 
-We compute each instalment ahead of the due date, with a note on the assumptions used, and track payments against the [compliance calendar](https://iodex99.github.io/tbc/compliance-calendar/). See [Direct Taxation](https://iodex99.github.io/tbc/services/direct-taxation/).
+We compute each instalment ahead of the due date, with a note on the assumptions used, and track payments against the [compliance calendar](https://tbc-henna.vercel.app/compliance-calendar/). See [Direct Taxation](https://tbc-henna.vercel.app/services/direct-taxation/).
 
 ---
 
@@ -2414,7 +2414,7 @@ We compute each instalment ahead of the due date, with a note on the assumptions
 
 ---
 
-<!-- source: https://iodex99.github.io/tbc/insights/dpdp-act-readiness-finance-hr/ -->
+<!-- source: https://tbc-henna.vercel.app/insights/dpdp-act-readiness-finance-hr/ -->
 
 # DPDP Act readiness for finance and HR teams: a plan to 13 May 2027
 
@@ -2471,7 +2471,7 @@ All of this is personal data. Much of it has been collected for years, copied in
 
 ## How we help
 
-We run DPDP gap assessments for finance and HR data: the inventory, the notices, the access review and a dated action plan. See [Risk, Forensic & Governance](https://iodex99.github.io/tbc/services/risk-forensic-governance/).
+We run DPDP gap assessments for finance and HR data: the inventory, the notices, the access review and a dated action plan. See [Risk, Forensic & Governance](https://tbc-henna.vercel.app/services/risk-forensic-governance/).
 
 ---
 
@@ -2479,7 +2479,7 @@ We run DPDP gap assessments for finance and HR data: the inventory, the notices,
 
 ---
 
-<!-- source: https://iodex99.github.io/tbc/insights/nri-selling-property-in-india-tds-capital-gains-repatriation/ -->
+<!-- source: https://tbc-henna.vercel.app/insights/nri-selling-property-in-india-tds-capital-gains-repatriation/ -->
 
 # NRI selling property in India: TDS, capital gains and repatriation
 
@@ -2544,7 +2544,7 @@ Even where tax was deducted at the right rate, the seller should file an Indian 
 
 ## How we help
 
-We handle the certificate application, the capital-gains computation, Forms 15CA and 15CB and the return, remotely and end to end. See [FEMA, International & NRI](https://iodex99.github.io/tbc/services/fema-international-nri/) and our page for [NRIs and global Indians](https://iodex99.github.io/tbc/who-we-serve/#nris-global-indians).
+We handle the certificate application, the capital-gains computation, Forms 15CA and 15CB and the return, remotely and end to end. See [FEMA, International & NRI](https://tbc-henna.vercel.app/services/fema-international-nri/) and our page for [NRIs and global Indians](https://tbc-henna.vercel.app/who-we-serve/#nris-global-indians).
 
 ---
 
@@ -2552,7 +2552,7 @@ We handle the certificate application, the capital-gains computation, Forms 15CA
 
 ---
 
-<!-- source: https://iodex99.github.io/tbc/insights/start-up-compliance-checklist-incorporation-to-funding/ -->
+<!-- source: https://tbc-henna.vercel.app/insights/start-up-compliance-checklist-incorporation-to-funding/ -->
 
 # Start-up compliance checklist: from incorporation to the first funding round
 
@@ -2586,7 +2586,7 @@ Two voluntary registrations are worth doing early: **Udyam** registration as an 
 - **Income-tax return** and, where applicable, tax audit and transfer-pricing reports.
 - **Monthly and quarterly:** GST returns, TDS deposits and returns, PF and ESI.
 
-The dates are on our [compliance calendar](https://iodex99.github.io/tbc/compliance-calendar/).
+The dates are on our [compliance calendar](https://tbc-henna.vercel.app/compliance-calendar/).
 
 ## When you raise money
 
@@ -2622,7 +2622,7 @@ An employee stock option plan needs a scheme approved by a special resolution, a
 
 ## How we help
 
-We incorporate start-ups, keep their records and books investor-ready, and run the filings around each round. See [Corporate & ROC Compliance](https://iodex99.github.io/tbc/services/corporate-roc-compliance/), [Advisory & Transactions](https://iodex99.github.io/tbc/services/advisory-transactions/) and our page for [start-ups and founders](https://iodex99.github.io/tbc/who-we-serve/#start-ups-founders).
+We incorporate start-ups, keep their records and books investor-ready, and run the filings around each round. See [Corporate & ROC Compliance](https://tbc-henna.vercel.app/services/corporate-roc-compliance/), [Advisory & Transactions](https://tbc-henna.vercel.app/services/advisory-transactions/) and our page for [start-ups and founders](https://tbc-henna.vercel.app/who-we-serve/#start-ups-founders).
 
 ---
 
@@ -2630,7 +2630,7 @@ We incorporate start-ups, keep their records and books investor-ready, and run t
 
 ---
 
-<!-- source: https://iodex99.github.io/tbc/insights/msme-45-day-payment-rule-and-msme-1/ -->
+<!-- source: https://tbc-henna.vercel.app/insights/msme-45-day-payment-rule-and-msme-1/ -->
 
 # The MSME 45-day payment rule and Form MSME-1: what buyers must track
 
@@ -2699,7 +2699,7 @@ Register on the Udyam portal, print the registration number on invoices, and sta
 
 ## How we help
 
-We build MSME tagging and creditor ageing into monthly closing, run the year-end payment review and file MSME-1. See [Accounting, MIS & Virtual CFO](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/) and [Corporate & ROC Compliance](https://iodex99.github.io/tbc/services/corporate-roc-compliance/).
+We build MSME tagging and creditor ageing into monthly closing, run the year-end payment review and file MSME-1. See [Accounting, MIS & Virtual CFO](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/) and [Corporate & ROC Compliance](https://tbc-henna.vercel.app/services/corporate-roc-compliance/).
 
 ---
 
@@ -2707,7 +2707,7 @@ We build MSME tagging and creditor ageing into monthly closing, run the year-end
 
 ---
 
-<!-- source: https://iodex99.github.io/tbc/insights/virtual-cfo-when-a-growing-business-needs-one/ -->
+<!-- source: https://tbc-henna.vercel.app/insights/virtual-cfo-when-a-growing-business-needs-one/ -->
 
 # Virtual CFO: when a growing business needs one, and what to expect
 
@@ -2752,7 +2752,7 @@ Both are necessary. The first without the second produces compliant books that n
 - Compares actuals with the budget and explains variances
 - Prepares board packs and lender or investor reports
 - Reviews working capital: debtor ageing, stock levels, creditor terms
-- Computes [advance tax](https://iodex99.github.io/tbc/insights/advance-tax-instalments-15-45-75-100/) ahead of the due date
+- Computes [advance tax](https://tbc-henna.vercel.app/insights/advance-tax-instalments-15-45-75-100/) ahead of the due date
 
 ### Every year
 
@@ -2780,7 +2780,7 @@ Both are necessary. The first without the second produces compliant books that n
 
 ## How we help
 
-Our Virtual CFO engagements combine monthly MIS and board packs, budgets and forecasts, and lender and investor reporting, with a partner in the review. See [Accounting, MIS & Virtual CFO](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/) and our [engagement models](https://iodex99.github.io/tbc/approach/#engagement-models).
+Our Virtual CFO engagements combine monthly MIS and board packs, budgets and forecasts, and lender and investor reporting, with a partner in the review. See [Accounting, MIS & Virtual CFO](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/) and our [engagement models](https://tbc-henna.vercel.app/approach/#engagement-models).
 
 ---
 
@@ -2788,9 +2788,9 @@ Our Virtual CFO engagements combine monthly MIS and board packs, budgets and for
 
 ---
 
-<!-- source: https://iodex99.github.io/tbc/faq/ -->
+<!-- source: https://tbc-henna.vercel.app/faq/ -->
 
-- [Home](https://iodex99.github.io/tbc/)
+- [Home](https://tbc-henna.vercel.app/)
 - FAQs
 
 FAQs
@@ -2865,13 +2865,13 @@ Because the tax system does. The Annual Information Statement cross-checks repor
 
 Note the section and the due date, download the complete notice from the portal, and avoid replying in haste. Share it with your chartered accountant along with the relevant return and workings. Most notices are resolved with a reconciliation and a reasoned reply filed on time.
 
-Each practice area has its own questions: [Audit & Assurance](https://iodex99.github.io/tbc/services/audit-assurance/#faq), [Direct Taxation](https://iodex99.github.io/tbc/services/direct-taxation/#faq), [GST & Indirect Taxes](https://iodex99.github.io/tbc/services/gst-indirect-taxes/#faq), [Corporate & ROC Compliance](https://iodex99.github.io/tbc/services/corporate-roc-compliance/#faq), [Accounting, MIS & Virtual CFO](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/#faq), [Advisory & Transactions](https://iodex99.github.io/tbc/services/advisory-transactions/#faq), [FEMA, International & NRI](https://iodex99.github.io/tbc/services/fema-international-nri/#faq), [Risk, Forensic & Governance](https://iodex99.github.io/tbc/services/risk-forensic-governance/#faq).
+Each practice area has its own questions: [Audit & Assurance](https://tbc-henna.vercel.app/services/audit-assurance/#faq), [Direct Taxation](https://tbc-henna.vercel.app/services/direct-taxation/#faq), [GST & Indirect Taxes](https://tbc-henna.vercel.app/services/gst-indirect-taxes/#faq), [Corporate & ROC Compliance](https://tbc-henna.vercel.app/services/corporate-roc-compliance/#faq), [Accounting, MIS & Virtual CFO](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/#faq), [Advisory & Transactions](https://tbc-henna.vercel.app/services/advisory-transactions/#faq), [FEMA, International & NRI](https://tbc-henna.vercel.app/services/fema-international-nri/#faq), [Risk, Forensic & Governance](https://tbc-henna.vercel.app/services/risk-forensic-governance/#faq).
 
 ---
 
-<!-- source: https://iodex99.github.io/tbc/glossary/ -->
+<!-- source: https://tbc-henna.vercel.app/glossary/ -->
 
-- [Home](https://iodex99.github.io/tbc/)
+- [Home](https://tbc-henna.vercel.app/)
 - Glossary
 
 Glossary
@@ -2899,7 +2899,7 @@ Glossary
 
 ## A
 
-**Advance tax** — Income tax paid during the year in four instalments (15 June, 15 September, 15 December and 15 March) when the estimated liability after TDS is ₹10,000 or more. [More](https://iodex99.github.io/tbc/tools/advance-tax-calculator/)
+**Advance tax** — Income tax paid during the year in four instalments (15 June, 15 September, 15 December and 15 March) when the estimated liability after TDS is ₹10,000 or more. [More](https://tbc-henna.vercel.app/tools/advance-tax-calculator/)
 
 **AIS Annual Information Statement** — A statement on the income-tax portal listing income and transactions reported about a taxpayer by banks, employers, registrars, mutual funds and others. Returns are cross-checked against it.
 
@@ -3013,16 +3013,16 @@ Glossary
 
 ## V
 
-**Virtual CFO** — Part-time finance leadership provided by an outside professional: MIS, budgets, forecasts, and lender and investor reporting. [More](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/)
+**Virtual CFO** — Part-time finance leadership provided by an outside professional: MIS, budgets, forecasts, and lender and investor reporting. [More](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)
 
 No terms match that filter.
 
 ---
 
-<!-- source: https://iodex99.github.io/tbc/tools/gst-calculator/ -->
+<!-- source: https://tbc-henna.vercel.app/tools/gst-calculator/ -->
 
-- [Home](https://iodex99.github.io/tbc/)
-- [Tools](https://iodex99.github.io/tbc/tools/)
+- [Home](https://tbc-henna.vercel.app/)
+- [Tools](https://tbc-henna.vercel.app/tools/)
 - GST calculator
 
 Tool
@@ -3049,16 +3049,16 @@ Result
 - **Extracting GST:** taxable value = amount × 100 ÷ (100 + rate), and tax is the difference.
 - **Within the state,** the tax is split equally between CGST and SGST. **Inter-state** supplies carry IGST at the full rate.
 
-The main slabs after GST 2.0 are 5% and 18%, with 40% for select goods. Some goods and services carry special rates, such as 3% on gold, or are exempt; use the custom rate for those. The rate that applies to a supply depends on its HSN or SAC classification. See [GST 2.0: what businesses should re-check](https://iodex99.github.io/tbc/insights/gst-2-0-rate-changes-what-to-recheck/) and our [GST practice](https://iodex99.github.io/tbc/services/gst-indirect-taxes/).
+The main slabs after GST 2.0 are 5% and 18%, with 40% for select goods. Some goods and services carry special rates, such as 3% on gold, or are exempt; use the custom rate for those. The rate that applies to a supply depends on its HSN or SAC classification. See [GST 2.0: what businesses should re-check](https://tbc-henna.vercel.app/insights/gst-2-0-rate-changes-what-to-recheck/) and our [GST practice](https://tbc-henna.vercel.app/services/gst-indirect-taxes/).
 
 This tool is for quick arithmetic. It does not determine the rate applicable to your product or service and is not professional advice.
 
 ---
 
-<!-- source: https://iodex99.github.io/tbc/tools/advance-tax-calculator/ -->
+<!-- source: https://tbc-henna.vercel.app/tools/advance-tax-calculator/ -->
 
-- [Home](https://iodex99.github.io/tbc/)
-- [Tools](https://iodex99.github.io/tbc/tools/)
+- [Home](https://tbc-henna.vercel.app/)
+- [Tools](https://tbc-henna.vercel.app/tools/)
 - Advance-tax calculator
 
 Tool
@@ -3086,15 +3086,15 @@ Advance tax payable: **₹3,00,000**
 - A resident senior citizen with no business or professional income is not required to pay advance tax.
 - Short or late payment attracts interest at 1% per month.
 
-Re-estimate before each due date using actual results. For the detail and a worked example, read [Advance tax in four instalments](https://iodex99.github.io/tbc/insights/advance-tax-instalments-15-45-75-100/), or see the [compliance calendar](https://iodex99.github.io/tbc/compliance-calendar/).
+Re-estimate before each due date using actual results. For the detail and a worked example, read [Advance tax in four instalments](https://tbc-henna.vercel.app/insights/advance-tax-instalments-15-45-75-100/), or see the [compliance calendar](https://tbc-henna.vercel.app/compliance-calendar/).
 
 This tool schedules a tax figure you provide. It does not compute your tax liability and is not professional advice.
 
 ---
 
-<!-- source: https://iodex99.github.io/tbc/careers/ -->
+<!-- source: https://tbc-henna.vercel.app/careers/ -->
 
-- [Home](https://iodex99.github.io/tbc/)
+- [Home](https://tbc-henna.vercel.app/)
 - Careers
 
 Careers
@@ -3161,13 +3161,13 @@ Plain-language advice and relationships that last for years.
 
 ## How to apply
 
-We do not list individual openings on this page. If the work described here interests you, write to us through the [contact page](https://iodex99.github.io/tbc/contact/) with a short note on your background, the practice area you are interested in and when you could start. Articleship applicants should mention their CA Intermediate status.
+We do not list individual openings on this page. If the work described here interests you, write to us through the [contact page](https://tbc-henna.vercel.app/contact/) with a short note on your background, the practice area you are interested in and when you could start. Articleship applicants should mention their CA Intermediate status.
 
 ---
 
-<!-- source: https://iodex99.github.io/tbc/contact/ -->
+<!-- source: https://tbc-henna.vercel.app/contact/ -->
 
-- [Home](https://iodex99.github.io/tbc/)
+- [Home](https://tbc-henna.vercel.app/)
 - Contact
 
 Contact
@@ -3186,15 +3186,15 @@ What happens next
 - **2** **Diagnose.** A compliance health-check: gaps, exposures and quick wins, in writing.
 - **3** **Plan.** An engagement letter with scope, timelines, owners and a dated calendar.
 
-[See all six steps](https://iodex99.github.io/tbc/approach/)
+[See all six steps](https://tbc-henna.vercel.app/approach/)
 
 Please do not send confidential documents, passwords or identity numbers through this form. This website is provided for information only, in line with the ICAI Code of Ethics, and an enquiry does not create a professional engagement.
 
 ---
 
-<!-- source: https://iodex99.github.io/tbc/privacy/ -->
+<!-- source: https://tbc-henna.vercel.app/privacy/ -->
 
-- [Home](https://iodex99.github.io/tbc/)
+- [Home](https://tbc-henna.vercel.app/)
 - Privacy Notice
 
 Privacy
@@ -3225,7 +3225,7 @@ Chartered Accountants are bound by a professional duty of confidentiality under 
 
 ## Your choices
 
-You may ask what information the firm holds about you from an enquiry, ask for it to be corrected, or ask for it to be deleted, subject to legal and professional obligations. Use the [contact page](https://iodex99.github.io/tbc/contact/) to make a request.
+You may ask what information the firm holds about you from an enquiry, ask for it to be corrected, or ask for it to be deleted, subject to legal and professional obligations. Use the [contact page](https://tbc-henna.vercel.app/contact/) to make a request.
 
 ## Changes
 
@@ -3233,9 +3233,9 @@ This notice will be updated if the website starts to collect information differe
 
 ---
 
-<!-- source: https://iodex99.github.io/tbc/disclaimer/ -->
+<!-- source: https://tbc-henna.vercel.app/disclaimer/ -->
 
-- [Home](https://iodex99.github.io/tbc/)
+- [Home](https://tbc-henna.vercel.app/)
 - Disclaimer
 
 Disclaimer
@@ -3254,7 +3254,7 @@ Articles, calculators, calendars and other material are general in nature. They 
 
 ## Accuracy and currency
 
-Regulatory dates, rates and figures are stated as published at the time of writing and are indicative. Tax and regulatory law changes frequently and due dates are extended by notification. Verify every date and position against the latest law and notifications before relying on it. Statistics are attributed to their published sources on the [regulatory tracker](https://iodex99.github.io/tbc/regulatory-tracker/).
+Regulatory dates, rates and figures are stated as published at the time of writing and are indicative. Tax and regulatory law changes frequently and due dates are extended by notification. Verify every date and position against the latest law and notifications before relying on it. Statistics are attributed to their published sources on the [regulatory tracker](https://tbc-henna.vercel.app/regulatory-tracker/).
 
 ## Liability
 

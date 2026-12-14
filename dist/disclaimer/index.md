@@ -1,12 +1,12 @@
 ---
 title: "Disclaimer"
 description: "Website disclaimer of The Bassein Consultancy: information only, in line with the ICAI Code of Ethics; not an offer, solicitation or professional advice."
-url: https://iodex99.github.io/tbc/disclaimer/
+url: https://tbc-henna.vercel.app/disclaimer/
 updated: 2026-12-11
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 
-- [Home](https://iodex99.github.io/tbc/)
+- [Home](https://tbc-henna.vercel.app/)
 - Disclaimer
 
 Disclaimer
@@ -25,7 +25,7 @@ Articles, calculators, calendars and other material are general in nature. They 
 
 ## Accuracy and currency
 
-Regulatory dates, rates and figures are stated as published at the time of writing and are indicative. Tax and regulatory law changes frequently and due dates are extended by notification. Verify every date and position against the latest law and notifications before relying on it. Statistics are attributed to their published sources on the [regulatory tracker](https://iodex99.github.io/tbc/regulatory-tracker/).
+Regulatory dates, rates and figures are stated as published at the time of writing and are indicative. Tax and regulatory law changes frequently and due dates are extended by notification. Verify every date and position against the latest law and notifications before relying on it. Statistics are attributed to their published sources on the [regulatory tracker](https://tbc-henna.vercel.app/regulatory-tracker/).
 
 ## Liability
 

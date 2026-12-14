@@ -1,7 +1,7 @@
 ---
 title: "Income-tax Act, 2025: what changes from 1 April 2026, and what does not"
 description: "The Income-tax Act, 2025 replaces the 1961 Act from 1 April 2026 with 536 sections and a single tax year. What businesses and individuals need to re-map."
-url: https://iodex99.github.io/tbc/insights/income-tax-act-2025-what-changes/
+url: https://tbc-henna.vercel.app/insights/income-tax-act-2025-what-changes/
 updated: 2026-12-11
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
@@ -53,7 +53,7 @@ It is a restructuring of the law, not a new tax policy. That distinction decides
 
 ## How we help
 
-We prepare a **section-mapping note** for each client's recurring transactions, update TDS masters and templates, and keep proceedings under both Acts on one tracker. See [Direct Taxation](https://iodex99.github.io/tbc/services/direct-taxation/) or the [compliance calendar](https://iodex99.github.io/tbc/compliance-calendar/) for the dates that follow from the new law.
+We prepare a **section-mapping note** for each client's recurring transactions, update TDS masters and templates, and keep proceedings under both Acts on one tracker. See [Direct Taxation](https://tbc-henna.vercel.app/services/direct-taxation/) or the [compliance calendar](https://tbc-henna.vercel.app/compliance-calendar/) for the dates that follow from the new law.
 
 ---
 

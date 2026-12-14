@@ -1,13 +1,13 @@
 ---
 title: "Direct Taxation Services"
 description: "Income-tax returns, year-round tax planning, advance tax, TDS/TCS compliance, faceless assessments, appeals and transition to the Income-tax Act, 2025."
-url: https://iodex99.github.io/tbc/services/direct-taxation/
+url: https://tbc-henna.vercel.app/services/direct-taxation/
 updated: 2026-12-11
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 
-- [Home](https://iodex99.github.io/tbc/)
-- [Services](https://iodex99.github.io/tbc/services/)
+- [Home](https://tbc-henna.vercel.app/)
+- [Services](https://tbc-henna.vercel.app/services/)
 - Direct Taxation
 
 Practice area 02 of 08
@@ -32,7 +32,7 @@ We prepare returns for individuals, HUFs, firms, LLPs, companies and trusts, pla
 - Transition mapping to the Income-tax Act, 2025
 - Capital-gains planning and treaty (DTAA) relief
 
-[Discuss this service](https://iodex99.github.io/tbc/contact/)
+[Discuss this service](https://tbc-henna.vercel.app/contact/)
 
 How we work on it
 
@@ -134,6 +134,6 @@ Related services
 
 ## Often engaged *together*
 
-[Next: GST & Indirect Taxes](https://iodex99.github.io/tbc/services/gst-indirect-taxes/)
+[Next: GST & Indirect Taxes](https://tbc-henna.vercel.app/services/gst-indirect-taxes/)
 
-[03 GST & Indirect Taxes Returns, reconciliations, refunds and disputes.](https://iodex99.github.io/tbc/services/gst-indirect-taxes/)[07 FEMA, International & NRI Cross-border investment, remittances and NRI tax.](https://iodex99.github.io/tbc/services/fema-international-nri/)[01 Audit & Assurance Statutory, tax, internal and specialised audits.](https://iodex99.github.io/tbc/services/audit-assurance/)
+[03 GST & Indirect Taxes Returns, reconciliations, refunds and disputes.](https://tbc-henna.vercel.app/services/gst-indirect-taxes/)[07 FEMA, International & NRI Cross-border investment, remittances and NRI tax.](https://tbc-henna.vercel.app/services/fema-international-nri/)[01 Audit & Assurance Statutory, tax, internal and specialised audits.](https://tbc-henna.vercel.app/services/audit-assurance/)

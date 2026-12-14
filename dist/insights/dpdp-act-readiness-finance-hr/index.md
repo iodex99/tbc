@@ -1,7 +1,7 @@
 ---
 title: "DPDP Act readiness for finance and HR teams: a plan to 13 May 2027"
 description: "India's data-protection rules were notified in November 2025; all obligations and penalties apply from 13 May 2027. What finance and HR teams should do now."
-url: https://iodex99.github.io/tbc/insights/dpdp-act-readiness-finance-hr/
+url: https://tbc-henna.vercel.app/insights/dpdp-act-readiness-finance-hr/
 updated: 2026-12-11
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
@@ -61,7 +61,7 @@ All of this is personal data. Much of it has been collected for years, copied in
 
 ## How we help
 
-We run DPDP gap assessments for finance and HR data: the inventory, the notices, the access review and a dated action plan. See [Risk, Forensic & Governance](https://iodex99.github.io/tbc/services/risk-forensic-governance/).
+We run DPDP gap assessments for finance and HR data: the inventory, the notices, the access review and a dated action plan. See [Risk, Forensic & Governance](https://tbc-henna.vercel.app/services/risk-forensic-governance/).
 
 ---
 

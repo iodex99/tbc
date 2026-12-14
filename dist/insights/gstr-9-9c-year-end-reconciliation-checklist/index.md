@@ -1,7 +1,7 @@
 ---
 title: "GSTR-9 and GSTR-9C by 31 December: a year-end reconciliation checklist"
 description: "The GST annual return and reconciliation statement are due by 31 December. Who must file, what to reconcile first and how to deal with differences."
-url: https://iodex99.github.io/tbc/insights/gstr-9-9c-year-end-reconciliation-checklist/
+url: https://tbc-henna.vercel.app/insights/gstr-9-9c-year-end-reconciliation-checklist/
 updated: 2026-12-11
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
@@ -58,7 +58,7 @@ Then test the conditions: credit on blocked items, credit attributable to exempt
 
 ### 4. HSN summary
 
-The HSN-wise summary of outward supplies should agree with turnover and with the rates charged. After the [GST 2.0 rate changes](https://iodex99.github.io/tbc/insights/gst-2-0-rate-changes-what-to-recheck/), a year that spans 22 September 2025 will have the same HSN at two rates. Check that the split is right.
+The HSN-wise summary of outward supplies should agree with turnover and with the rates charged. After the [GST 2.0 rate changes](https://tbc-henna.vercel.app/insights/gst-2-0-rate-changes-what-to-recheck/), a year that spans 22 September 2025 will have the same HSN at two rates. Check that the split is right.
 
 ## Dealing with differences
 
@@ -81,7 +81,7 @@ A late fee accrues for each day of delay, subject to a cap linked to turnover. M
 
 ## How we help
 
-We prepare GSTR-9 and GSTR-9C with a complete books-to-returns reconciliation, and build the monthly matching that makes the annual return a formality. See [GST & Indirect Taxes](https://iodex99.github.io/tbc/services/gst-indirect-taxes/).
+We prepare GSTR-9 and GSTR-9C with a complete books-to-returns reconciliation, and build the monthly matching that makes the annual return a formality. See [GST & Indirect Taxes](https://tbc-henna.vercel.app/services/gst-indirect-taxes/).
 
 ---
 

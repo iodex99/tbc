@@ -1,0 +1,9 @@
+# Never upload the firm's internal pitch deck, local tooling or test output.
+reference/
+node_modules/
+test-results/
+tests/
+.github/
+.vercel/
+*.log
+.env

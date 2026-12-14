@@ -1,7 +1,7 @@
 ---
 title: "NRI selling property in India: TDS, capital gains and repatriation"
 description: "For non-residents selling property in India: how the buyer withholds tax, how a lower-deduction certificate reduces it, and how to send the money abroad."
-url: https://iodex99.github.io/tbc/insights/nri-selling-property-in-india-tds-capital-gains-repatriation/
+url: https://tbc-henna.vercel.app/insights/nri-selling-property-in-india-tds-capital-gains-repatriation/
 updated: 2026-12-11
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
@@ -69,7 +69,7 @@ Even where tax was deducted at the right rate, the seller should file an Indian 
 
 ## How we help
 
-We handle the certificate application, the capital-gains computation, Forms 15CA and 15CB and the return, remotely and end to end. See [FEMA, International & NRI](https://iodex99.github.io/tbc/services/fema-international-nri/) and our page for [NRIs and global Indians](https://iodex99.github.io/tbc/who-we-serve/#nris-global-indians).
+We handle the certificate application, the capital-gains computation, Forms 15CA and 15CB and the return, remotely and end to end. See [FEMA, International & NRI](https://tbc-henna.vercel.app/services/fema-international-nri/) and our page for [NRIs and global Indians](https://tbc-henna.vercel.app/who-we-serve/#nris-global-indians).
 
 ---
 

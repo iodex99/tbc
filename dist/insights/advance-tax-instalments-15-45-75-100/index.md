@@ -1,7 +1,7 @@
 ---
 title: "Advance tax in four instalments: 15%, 45%, 75% and 100%"
 description: "Who has to pay advance tax, the four due dates, how each instalment is computed and how interest applies when payments fall short. With a worked example."
-url: https://iodex99.github.io/tbc/insights/advance-tax-instalments-15-45-75-100/
+url: https://tbc-henna.vercel.app/insights/advance-tax-instalments-15-45-75-100/
 updated: 2026-12-11
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
@@ -44,7 +44,7 @@ A consultant estimates total tax for the year at ₹4,00,000. Clients are expect
 | 15 December | ₹2,25,000 | ₹90,000 |
 | 15 March | ₹3,00,000 | ₹75,000 |
 
-You can run your own numbers in the [advance-tax calculator](https://iodex99.github.io/tbc/tools/advance-tax-calculator/).
+You can run your own numbers in the [advance-tax calculator](https://tbc-henna.vercel.app/tools/advance-tax-calculator/).
 
 ## What happens if you pay late or short
 
@@ -69,7 +69,7 @@ Advance tax is paid on an estimate, and the estimate will change. A workable app
 
 ## How we help
 
-We compute each instalment ahead of the due date, with a note on the assumptions used, and track payments against the [compliance calendar](https://iodex99.github.io/tbc/compliance-calendar/). See [Direct Taxation](https://iodex99.github.io/tbc/services/direct-taxation/).
+We compute each instalment ahead of the due date, with a note on the assumptions used, and track payments against the [compliance calendar](https://tbc-henna.vercel.app/compliance-calendar/). See [Direct Taxation](https://tbc-henna.vercel.app/services/direct-taxation/).
 
 ---
 

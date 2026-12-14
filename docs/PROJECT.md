@@ -10,9 +10,11 @@ animation, many detailed pages, a blog, files that help AI assistants read and c
 and Markdown docs that keep project context between sessions.
 
 - Repository: `github.com/iodex99/tbc` (public), branch `main`.
-- Default site URL: `https://iodex99.github.io/tbc` (`siteUrl` in `site.config.json`; override with the `SITE_URL`
-  environment variable at build time).
-- Hosting is not switched on yet. See `docs/CONTENT-TODO.md`.
+- Live site: **https://tbc-henna.vercel.app** on Vercel (project `tbc`). This is `siteUrl` in `site.config.json`
+  (override with the `SITE_URL` environment variable at build time).
+- Deploying: `vercel deploy --prod` from the project folder. Vercel runs the build and the static checks
+  (`vercel.json`), so a failing check stops the deploy. `.vercelignore` keeps `reference/`, tests and tooling out of
+  the upload. Pushing to GitHub does not deploy; the repository is not connected to Vercel.
 
 ## Architecture
 

@@ -1,13 +1,13 @@
 ---
 title: "GST Calculator (5%, 18%, 40% Rates)"
 description: "Free GST calculator for India. Add or extract GST at 5%, 18%, 40% or a custom rate, with the CGST, SGST and IGST split. Updated for GST 2.0."
-url: https://iodex99.github.io/tbc/tools/gst-calculator/
+url: https://tbc-henna.vercel.app/tools/gst-calculator/
 updated: 2026-12-11
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 
-- [Home](https://iodex99.github.io/tbc/)
-- [Tools](https://iodex99.github.io/tbc/tools/)
+- [Home](https://tbc-henna.vercel.app/)
+- [Tools](https://tbc-henna.vercel.app/tools/)
 - GST calculator
 
 Tool
@@ -34,6 +34,6 @@ Result
 - **Extracting GST:** taxable value = amount × 100 ÷ (100 + rate), and tax is the difference.
 - **Within the state,** the tax is split equally between CGST and SGST. **Inter-state** supplies carry IGST at the full rate.
 
-The main slabs after GST 2.0 are 5% and 18%, with 40% for select goods. Some goods and services carry special rates, such as 3% on gold, or are exempt; use the custom rate for those. The rate that applies to a supply depends on its HSN or SAC classification. See [GST 2.0: what businesses should re-check](https://iodex99.github.io/tbc/insights/gst-2-0-rate-changes-what-to-recheck/) and our [GST practice](https://iodex99.github.io/tbc/services/gst-indirect-taxes/).
+The main slabs after GST 2.0 are 5% and 18%, with 40% for select goods. Some goods and services carry special rates, such as 3% on gold, or are exempt; use the custom rate for those. The rate that applies to a supply depends on its HSN or SAC classification. See [GST 2.0: what businesses should re-check](https://tbc-henna.vercel.app/insights/gst-2-0-rate-changes-what-to-recheck/) and our [GST practice](https://tbc-henna.vercel.app/services/gst-indirect-taxes/).
 
 This tool is for quick arithmetic. It does not determine the rate applicable to your product or service and is not professional advice.

@@ -1,13 +1,13 @@
 ---
 title: "Accounting, MIS & Virtual CFO Services"
 description: "Bookkeeping on Tally Prime, Zoho Books and QuickBooks, monthly closing, MIS dashboards, payroll with PF and ESI, budgets, cash-flow forecasts and Virtual CFO."
-url: https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/
+url: https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/
 updated: 2026-12-11
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 
-- [Home](https://iodex99.github.io/tbc/)
-- [Services](https://iodex99.github.io/tbc/services/)
+- [Home](https://tbc-henna.vercel.app/)
+- [Services](https://tbc-henna.vercel.app/services/)
 - Accounting, MIS & Virtual CFO
 
 Practice area 05 of 08
@@ -32,7 +32,7 @@ We keep books on Tally Prime, Zoho Books and QuickBooks, run payroll with PF, ES
 - Virtual CFO: board packs, lender and investor reporting
 - Process and ERP set-up, with automation where it pays off
 
-[Discuss this service](https://iodex99.github.io/tbc/contact/)
+[Discuss this service](https://tbc-henna.vercel.app/contact/)
 
 How we work on it
 
@@ -134,6 +134,6 @@ Related services
 
 ## Often engaged *together*
 
-[Next: Advisory & Transactions](https://iodex99.github.io/tbc/services/advisory-transactions/)
+[Next: Advisory & Transactions](https://tbc-henna.vercel.app/services/advisory-transactions/)
 
-[03 GST & Indirect Taxes Returns, reconciliations, refunds and disputes.](https://iodex99.github.io/tbc/services/gst-indirect-taxes/)[06 Advisory & Transactions Valuation, due diligence, funding and restructuring.](https://iodex99.github.io/tbc/services/advisory-transactions/)[08 Risk, Forensic & Governance Controls, investigations, ESG and new-law readiness.](https://iodex99.github.io/tbc/services/risk-forensic-governance/)
+[03 GST & Indirect Taxes Returns, reconciliations, refunds and disputes.](https://tbc-henna.vercel.app/services/gst-indirect-taxes/)[06 Advisory & Transactions Valuation, due diligence, funding and restructuring.](https://tbc-henna.vercel.app/services/advisory-transactions/)[08 Risk, Forensic & Governance Controls, investigations, ESG and new-law readiness.](https://tbc-henna.vercel.app/services/risk-forensic-governance/)

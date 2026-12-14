@@ -1,12 +1,12 @@
 ---
 title: "Industries We Work With: 12 Sectors"
 description: "Chartered accountancy for twelve sectors, including manufacturing, real estate, start-ups, healthcare, retail and D2C, hospitality, logistics, banks and non-profits."
-url: https://iodex99.github.io/tbc/industries/
+url: https://tbc-henna.vercel.app/industries/
 updated: 2026-12-11
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 
-- [Home](https://iodex99.github.io/tbc/)
+- [Home](https://tbc-henna.vercel.app/)
 - Industries
 
 Industries
@@ -115,6 +115,6 @@ Services
 
 ## The same eight practice areas, applied to your *sector*
 
-[All services](https://iodex99.github.io/tbc/services/)
+[All services](https://tbc-henna.vercel.app/services/)
 
-[01 Audit & Assurance Statutory, tax, internal and specialised audits.](https://iodex99.github.io/tbc/services/audit-assurance/)[02 Direct Taxation Returns, planning, TDS, assessments and appeals.](https://iodex99.github.io/tbc/services/direct-taxation/)[03 GST & Indirect Taxes Returns, reconciliations, refunds and disputes.](https://iodex99.github.io/tbc/services/gst-indirect-taxes/)[04 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://iodex99.github.io/tbc/services/corporate-roc-compliance/)[05 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/)[06 Advisory & Transactions Valuation, due diligence, funding and restructuring.](https://iodex99.github.io/tbc/services/advisory-transactions/)[07 FEMA, International & NRI Cross-border investment, remittances and NRI tax.](https://iodex99.github.io/tbc/services/fema-international-nri/)[08 Risk, Forensic & Governance Controls, investigations, ESG and new-law readiness.](https://iodex99.github.io/tbc/services/risk-forensic-governance/)
+[01 Audit & Assurance Statutory, tax, internal and specialised audits.](https://tbc-henna.vercel.app/services/audit-assurance/)[02 Direct Taxation Returns, planning, TDS, assessments and appeals.](https://tbc-henna.vercel.app/services/direct-taxation/)[03 GST & Indirect Taxes Returns, reconciliations, refunds and disputes.](https://tbc-henna.vercel.app/services/gst-indirect-taxes/)[04 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)[05 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)[06 Advisory & Transactions Valuation, due diligence, funding and restructuring.](https://tbc-henna.vercel.app/services/advisory-transactions/)[07 FEMA, International & NRI Cross-border investment, remittances and NRI tax.](https://tbc-henna.vercel.app/services/fema-international-nri/)[08 Risk, Forensic & Governance Controls, investigations, ESG and new-law readiness.](https://tbc-henna.vercel.app/services/risk-forensic-governance/)

@@ -14,8 +14,11 @@ npm run build     # node build/build.mjs  -> dist/
 npm run check     # node build/check.mjs  -> static QA of dist/ (SEO, links, a11y, schema). Must print "All checks passed."
 npm test          # build + check
 npm run dev       # build, then serve dist/ at http://localhost:4173
-node build/serve.mjs 4174 tbc   # serve under /tbc/ to mimic GitHub Pages
+node build/serve.mjs 4174 tbc   # serve under a sub-path (only if the site ever moves off a domain root)
+vercel deploy --prod            # deploy to https://tbc-henna.vercel.app (builds and checks on Vercel)
 ```
+
+Deploy only when the owner asks. Commit and push first, so the live site always matches `main`.
 
 Browser tests (need playwright-core and a Chromium; see `tests/README.md`): `tests/sweep.mjs`, `tests/interact.mjs`.
 

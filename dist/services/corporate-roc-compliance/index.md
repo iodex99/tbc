@@ -1,13 +1,13 @@
 ---
 title: "Corporate & ROC Compliance Services"
 description: "Company and LLP incorporation, annual MCA filings (AOC-4, MGT-7, LLP Forms 8 and 11), board records, share capital changes, Start-up India and Udyam registration."
-url: https://iodex99.github.io/tbc/services/corporate-roc-compliance/
+url: https://tbc-henna.vercel.app/services/corporate-roc-compliance/
 updated: 2026-12-11
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 
-- [Home](https://iodex99.github.io/tbc/)
-- [Services](https://iodex99.github.io/tbc/services/)
+- [Home](https://tbc-henna.vercel.app/)
+- [Services](https://tbc-henna.vercel.app/services/)
 - Corporate & ROC Compliance
 
 Practice area 04 of 08
@@ -32,7 +32,7 @@ We incorporate companies, LLPs and partnership firms, maintain statutory registe
 - Conversions, strike-off and closure
 - Start-up India (DPIIT) and MSME (Udyam) registrations
 
-[Discuss this service](https://iodex99.github.io/tbc/contact/)
+[Discuss this service](https://tbc-henna.vercel.app/contact/)
 
 How we work on it
 
@@ -126,6 +126,6 @@ Related services
 
 ## Often engaged *together*
 
-[Next: Accounting, MIS & Virtual CFO](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/)
+[Next: Accounting, MIS & Virtual CFO](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)
 
-[06 Advisory & Transactions Valuation, due diligence, funding and restructuring.](https://iodex99.github.io/tbc/services/advisory-transactions/)[05 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/)[07 FEMA, International & NRI Cross-border investment, remittances and NRI tax.](https://iodex99.github.io/tbc/services/fema-international-nri/)
+[06 Advisory & Transactions Valuation, due diligence, funding and restructuring.](https://tbc-henna.vercel.app/services/advisory-transactions/)[05 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)[07 FEMA, International & NRI Cross-border investment, remittances and NRI tax.](https://tbc-henna.vercel.app/services/fema-international-nri/)

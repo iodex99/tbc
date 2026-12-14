@@ -1,12 +1,12 @@
 ---
 title: "Frequently Asked Questions"
 description: "Answers to common questions about The Bassein Consultancy: services, the partner-led model, engagement steps, fees, remote working and data handling."
-url: https://iodex99.github.io/tbc/faq/
+url: https://tbc-henna.vercel.app/faq/
 updated: 2026-12-11
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 
-- [Home](https://iodex99.github.io/tbc/)
+- [Home](https://tbc-henna.vercel.app/)
 - FAQs
 
 FAQs
@@ -81,4 +81,4 @@ Because the tax system does. The Annual Information Statement cross-checks repor
 
 Note the section and the due date, download the complete notice from the portal, and avoid replying in haste. Share it with your chartered accountant along with the relevant return and workings. Most notices are resolved with a reconciliation and a reasoned reply filed on time.
 
-Each practice area has its own questions: [Audit & Assurance](https://iodex99.github.io/tbc/services/audit-assurance/#faq), [Direct Taxation](https://iodex99.github.io/tbc/services/direct-taxation/#faq), [GST & Indirect Taxes](https://iodex99.github.io/tbc/services/gst-indirect-taxes/#faq), [Corporate & ROC Compliance](https://iodex99.github.io/tbc/services/corporate-roc-compliance/#faq), [Accounting, MIS & Virtual CFO](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/#faq), [Advisory & Transactions](https://iodex99.github.io/tbc/services/advisory-transactions/#faq), [FEMA, International & NRI](https://iodex99.github.io/tbc/services/fema-international-nri/#faq), [Risk, Forensic & Governance](https://iodex99.github.io/tbc/services/risk-forensic-governance/#faq).
+Each practice area has its own questions: [Audit & Assurance](https://tbc-henna.vercel.app/services/audit-assurance/#faq), [Direct Taxation](https://tbc-henna.vercel.app/services/direct-taxation/#faq), [GST & Indirect Taxes](https://tbc-henna.vercel.app/services/gst-indirect-taxes/#faq), [Corporate & ROC Compliance](https://tbc-henna.vercel.app/services/corporate-roc-compliance/#faq), [Accounting, MIS & Virtual CFO](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/#faq), [Advisory & Transactions](https://tbc-henna.vercel.app/services/advisory-transactions/#faq), [FEMA, International & NRI](https://tbc-henna.vercel.app/services/fema-international-nri/#faq), [Risk, Forensic & Governance](https://tbc-henna.vercel.app/services/risk-forensic-governance/#faq).

@@ -1,13 +1,13 @@
 ---
 title: "FEMA, International & NRI Services"
 description: "FDI reporting (FC-GPR, FC-TRS, FLA), ODI compliance, foreign-remittance certification, NRI returns, property sales, repatriation, DTAA relief and transfer pricing."
-url: https://iodex99.github.io/tbc/services/fema-international-nri/
+url: https://tbc-henna.vercel.app/services/fema-international-nri/
 updated: 2026-12-11
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 
-- [Home](https://iodex99.github.io/tbc/)
-- [Services](https://iodex99.github.io/tbc/services/)
+- [Home](https://tbc-henna.vercel.app/)
+- [Services](https://tbc-henna.vercel.app/services/)
 - FEMA, International & NRI
 
 Practice area 07 of 08
@@ -32,7 +32,7 @@ We advise NRIs, foreign investors and Indian companies with overseas plans on FE
 - Transfer-pricing documentation and accountant’s reports
 - India-entry set-up for foreign companies
 
-[Discuss this service](https://iodex99.github.io/tbc/contact/)
+[Discuss this service](https://tbc-henna.vercel.app/contact/)
 
 How we work on it
 
@@ -118,6 +118,6 @@ Related services
 
 ## Often engaged *together*
 
-[Next: Risk, Forensic & Governance](https://iodex99.github.io/tbc/services/risk-forensic-governance/)
+[Next: Risk, Forensic & Governance](https://tbc-henna.vercel.app/services/risk-forensic-governance/)
 
-[02 Direct Taxation Returns, planning, TDS, assessments and appeals.](https://iodex99.github.io/tbc/services/direct-taxation/)[06 Advisory & Transactions Valuation, due diligence, funding and restructuring.](https://iodex99.github.io/tbc/services/advisory-transactions/)[04 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://iodex99.github.io/tbc/services/corporate-roc-compliance/)
+[02 Direct Taxation Returns, planning, TDS, assessments and appeals.](https://tbc-henna.vercel.app/services/direct-taxation/)[06 Advisory & Transactions Valuation, due diligence, funding and restructuring.](https://tbc-henna.vercel.app/services/advisory-transactions/)[04 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)

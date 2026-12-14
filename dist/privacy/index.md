@@ -1,12 +1,12 @@
 ---
 title: "Privacy Notice"
 description: "How The Bassein Consultancy handles personal information on this website: no tracking cookies, no third-party analytics, and enquiry details used only to respond."
-url: https://iodex99.github.io/tbc/privacy/
+url: https://tbc-henna.vercel.app/privacy/
 updated: 2026-12-11
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 
-- [Home](https://iodex99.github.io/tbc/)
+- [Home](https://tbc-henna.vercel.app/)
 - Privacy Notice
 
 Privacy
@@ -37,7 +37,7 @@ Chartered Accountants are bound by a professional duty of confidentiality under 
 
 ## Your choices
 
-You may ask what information the firm holds about you from an enquiry, ask for it to be corrected, or ask for it to be deleted, subject to legal and professional obligations. Use the [contact page](https://iodex99.github.io/tbc/contact/) to make a request.
+You may ask what information the firm holds about you from an enquiry, ask for it to be corrected, or ask for it to be deleted, subject to legal and professional obligations. Use the [contact page](https://tbc-henna.vercel.app/contact/) to make a request.
 
 ## Changes
 

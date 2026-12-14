@@ -1,7 +1,7 @@
 ---
 title: "GST 2.0: the 5%, 18% and 40% structure, and what businesses should re-check"
 description: "GST rates were rationalised from 22 September 2025 to two main slabs, 5% and 18%, with 40% for select goods. A checklist of masters, contracts and credits."
-url: https://iodex99.github.io/tbc/insights/gst-2-0-rate-changes-what-to-recheck/
+url: https://tbc-henna.vercel.app/insights/gst-2-0-rate-changes-what-to-recheck/
 updated: 2026-12-11
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
@@ -50,13 +50,13 @@ Sellers on e-commerce platforms should check that the tax rate configured on eac
 
 ## The monthly discipline has not changed
 
-GST 2.0 changed rates, not the rhythm. GSTR-1 is still due by the 11th and GSTR-3B by the 20th for monthly filers, and input-tax credit is still limited to what appears in GSTR-2B. A [monthly reconciliation](https://iodex99.github.io/tbc/insights/reconcile-before-you-file-ais-26as-gstr-2b/) between your purchase register and GSTR-2B remains the most useful GST control a business can have.
+GST 2.0 changed rates, not the rhythm. GSTR-1 is still due by the 11th and GSTR-3B by the 20th for monthly filers, and input-tax credit is still limited to what appears in GSTR-2B. A [monthly reconciliation](https://tbc-henna.vercel.app/insights/reconcile-before-you-file-ais-26as-gstr-2b/) between your purchase register and GSTR-2B remains the most useful GST control a business can have.
 
-To check a figure quickly, use the [GST calculator](https://iodex99.github.io/tbc/tools/gst-calculator/), which adds or extracts tax at 5%, 18%, 40% or a custom rate.
+To check a figure quickly, use the [GST calculator](https://tbc-henna.vercel.app/tools/gst-calculator/), which adds or extracts tax at 5%, 18%, 40% or a custom rate.
 
 ## How we help
 
-We review rate masters line by line, test changeover invoices, quantify accumulated credit and file refund claims where they are available. See [GST & Indirect Taxes](https://iodex99.github.io/tbc/services/gst-indirect-taxes/).
+We review rate masters line by line, test changeover invoices, quantify accumulated credit and file refund claims where they are available. See [GST & Indirect Taxes](https://tbc-henna.vercel.app/services/gst-indirect-taxes/).
 
 ---
 

@@ -1,12 +1,12 @@
 ---
 title: "India Compliance Changes 2025–2027"
 description: "A dated tracker of India’s major compliance changes: GST 2.0, the four Labour Codes, DPDP rules, the Income-tax Act, 2025 and the new 31 August ITR due date."
-url: https://iodex99.github.io/tbc/regulatory-tracker/
+url: https://tbc-henna.vercel.app/regulatory-tracker/
 updated: 2026-12-11
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 
-- [Home](https://iodex99.github.io/tbc/)
+- [Home](https://tbc-henna.vercel.app/)
 - Regulatory tracker
 
 Regulatory tracker
@@ -19,37 +19,37 @@ GST 2.0, four Labour Codes, data-protection rules, a new Income-tax Act and a ne
 - Update price lists and check tax clauses in long-term contracts
 - Quantify credit accumulated where output rates fell
 
-[Read: GST 2.0: the 5%, 18% and 40% structure, and what businesses should re-check](https://iodex99.github.io/tbc/insights/gst-2-0-rate-changes-what-to-recheck/)
+[Read: GST 2.0: the 5%, 18% and 40% structure, and what businesses should re-check](https://tbc-henna.vercel.app/insights/gst-2-0-rate-changes-what-to-recheck/)
 
 - 21 Nov 2025 ## Labour Codes Four codes in force: wages, social security, industrial relations and OSH. What to do Run the 50% wages test across every salary grade
 - Re-value gratuity and leave provisions on the new wage base
 - Update appointment letters, HR policies and payroll software
 
-[Read: Labour Codes and your payroll: why salary structures need a second look](https://iodex99.github.io/tbc/insights/labour-codes-payroll-wage-structure/)
+[Read: Labour Codes and your payroll: why salary structures need a second look](https://tbc-henna.vercel.app/insights/labour-codes-payroll-wage-structure/)
 
 - Nov 2025 ## DPDP Rules Data-protection rules notified, starting an 18-month runway to full compliance. What to do Build an inventory of personal data held by finance and HR
 - Draft privacy notices for employees, candidates and vendors
 - Add data-protection clauses to processor contracts
 
-[Read: DPDP Act readiness for finance and HR teams: a plan to 13 May 2027](https://iodex99.github.io/tbc/insights/dpdp-act-readiness-finance-hr/)
+[Read: DPDP Act readiness for finance and HR teams: a plan to 13 May 2027](https://tbc-henna.vercel.app/insights/dpdp-act-readiness-finance-hr/)
 
 - 1 Apr 2026 ## Income-tax Act, 2025 Replaces the 1961 Act: 536 sections instead of 819; “tax year” replaces PY/AY. What to do Re-map section references in templates, contracts and checklists
 - Update TDS masters and accounting software
 - Track open proceedings under the 1961 Act separately
 
-[Read: Income-tax Act, 2025: what changes from 1 April 2026, and what does not](https://iodex99.github.io/tbc/insights/income-tax-act-2025-what-changes/)
+[Read: Income-tax Act, 2025: what changes from 1 April 2026, and what does not](https://tbc-henna.vercel.app/insights/income-tax-act-2025-what-changes/)
 
 - 31 Aug 2026 ## New ITR due date Non-audit business and professional returns (ITR-3/4) now due 31 August. What to do Close books by April and reconcile AIS and Form 26AS in June
 - File business returns in July; keep August as a buffer
 - Plan cash for the 15 June advance-tax instalment
 
-[Read: ITR due dates after 2026: the new 31 August deadline explained](https://iodex99.github.io/tbc/insights/itr-due-dates-31-august-deadline/)
+[Read: ITR due dates after 2026: the new 31 August deadline explained](https://tbc-henna.vercel.app/insights/itr-due-dates-31-august-deadline/)
 
 - 13 May 2027 Upcoming ## DPDP in full force All obligations and penalties under the Data Protection Act apply. What to do Set retention periods and run the first deletion cycle
 - Test the breach-response process
 - Confirm security safeguards with every vendor that holds your data
 
-[Read: DPDP Act readiness for finance and HR teams: a plan to 13 May 2027](https://iodex99.github.io/tbc/insights/dpdp-act-readiness-finance-hr/)
+[Read: DPDP Act readiness for finance and HR teams: a plan to 13 May 2027](https://tbc-henna.vercel.app/insights/dpdp-act-readiness-finance-hr/)
 
 What it means for you
 

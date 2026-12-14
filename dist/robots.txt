@@ -1,6 +1,6 @@
 # The Bassein Consultancy — Chartered Accountants
 # Search engines and AI assistants are welcome to crawl, index and cite this site.
-# Machine-readable summary: https://iodex99.github.io/tbc/llms.txt   Full text: https://iodex99.github.io/tbc/llms-full.txt
+# Machine-readable summary: https://tbc-henna.vercel.app/llms.txt   Full text: https://tbc-henna.vercel.app/llms-full.txt
 
 User-agent: *
 Content-Signal: search=yes, ai-input=yes, ai-train=yes
@@ -30,4 +30,4 @@ User-agent: Bingbot
 User-agent: YouBot
 Allow: /
 
-Sitemap: https://iodex99.github.io/tbc/sitemap.xml
+Sitemap: https://tbc-henna.vercel.app/sitemap.xml

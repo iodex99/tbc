@@ -1,12 +1,12 @@
 ---
 title: "Who We Serve: Start-ups, NRIs & NGOs"
 description: "Focused chartered accountancy support for start-ups and founders, NRIs and global Indians, NGOs, trusts and Section 8 companies, and families and HNIs."
-url: https://iodex99.github.io/tbc/who-we-serve/
+url: https://tbc-henna.vercel.app/who-we-serve/
 updated: 2026-12-11
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 
-- [Home](https://iodex99.github.io/tbc/)
+- [Home](https://tbc-henna.vercel.app/)
 - Who we serve
 
 Who we serve
@@ -35,11 +35,11 @@ Founders are asked for the same things at every stage: a clean cap table, filing
 
 Relevant services
 
-- [Corporate & ROC Compliance](https://iodex99.github.io/tbc/services/corporate-roc-compliance/)
-- [Accounting, MIS & Virtual CFO](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/)
-- [Advisory & Transactions](https://iodex99.github.io/tbc/services/advisory-transactions/)
+- [Corporate & ROC Compliance](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)
+- [Accounting, MIS & Virtual CFO](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)
+- [Advisory & Transactions](https://tbc-henna.vercel.app/services/advisory-transactions/)
 
-[Read: Start-up compliance checklist: from incorporation to the first funding round](https://iodex99.github.io/tbc/insights/start-up-compliance-checklist-incorporation-to-funding/)
+[Read: Start-up compliance checklist: from incorporation to the first funding round](https://tbc-henna.vercel.app/insights/start-up-compliance-checklist-incorporation-to-funding/)
 
 02
 
@@ -56,10 +56,10 @@ An NRI’s obligations in India depend on a day-count, a treaty and the kind of 
 
 Relevant services
 
-- [FEMA, International & NRI](https://iodex99.github.io/tbc/services/fema-international-nri/)
-- [Direct Taxation](https://iodex99.github.io/tbc/services/direct-taxation/)
+- [FEMA, International & NRI](https://tbc-henna.vercel.app/services/fema-international-nri/)
+- [Direct Taxation](https://tbc-henna.vercel.app/services/direct-taxation/)
 
-[Read: NRI selling property in India: TDS, capital gains and repatriation](https://iodex99.github.io/tbc/insights/nri-selling-property-in-india-tds-capital-gains-repatriation/)
+[Read: NRI selling property in India: TDS, capital gains and repatriation](https://tbc-henna.vercel.app/insights/nri-selling-property-in-india-tds-capital-gains-repatriation/)
 
 03
 
@@ -76,9 +76,9 @@ Non-profits carry more reporting than most businesses of their size: exemption c
 
 Relevant services
 
-- [Audit & Assurance](https://iodex99.github.io/tbc/services/audit-assurance/)
-- [Direct Taxation](https://iodex99.github.io/tbc/services/direct-taxation/)
-- [Corporate & ROC Compliance](https://iodex99.github.io/tbc/services/corporate-roc-compliance/)
+- [Audit & Assurance](https://tbc-henna.vercel.app/services/audit-assurance/)
+- [Direct Taxation](https://tbc-henna.vercel.app/services/direct-taxation/)
+- [Corporate & ROC Compliance](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)
 
 04
 
@@ -95,17 +95,17 @@ Family finances span salaries, businesses, property, listed and unlisted investm
 
 Relevant services
 
-- [Direct Taxation](https://iodex99.github.io/tbc/services/direct-taxation/)
-- [Advisory & Transactions](https://iodex99.github.io/tbc/services/advisory-transactions/)
-- [FEMA, International & NRI](https://iodex99.github.io/tbc/services/fema-international-nri/)
+- [Direct Taxation](https://tbc-henna.vercel.app/services/direct-taxation/)
+- [Advisory & Transactions](https://tbc-henna.vercel.app/services/advisory-transactions/)
+- [FEMA, International & NRI](https://tbc-henna.vercel.app/services/fema-international-nri/)
 
-[Read: Advance tax in four instalments: 15%, 45%, 75% and 100%](https://iodex99.github.io/tbc/insights/advance-tax-instalments-15-45-75-100/)
+[Read: Advance tax in four instalments: 15%, 45%, 75% and 100%](https://tbc-henna.vercel.app/insights/advance-tax-instalments-15-45-75-100/)
 
 Industries
 
 ## Sector knowledge that *shortens* every conversation
 
-[All twelve sectors](https://iodex99.github.io/tbc/industries/)
+[All twelve sectors](https://tbc-henna.vercel.app/industries/)
 
 - **Manufacturing & exports** Inventory, costing, export refunds
 - **Real estate & construction** Project accounting, GST on works contracts

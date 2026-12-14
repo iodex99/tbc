@@ -1,12 +1,12 @@
 ---
 title: "Contact the Firm"
 description: "Contact The Bassein Consultancy, Chartered Accountants. Tell us about your business and current filings; every query is acknowledged within one working day."
-url: https://iodex99.github.io/tbc/contact/
+url: https://tbc-henna.vercel.app/contact/
 updated: 2026-12-11
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 
-- [Home](https://iodex99.github.io/tbc/)
+- [Home](https://tbc-henna.vercel.app/)
 - Contact
 
 Contact
@@ -25,6 +25,6 @@ What happens next
 - **2** **Diagnose.** A compliance health-check: gaps, exposures and quick wins, in writing.
 - **3** **Plan.** An engagement letter with scope, timelines, owners and a dated calendar.
 
-[See all six steps](https://iodex99.github.io/tbc/approach/)
+[See all six steps](https://tbc-henna.vercel.app/approach/)
 
 Please do not send confidential documents, passwords or identity numbers through this form. This website is provided for information only, in line with the ICAI Code of Ethics, and an enquiry does not create a professional engagement.

@@ -38,13 +38,14 @@ After review, add the reviewing partner as the author if the firm wants a named 
 
 ## 3. Hosting
 
-Nothing is deployed yet. Options:
+Live on Vercel at **https://tbc-henna.vercel.app** since 14 December 2026. The site is public, although the contact
+details above are still blank and the articles are unreviewed.
 
-- **GitHub Pages** at `iodex99.github.io/tbc`: enable Pages for the repository (Settings → Pages → GitHub Actions) and
-  run the "Deploy to GitHub Pages" workflow. Works as built.
-- **Custom domain** (recommended): `robots.txt`, `llms.txt` and `sitemap.xml` are only honoured at the root of a
-  host. Under `/tbc/` crawlers will not look for them. When a domain is chosen, set `siteUrl` in `site.config.json`
-  (or `SITE_URL` at build time), rebuild, and regenerate nothing else.
+- **Custom domain** (recommended before promoting the site): add it in the Vercel project (Settings → Domains), set
+  `siteUrl` in `site.config.json` to it, run `npm test`, commit, and `vercel deploy --prod`. Canonical links,
+  sitemap, feeds and llms.txt all follow `siteUrl`.
+- **Automatic deploys** (optional): connect the GitHub repository to the Vercel project so every push to `main`
+  deploys. Not set up; deploys are manual for now.
 
 After going live: add the site to Google Search Console and Bing Webmaster Tools, submit `sitemap.xml`, and fill in
 the two verification fields above.

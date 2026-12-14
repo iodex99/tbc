@@ -1,7 +1,7 @@
 ---
 title: "Labour Codes and your payroll: why salary structures need a second look"
 description: "India's four Labour Codes took effect on 21 November 2025. The common definition of wages can raise PF, gratuity and leave costs. How to review salary structures."
-url: https://iodex99.github.io/tbc/insights/labour-codes-payroll-wage-structure/
+url: https://tbc-henna.vercel.app/insights/labour-codes-payroll-wage-structure/
 updated: 2026-12-11
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
@@ -57,7 +57,7 @@ The Codes also change responsibilities towards contract labour, gig and platform
 
 ## How we help
 
-We run the wage-definition test across your payroll, quantify the cost, coordinate the actuarial valuation and help redesign structures. See [Risk, Forensic & Governance](https://iodex99.github.io/tbc/services/risk-forensic-governance/) and [Accounting, MIS & Virtual CFO](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/) for payroll support.
+We run the wage-definition test across your payroll, quantify the cost, coordinate the actuarial valuation and help redesign structures. See [Risk, Forensic & Governance](https://tbc-henna.vercel.app/services/risk-forensic-governance/) and [Accounting, MIS & Virtual CFO](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/) for payroll support.
 
 ---
 

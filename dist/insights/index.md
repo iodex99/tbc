@@ -1,12 +1,12 @@
 ---
 title: "Insights: Tax, GST & Compliance Guides"
 description: "Plain-language guides from The Bassein Consultancy on the Income-tax Act, 2025, GST 2.0, Labour Codes, DPDP, NRI taxation, start-up compliance and more."
-url: https://iodex99.github.io/tbc/insights/
+url: https://tbc-henna.vercel.app/insights/
 updated: 2026-12-11
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 
-- [Home](https://iodex99.github.io/tbc/)
+- [Home](https://tbc-henna.vercel.app/)
 - Insights
 
 Insights
@@ -115,4 +115,4 @@ A Virtual CFO gives a growing company finance leadership without a full-time hir
 
 No articles match. Try a different word, or.
 
-Subscribe by [RSS](https://iodex99.github.io/tbc/feed.xml) or [JSON Feed](https://iodex99.github.io/tbc/feed.json).
+Subscribe by [RSS](https://tbc-henna.vercel.app/feed.xml) or [JSON Feed](https://tbc-henna.vercel.app/feed.json).

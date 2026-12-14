@@ -2,6 +2,28 @@
 
 Newest first. One entry per working session: what changed, and the test results at the end of it.
 
+## 2026-12-14 — Live on Vercel
+
+**Changed**
+
+- Deployed to Vercel: **https://tbc-henna.vercel.app** (project `tbc`). `siteUrl` now points there, so canonical
+  links, the sitemap, feeds, `robots.txt` and `llms.txt` use the live domain, and crawlers can find the root files.
+- Added `vercel.json`: Vercel runs the build and the static checks, adds trailing-slash redirects, security headers
+  (`nosniff`, referrer policy, frame and permissions policies), a one-week cache on `/assets/`, and correct content
+  types for `.md`, `.txt`, `.ics` and the manifest.
+- Added `.vercelignore` so the pitch deck, tests and tooling are never uploaded.
+- Removed the GitHub Pages workflow; one host only.
+
+**Test results**
+
+- `npm test`: 40 pages, 3,983 internal links, 39 sitemap URLs. 0 errors, 0 warnings.
+- Live checks: every page type returns 200, `/services` redirects to `/services/` (308), unknown paths return the
+  404 page with status 404, headers and content types as configured.
+- `tests/sweep.mjs` against the live site: 40 pages at 1440 px and 390 px. No console errors or warnings, failed
+  requests or horizontal overflow (a first run flagged an obsolete `interest-cohort` entry in Permissions-Policy;
+  removed and redeployed).
+- `tests/interact.mjs` against the live site: 56 of 56 passed.
+
 ## 2026-12-11 — First build
 
 **Built**

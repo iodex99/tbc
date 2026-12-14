@@ -1,12 +1,12 @@
 ---
 title: "Tax & Compliance Glossary (India)"
 description: "Plain-language definitions of Indian tax and compliance terms: AIS, Form 26AS, GSTR-2B, CARO, FC-GPR, DTAA, tax year, UDIN, Virtual CFO and more."
-url: https://iodex99.github.io/tbc/glossary/
+url: https://tbc-henna.vercel.app/glossary/
 updated: 2026-12-11
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 
-- [Home](https://iodex99.github.io/tbc/)
+- [Home](https://tbc-henna.vercel.app/)
 - Glossary
 
 Glossary
@@ -34,7 +34,7 @@ Glossary
 
 ## A
 
-**Advance tax** — Income tax paid during the year in four instalments (15 June, 15 September, 15 December and 15 March) when the estimated liability after TDS is ₹10,000 or more. [More](https://iodex99.github.io/tbc/tools/advance-tax-calculator/)
+**Advance tax** — Income tax paid during the year in four instalments (15 June, 15 September, 15 December and 15 March) when the estimated liability after TDS is ₹10,000 or more. [More](https://tbc-henna.vercel.app/tools/advance-tax-calculator/)
 
 **AIS Annual Information Statement** — A statement on the income-tax portal listing income and transactions reported about a taxpayer by banks, employers, registrars, mutual funds and others. Returns are cross-checked against it.
 
@@ -148,6 +148,6 @@ Glossary
 
 ## V
 
-**Virtual CFO** — Part-time finance leadership provided by an outside professional: MIS, budgets, forecasts, and lender and investor reporting. [More](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/)
+**Virtual CFO** — Part-time finance leadership provided by an outside professional: MIS, budgets, forecasts, and lender and investor reporting. [More](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)
 
 No terms match that filter.

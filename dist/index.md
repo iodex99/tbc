@@ -1,7 +1,7 @@
 ---
 title: "The Bassein Consultancy | Chartered Accountants: Audit, Tax, GST"
 description: "A partner-led firm of Chartered Accountants: audit and assurance, income tax, GST, corporate compliance, accounting, Virtual CFO, FEMA and advisory."
-url: https://iodex99.github.io/tbc/
+url: https://tbc-henna.vercel.app/
 updated: 2026-12-11
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
@@ -14,14 +14,14 @@ The Bassein Consultancy is a firm of Chartered Accountants providing audit and a
 
 ## Eight practice areas
 
-- [Audit & Assurance](https://iodex99.github.io/tbc/services/audit-assurance/): Statutory, tax, internal and specialised audits. For companies, LLPs, firms, co-operatives, banks and trusts.
-- [Direct Taxation](https://iodex99.github.io/tbc/services/direct-taxation/): Returns, planning, TDS, assessments and appeals. For individuals, HUFs, firms, LLPs, companies and trusts.
-- [GST & Indirect Taxes](https://iodex99.github.io/tbc/services/gst-indirect-taxes/): Returns, reconciliations, refunds and disputes. For manufacturers, traders, service providers and exporters.
-- [Corporate & ROC Compliance](https://iodex99.github.io/tbc/services/corporate-roc-compliance/): Incorporation, MCA filings and statutory records. For companies, LLPs, Section 8 entities and start-ups.
-- [Accounting, MIS & Virtual CFO](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/): Books, payroll, dashboards and CFO support. For growing businesses without a full in-house finance team.
-- [Advisory & Transactions](https://iodex99.github.io/tbc/services/advisory-transactions/): Valuation, due diligence, funding and restructuring. For promoters, investors, lenders and family businesses.
-- [FEMA, International & NRI](https://iodex99.github.io/tbc/services/fema-international-nri/): Cross-border investment, remittances and NRI tax. For NRIs, foreign investors and Indian companies going global.
-- [Risk, Forensic & Governance](https://iodex99.github.io/tbc/services/risk-forensic-governance/): Controls, investigations, ESG and new-law readiness. For boards, promoters, audit committees and lenders.
+- [Audit & Assurance](https://tbc-henna.vercel.app/services/audit-assurance/): Statutory, tax, internal and specialised audits. For companies, LLPs, firms, co-operatives, banks and trusts.
+- [Direct Taxation](https://tbc-henna.vercel.app/services/direct-taxation/): Returns, planning, TDS, assessments and appeals. For individuals, HUFs, firms, LLPs, companies and trusts.
+- [GST & Indirect Taxes](https://tbc-henna.vercel.app/services/gst-indirect-taxes/): Returns, reconciliations, refunds and disputes. For manufacturers, traders, service providers and exporters.
+- [Corporate & ROC Compliance](https://tbc-henna.vercel.app/services/corporate-roc-compliance/): Incorporation, MCA filings and statutory records. For companies, LLPs, Section 8 entities and start-ups.
+- [Accounting, MIS & Virtual CFO](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/): Books, payroll, dashboards and CFO support. For growing businesses without a full in-house finance team.
+- [Advisory & Transactions](https://tbc-henna.vercel.app/services/advisory-transactions/): Valuation, due diligence, funding and restructuring. For promoters, investors, lenders and family businesses.
+- [FEMA, International & NRI](https://tbc-henna.vercel.app/services/fema-international-nri/): Cross-border investment, remittances and NRI tax. For NRIs, foreign investors and Indian companies going global.
+- [Risk, Forensic & Governance](https://tbc-henna.vercel.app/services/risk-forensic-governance/): Controls, investigations, ESG and new-law readiness. For boards, promoters, audit committees and lenders.
 
 ## India’s compliance rulebook has been rewritten since 2025
 
@@ -76,16 +76,16 @@ One point of contact · One shared calendar · One partner accountable
 
 ## Latest insights
 
-- [Income-tax Act, 2025: what changes from 1 April 2026, and what does not](https://iodex99.github.io/tbc/insights/income-tax-act-2025-what-changes/): The Income-tax Act, 2025 replaces the 1961 Act from 1 April 2026 with 536 sections and a single tax year. What businesses and individuals need to re-map.
-- [GST 2.0: the 5%, 18% and 40% structure, and what businesses should re-check](https://iodex99.github.io/tbc/insights/gst-2-0-rate-changes-what-to-recheck/): GST rates were rationalised from 22 September 2025 to two main slabs, 5% and 18%, with 40% for select goods. A checklist of masters, contracts and credits.
-- [Labour Codes and your payroll: why salary structures need a second look](https://iodex99.github.io/tbc/insights/labour-codes-payroll-wage-structure/): India's four Labour Codes took effect on 21 November 2025. The common definition of wages can raise PF, gratuity and leave costs. How to review salary structures.
-- [GSTR-9 and GSTR-9C by 31 December: a year-end reconciliation checklist](https://iodex99.github.io/tbc/insights/gstr-9-9c-year-end-reconciliation-checklist/): The GST annual return and reconciliation statement are due by 31 December. Who must file, what to reconcile first and how to deal with differences.
-- [ITR due dates after 2026: the new 31 August deadline explained](https://iodex99.github.io/tbc/insights/itr-due-dates-31-august-deadline/): Non-audit business and professional returns (ITR-3 and ITR-4) are now due on 31 August, a month after other individual returns. The full filing calendar.
-- [Reconcile before you file: AIS, Form 26AS, GSTR-2B and your books](https://iodex99.github.io/tbc/insights/reconcile-before-you-file-ais-26as-gstr-2b/): Tax notices are increasingly generated by automated data matching. How to reconcile AIS, Form 26AS and GSTR-2B with your books before you file.
+- [Income-tax Act, 2025: what changes from 1 April 2026, and what does not](https://tbc-henna.vercel.app/insights/income-tax-act-2025-what-changes/): The Income-tax Act, 2025 replaces the 1961 Act from 1 April 2026 with 536 sections and a single tax year. What businesses and individuals need to re-map.
+- [GST 2.0: the 5%, 18% and 40% structure, and what businesses should re-check](https://tbc-henna.vercel.app/insights/gst-2-0-rate-changes-what-to-recheck/): GST rates were rationalised from 22 September 2025 to two main slabs, 5% and 18%, with 40% for select goods. A checklist of masters, contracts and credits.
+- [Labour Codes and your payroll: why salary structures need a second look](https://tbc-henna.vercel.app/insights/labour-codes-payroll-wage-structure/): India's four Labour Codes took effect on 21 November 2025. The common definition of wages can raise PF, gratuity and leave costs. How to review salary structures.
+- [GSTR-9 and GSTR-9C by 31 December: a year-end reconciliation checklist](https://tbc-henna.vercel.app/insights/gstr-9-9c-year-end-reconciliation-checklist/): The GST annual return and reconciliation statement are due by 31 December. Who must file, what to reconcile first and how to deal with differences.
+- [ITR due dates after 2026: the new 31 August deadline explained](https://tbc-henna.vercel.app/insights/itr-due-dates-31-august-deadline/): Non-audit business and professional returns (ITR-3 and ITR-4) are now due on 31 August, a month after other individual returns. The full filing calendar.
+- [Reconcile before you file: AIS, Form 26AS, GSTR-2B and your books](https://tbc-henna.vercel.app/insights/reconcile-before-you-file-ais-26as-gstr-2b/): Tax notices are increasingly generated by automated data matching. How to reconcile AIS, Form 26AS and GSTR-2B with your books before you file.
 
 ## More
 
-- [About the firm](https://iodex99.github.io/tbc/about/)
-- [How we work](https://iodex99.github.io/tbc/approach/)
-- [Compliance calendar](https://iodex99.github.io/tbc/compliance-calendar/)
-- [Contact](https://iodex99.github.io/tbc/contact/)
+- [About the firm](https://tbc-henna.vercel.app/about/)
+- [How we work](https://tbc-henna.vercel.app/approach/)
+- [Compliance calendar](https://tbc-henna.vercel.app/compliance-calendar/)
+- [Contact](https://tbc-henna.vercel.app/contact/)

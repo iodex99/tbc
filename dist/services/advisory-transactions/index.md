@@ -1,13 +1,13 @@
 ---
 title: "Advisory & Transactions Services"
 description: "Business and share valuation, financial and tax due diligence, project reports and CMA data, fund-raising, mergers, restructuring, succession and SME IPO readiness."
-url: https://iodex99.github.io/tbc/services/advisory-transactions/
+url: https://tbc-henna.vercel.app/services/advisory-transactions/
 updated: 2026-12-11
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 
-- [Home](https://iodex99.github.io/tbc/)
-- [Services](https://iodex99.github.io/tbc/services/)
+- [Home](https://tbc-henna.vercel.app/)
+- [Services](https://tbc-henna.vercel.app/services/)
 - Advisory & Transactions
 
 Practice area 06 of 08
@@ -32,7 +32,7 @@ We support promoters, investors, lenders and family businesses with valuations, 
 - Family-business succession and holding structures
 - SME IPO readiness and listing support
 
-[Discuss this service](https://iodex99.github.io/tbc/contact/)
+[Discuss this service](https://tbc-henna.vercel.app/contact/)
 
 How we work on it
 
@@ -126,6 +126,6 @@ Related services
 
 ## Often engaged *together*
 
-[Next: FEMA, International & NRI](https://iodex99.github.io/tbc/services/fema-international-nri/)
+[Next: FEMA, International & NRI](https://tbc-henna.vercel.app/services/fema-international-nri/)
 
-[04 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://iodex99.github.io/tbc/services/corporate-roc-compliance/)[07 FEMA, International & NRI Cross-border investment, remittances and NRI tax.](https://iodex99.github.io/tbc/services/fema-international-nri/)[05 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/)
+[04 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)[07 FEMA, International & NRI Cross-border investment, remittances and NRI tax.](https://tbc-henna.vercel.app/services/fema-international-nri/)[05 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)

@@ -1,13 +1,13 @@
 ---
 title: "GST & Indirect Taxes Services"
 description: "GST registration, GSTR-1 and GSTR-3B returns, GSTR-9/9C, ITC reconciliation with GSTR-2B, e-invoicing, refunds, notices and appeals after GST 2.0."
-url: https://iodex99.github.io/tbc/services/gst-indirect-taxes/
+url: https://tbc-henna.vercel.app/services/gst-indirect-taxes/
 updated: 2026-12-11
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 
-- [Home](https://iodex99.github.io/tbc/)
-- [Services](https://iodex99.github.io/tbc/services/)
+- [Home](https://tbc-henna.vercel.app/)
+- [Services](https://tbc-henna.vercel.app/services/)
 - GST & Indirect Taxes
 
 Practice area 03 of 08
@@ -32,7 +32,7 @@ We register businesses, file monthly and quarterly returns, reconcile input-tax 
 - Refunds for exports, inverted duty and excess cash
 - Notices, show-cause replies, appeals and GST audits
 
-[Discuss this service](https://iodex99.github.io/tbc/contact/)
+[Discuss this service](https://tbc-henna.vercel.app/contact/)
 
 How we work on it
 
@@ -134,6 +134,6 @@ Related services
 
 ## Often engaged *together*
 
-[Next: Corporate & ROC Compliance](https://iodex99.github.io/tbc/services/corporate-roc-compliance/)
+[Next: Corporate & ROC Compliance](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)
 
-[02 Direct Taxation Returns, planning, TDS, assessments and appeals.](https://iodex99.github.io/tbc/services/direct-taxation/)[05 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/)[04 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://iodex99.github.io/tbc/services/corporate-roc-compliance/)
+[02 Direct Taxation Returns, planning, TDS, assessments and appeals.](https://tbc-henna.vercel.app/services/direct-taxation/)[05 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)[04 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)

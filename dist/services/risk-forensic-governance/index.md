@@ -1,13 +1,13 @@
 ---
 title: "Risk, Forensic & Governance Services"
 description: "Risk-based internal audit, SOPs and delegation of authority, fraud investigation, Labour Codes transition, DPDP Act readiness, ESG and BRSR reporting support."
-url: https://iodex99.github.io/tbc/services/risk-forensic-governance/
+url: https://tbc-henna.vercel.app/services/risk-forensic-governance/
 updated: 2026-12-11
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 
-- [Home](https://iodex99.github.io/tbc/)
-- [Services](https://iodex99.github.io/tbc/services/)
+- [Home](https://tbc-henna.vercel.app/)
+- [Services](https://tbc-henna.vercel.app/services/)
 - Risk, Forensic & Governance
 
 Practice area 08 of 08
@@ -32,7 +32,7 @@ We run risk-based internal audits, write SOPs and delegation-of-authority matric
 - ESG and BRSR reporting support
 - Board and audit-committee reporting packs
 
-[Discuss this service](https://iodex99.github.io/tbc/contact/)
+[Discuss this service](https://tbc-henna.vercel.app/contact/)
 
 How we work on it
 
@@ -126,6 +126,6 @@ Related services
 
 ## Often engaged *together*
 
-[Next: Audit & Assurance](https://iodex99.github.io/tbc/services/audit-assurance/)
+[Next: Audit & Assurance](https://tbc-henna.vercel.app/services/audit-assurance/)
 
-[01 Audit & Assurance Statutory, tax, internal and specialised audits.](https://iodex99.github.io/tbc/services/audit-assurance/)[05 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/)[04 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://iodex99.github.io/tbc/services/corporate-roc-compliance/)
+[01 Audit & Assurance Statutory, tax, internal and specialised audits.](https://tbc-henna.vercel.app/services/audit-assurance/)[05 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)[04 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)

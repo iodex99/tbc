@@ -35,8 +35,9 @@ node tests/interact.mjs http://localhost:4174/tbc
 
 - `sweep.mjs [baseUrl] [screenshotDir] [names|all]` reports console errors, failed requests, horizontal overflow and
   reveal elements that never become visible. Pass page names (for example `home,contact`) or `all` as the third
-  argument to save screenshots. At a root-level server the 404 page reports missing assets, because it links to the
-  configured base path (`/tbc/`); that is expected. Under `/tbc/` the sweep is clean.
+  argument to save screenshots. The 404 page links to the base path of `siteUrl` (now `/`), so test at a root-level
+  server; under a sub-path only the 404 page reports missing assets.
+- Both scripts also run against the live site: `node tests/sweep.mjs https://tbc-henna.vercel.app`.
 - `interact.mjs [baseUrl] [screenshotDir]` covers the header menus, search palette, GST and advance-tax calculators,
   calendar and article filters, table of contents, glossary, FAQ, contact form validation, mobile menu, reduced
   motion and a no-JavaScript pass. Some checks depend on today's date (the current month is highlighted).

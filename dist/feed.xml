@@ -2,15 +2,15 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
 <channel>
   <title>The Bassein Consultancy — Insights</title>
-  <link>https://iodex99.github.io/tbc/insights/</link>
-  <atom:link href="https://iodex99.github.io/tbc/feed.xml" rel="self" type="application/rss+xml"/>
+  <link>https://tbc-henna.vercel.app/insights/</link>
+  <atom:link href="https://tbc-henna.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Plain-language guides on Indian tax, GST and compliance from The Bassein Consultancy, Chartered Accountants.</description>
   <language>en-in</language>
   <lastBuildDate>Fri, 11 Dec 2026 03:30:00 GMT</lastBuildDate>
   <item>
     <title>Income-tax Act, 2025: what changes from 1 April 2026, and what does not</title>
-    <link>https://iodex99.github.io/tbc/insights/income-tax-act-2025-what-changes/</link>
-    <guid isPermaLink="true">https://iodex99.github.io/tbc/insights/income-tax-act-2025-what-changes/</guid>
+    <link>https://tbc-henna.vercel.app/insights/income-tax-act-2025-what-changes/</link>
+    <guid isPermaLink="true">https://tbc-henna.vercel.app/insights/income-tax-act-2025-what-changes/</guid>
     <pubDate>Fri, 11 Dec 2026 03:30:00 GMT</pubDate>
     <category>Income tax</category>
     <description>The Income-tax Act, 2025 replaces the 1961 Act from 1 April 2026 with 536 sections and a single tax year. What businesses and individuals need to re-map.</description>
@@ -31,12 +31,12 @@
 <p><strong>Will my carried-forward losses and credits survive?</strong> The new Act contains savings provisions for rights and liabilities that arose under the old one. Carry-forwards should be traced to the corresponding new provision and documented.</p>
 <p><strong>Has the tax-audit requirement changed?</strong> The requirement continues under the new Act, in re-numbered provisions and re-issued forms. Thresholds are set by the law as amended from time to time, so confirm the limits for the year in question.</p>
 <h2 id="how-we-help">How we help</h2>
-<p>We prepare a <strong>section-mapping note</strong> for each client's recurring transactions, update TDS masters and templates, and keep proceedings under both Acts on one tracker. See <a href="https://iodex99.github.io/tbc/services/direct-taxation/">Direct Taxation</a> or the <a href="https://iodex99.github.io/tbc/compliance-calendar/">compliance calendar</a> for the dates that follow from the new law.</p>]]></content:encoded>
+<p>We prepare a <strong>section-mapping note</strong> for each client's recurring transactions, update TDS masters and templates, and keep proceedings under both Acts on one tracker. See <a href="https://tbc-henna.vercel.app/services/direct-taxation/">Direct Taxation</a> or the <a href="https://tbc-henna.vercel.app/compliance-calendar/">compliance calendar</a> for the dates that follow from the new law.</p>]]></content:encoded>
   </item>
   <item>
     <title>GST 2.0: the 5%, 18% and 40% structure, and what businesses should re-check</title>
-    <link>https://iodex99.github.io/tbc/insights/gst-2-0-rate-changes-what-to-recheck/</link>
-    <guid isPermaLink="true">https://iodex99.github.io/tbc/insights/gst-2-0-rate-changes-what-to-recheck/</guid>
+    <link>https://tbc-henna.vercel.app/insights/gst-2-0-rate-changes-what-to-recheck/</link>
+    <guid isPermaLink="true">https://tbc-henna.vercel.app/insights/gst-2-0-rate-changes-what-to-recheck/</guid>
     <pubDate>Fri, 11 Dec 2026 03:30:00 GMT</pubDate>
     <category>GST</category>
     <description>GST rates were rationalised from 22 September 2025 to two main slabs, 5% and 18%, with 40% for select goods. A checklist of masters, contracts and credits.</description>
@@ -59,15 +59,15 @@
 <p>Sellers on e-commerce platforms should check that the tax rate configured on each listing matches their own master. The platform's settlement reports and TCS statements will follow whatever was configured.</p>
 <aside class="callout callout--action"><p class="callout__label">Action</p><p>If you have not done a rate review since the change, do it before the annual return. GSTR-9 and GSTR-9C for the year are due by 31 December, and they are the last convenient point to correct rate errors yourself.</p></aside>
 <h2 id="the-monthly-discipline-has-not-changed">The monthly discipline has not changed</h2>
-<p>GST 2.0 changed rates, not the rhythm. GSTR-1 is still due by the 11th and GSTR-3B by the 20th for monthly filers, and input-tax credit is still limited to what appears in GSTR-2B. A <a href="https://iodex99.github.io/tbc/insights/reconcile-before-you-file-ais-26as-gstr-2b/">monthly reconciliation</a> between your purchase register and GSTR-2B remains the most useful GST control a business can have.</p>
-<p>To check a figure quickly, use the <a href="https://iodex99.github.io/tbc/tools/gst-calculator/">GST calculator</a>, which adds or extracts tax at 5%, 18%, 40% or a custom rate.</p>
+<p>GST 2.0 changed rates, not the rhythm. GSTR-1 is still due by the 11th and GSTR-3B by the 20th for monthly filers, and input-tax credit is still limited to what appears in GSTR-2B. A <a href="https://tbc-henna.vercel.app/insights/reconcile-before-you-file-ais-26as-gstr-2b/">monthly reconciliation</a> between your purchase register and GSTR-2B remains the most useful GST control a business can have.</p>
+<p>To check a figure quickly, use the <a href="https://tbc-henna.vercel.app/tools/gst-calculator/">GST calculator</a>, which adds or extracts tax at 5%, 18%, 40% or a custom rate.</p>
 <h2 id="how-we-help">How we help</h2>
-<p>We review rate masters line by line, test changeover invoices, quantify accumulated credit and file refund claims where they are available. See <a href="https://iodex99.github.io/tbc/services/gst-indirect-taxes/">GST &amp; Indirect Taxes</a>.</p>]]></content:encoded>
+<p>We review rate masters line by line, test changeover invoices, quantify accumulated credit and file refund claims where they are available. See <a href="https://tbc-henna.vercel.app/services/gst-indirect-taxes/">GST &amp; Indirect Taxes</a>.</p>]]></content:encoded>
   </item>
   <item>
     <title>Labour Codes and your payroll: why salary structures need a second look</title>
-    <link>https://iodex99.github.io/tbc/insights/labour-codes-payroll-wage-structure/</link>
-    <guid isPermaLink="true">https://iodex99.github.io/tbc/insights/labour-codes-payroll-wage-structure/</guid>
+    <link>https://tbc-henna.vercel.app/insights/labour-codes-payroll-wage-structure/</link>
+    <guid isPermaLink="true">https://tbc-henna.vercel.app/insights/labour-codes-payroll-wage-structure/</guid>
     <pubDate>Fri, 11 Dec 2026 03:30:00 GMT</pubDate>
     <category>Payroll &amp; labour law</category>
     <description>India's four Labour Codes took effect on 21 November 2025. The common definition of wages can raise PF, gratuity and leave costs. How to review salary structures.</description>
@@ -87,12 +87,12 @@
 <h2 id="do-not-forget-contractors-and-state-rules">Do not forget contractors and state rules</h2>
 <p>The Codes also change responsibilities towards contract labour, gig and platform workers, and inter-state migrant workers. Labour is a concurrent subject, so the rules framed by each state matter. Confirm the position for every state in which you employ people.</p>
 <h2 id="how-we-help">How we help</h2>
-<p>We run the wage-definition test across your payroll, quantify the cost, coordinate the actuarial valuation and help redesign structures. See <a href="https://iodex99.github.io/tbc/services/risk-forensic-governance/">Risk, Forensic &amp; Governance</a> and <a href="https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/">Accounting, MIS &amp; Virtual CFO</a> for payroll support.</p>]]></content:encoded>
+<p>We run the wage-definition test across your payroll, quantify the cost, coordinate the actuarial valuation and help redesign structures. See <a href="https://tbc-henna.vercel.app/services/risk-forensic-governance/">Risk, Forensic &amp; Governance</a> and <a href="https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/">Accounting, MIS &amp; Virtual CFO</a> for payroll support.</p>]]></content:encoded>
   </item>
   <item>
     <title>GSTR-9 and GSTR-9C by 31 December: a year-end reconciliation checklist</title>
-    <link>https://iodex99.github.io/tbc/insights/gstr-9-9c-year-end-reconciliation-checklist/</link>
-    <guid isPermaLink="true">https://iodex99.github.io/tbc/insights/gstr-9-9c-year-end-reconciliation-checklist/</guid>
+    <link>https://tbc-henna.vercel.app/insights/gstr-9-9c-year-end-reconciliation-checklist/</link>
+    <guid isPermaLink="true">https://tbc-henna.vercel.app/insights/gstr-9-9c-year-end-reconciliation-checklist/</guid>
     <pubDate>Fri, 11 Dec 2026 03:30:00 GMT</pubDate>
     <category>GST</category>
     <description>The GST annual return and reconciliation statement are due by 31 December. Who must file, what to reconcile first and how to deal with differences.</description>
@@ -114,7 +114,7 @@
 <div class="table-wrap" tabindex="0" role="region" aria-label="Table"><table><thead><tr><th scope="col">Compare</th><th scope="col">With</th></tr></thead><tbody><tr><td>ITC in the books</td><td>ITC claimed in GSTR-3B</td></tr><tr><td>ITC claimed in GSTR-3B</td><td>ITC available in GSTR-2B</td></tr></tbody></table></div>
 <p>Then test the conditions: credit on blocked items, credit attributable to exempt supplies, credit reversed for suppliers not paid within 180 days, and credit re-claimed after payment.</p>
 <h3 id="4-hsn-summary">4. HSN summary</h3>
-<p>The HSN-wise summary of outward supplies should agree with turnover and with the rates charged. After the <a href="https://iodex99.github.io/tbc/insights/gst-2-0-rate-changes-what-to-recheck/">GST 2.0 rate changes</a>, a year that spans 22 September 2025 will have the same HSN at two rates. Check that the split is right.</p>
+<p>The HSN-wise summary of outward supplies should agree with turnover and with the rates charged. After the <a href="https://tbc-henna.vercel.app/insights/gst-2-0-rate-changes-what-to-recheck/">GST 2.0 rate changes</a>, a year that spans 22 September 2025 will have the same HSN at two rates. Check that the split is right.</p>
 <h2 id="dealing-with-differences">Dealing with differences</h2>
 <ul><li><strong>Short-paid tax:</strong> pay through DRC-03 with interest, and disclose it in the return. Voluntary payment before a notice is far cheaper than after.</li><li><strong>Excess credit claimed:</strong> reverse it and pay interest where the credit was utilised.</li><li><strong>Unreconciled items:</strong> GSTR-9C requires reasons for each unreconciled difference. Write them carefully; they are a signed statement.</li></ul>
 <h2 id="late-fees-and-consequences">Late fees and consequences</h2>
@@ -123,12 +123,12 @@
 <h2 id="a-simple-timetable-for-next-year">A simple timetable for next year</h2>
 <ol><li><strong>Monthly:</strong> reconcile GSTR-2B with purchases and GSTR-1 with sales.</li><li><strong>October:</strong> do a full-year review while credit can still be claimed and invoices amended, up to 30 November.</li><li><strong>After the audit is signed:</strong> prepare GSTR-9C from the audited financial statements.</li><li><strong>Early December:</strong> file, leaving time for portal delays.</li></ol>
 <h2 id="how-we-help">How we help</h2>
-<p>We prepare GSTR-9 and GSTR-9C with a complete books-to-returns reconciliation, and build the monthly matching that makes the annual return a formality. See <a href="https://iodex99.github.io/tbc/services/gst-indirect-taxes/">GST &amp; Indirect Taxes</a>.</p>]]></content:encoded>
+<p>We prepare GSTR-9 and GSTR-9C with a complete books-to-returns reconciliation, and build the monthly matching that makes the annual return a formality. See <a href="https://tbc-henna.vercel.app/services/gst-indirect-taxes/">GST &amp; Indirect Taxes</a>.</p>]]></content:encoded>
   </item>
   <item>
     <title>ITR due dates after 2026: the new 31 August deadline explained</title>
-    <link>https://iodex99.github.io/tbc/insights/itr-due-dates-31-august-deadline/</link>
-    <guid isPermaLink="true">https://iodex99.github.io/tbc/insights/itr-due-dates-31-august-deadline/</guid>
+    <link>https://tbc-henna.vercel.app/insights/itr-due-dates-31-august-deadline/</link>
+    <guid isPermaLink="true">https://tbc-henna.vercel.app/insights/itr-due-dates-31-august-deadline/</guid>
     <pubDate>Fri, 11 Dec 2026 03:30:00 GMT</pubDate>
     <category>Income tax</category>
     <description>Non-audit business and professional returns (ITR-3 and ITR-4) are now due on 31 August, a month after other individual returns. The full filing calendar.</description>
@@ -146,15 +146,15 @@
 <ul><li><strong>Interest</strong> runs on unpaid tax from the due date.</li><li><strong>Losses</strong> under most heads can be carried forward only if the return is filed on time.</li><li><strong>Refunds</strong> are processed sooner, and interest on refunds depends on the filing date.</li><li><strong>Regime and deduction choices</strong> can be restricted in a belated return.</li></ul>
 <h2 id="a-workable-timetable-for-business-returns">A workable timetable for business returns</h2>
 <p>An extra month helps only if it is used for reconciliation and not for delay. A timetable that works:</p>
-<ol><li><strong>By 30 April:</strong> close the books for the year and finalise stock, debtors and creditors.</li><li><strong>By 31 May:</strong> Q4 TDS returns are filed by deductors. From early June, your Form 26AS and Annual Information Statement are substantially complete.</li><li><strong>June:</strong> <a href="https://iodex99.github.io/tbc/insights/reconcile-before-you-file-ais-26as-gstr-2b/">reconcile AIS, Form 26AS and GST returns with the books</a>. Turnover in the income-tax return should be explainable against turnover in GSTR-3B.</li><li><strong>July:</strong> finalise the computation, pay any self-assessment tax, and file.</li><li><strong>August:</strong> keep as a buffer, not as the plan.</li></ol>
-<aside class="callout callout--note"><p class="callout__label">Note</p><p>The first <a href="https://iodex99.github.io/tbc/insights/advance-tax-instalments-15-45-75-100/">advance-tax instalment</a> for the next year falls on 15 June, in the middle of return season. Plan cash for both.</p></aside>
+<ol><li><strong>By 30 April:</strong> close the books for the year and finalise stock, debtors and creditors.</li><li><strong>By 31 May:</strong> Q4 TDS returns are filed by deductors. From early June, your Form 26AS and Annual Information Statement are substantially complete.</li><li><strong>June:</strong> <a href="https://tbc-henna.vercel.app/insights/reconcile-before-you-file-ais-26as-gstr-2b/">reconcile AIS, Form 26AS and GST returns with the books</a>. Turnover in the income-tax return should be explainable against turnover in GSTR-3B.</li><li><strong>July:</strong> finalise the computation, pay any self-assessment tax, and file.</li><li><strong>August:</strong> keep as a buffer, not as the plan.</li></ol>
+<aside class="callout callout--note"><p class="callout__label">Note</p><p>The first <a href="https://tbc-henna.vercel.app/insights/advance-tax-instalments-15-45-75-100/">advance-tax instalment</a> for the next year falls on 15 June, in the middle of return season. Plan cash for both.</p></aside>
 <h2 id="how-we-help">How we help</h2>
-<p>We run return season on a calendar: document requests in April, reconciliation in June, filing well before the due date. See <a href="https://iodex99.github.io/tbc/services/direct-taxation/">Direct Taxation</a> and the full <a href="https://iodex99.github.io/tbc/compliance-calendar/">compliance calendar</a>.</p>]]></content:encoded>
+<p>We run return season on a calendar: document requests in April, reconciliation in June, filing well before the due date. See <a href="https://tbc-henna.vercel.app/services/direct-taxation/">Direct Taxation</a> and the full <a href="https://tbc-henna.vercel.app/compliance-calendar/">compliance calendar</a>.</p>]]></content:encoded>
   </item>
   <item>
     <title>Reconcile before you file: AIS, Form 26AS, GSTR-2B and your books</title>
-    <link>https://iodex99.github.io/tbc/insights/reconcile-before-you-file-ais-26as-gstr-2b/</link>
-    <guid isPermaLink="true">https://iodex99.github.io/tbc/insights/reconcile-before-you-file-ais-26as-gstr-2b/</guid>
+    <link>https://tbc-henna.vercel.app/insights/reconcile-before-you-file-ais-26as-gstr-2b/</link>
+    <guid isPermaLink="true">https://tbc-henna.vercel.app/insights/reconcile-before-you-file-ais-26as-gstr-2b/</guid>
     <pubDate>Fri, 11 Dec 2026 03:30:00 GMT</pubDate>
     <category>Compliance</category>
     <description>Tax notices are increasingly generated by automated data matching. How to reconcile AIS, Form 26AS and GSTR-2B with your books before you file.</description>
@@ -178,12 +178,12 @@
 <ul><li>A turnover reconciliation between the financial statements, GST returns and the income-tax return</li><li>An ITC reconciliation between the books, GSTR-2B and GSTR-3B</li><li>A TDS reconciliation between receivables in the books and Form 26AS</li><li>An AIS review note explaining each entry that is not in the return as reported</li></ul>
 <p>With these four documents on file, most notices can be answered the day they arrive.</p>
 <h2 id="how-we-help">How we help</h2>
-<p>Monthly closing, GST matching and pre-filing AIS reviews are built into our engagements. See <a href="https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/">Accounting, MIS &amp; Virtual CFO</a>, <a href="https://iodex99.github.io/tbc/services/gst-indirect-taxes/">GST &amp; Indirect Taxes</a> and <a href="https://iodex99.github.io/tbc/services/direct-taxation/">Direct Taxation</a>.</p>]]></content:encoded>
+<p>Monthly closing, GST matching and pre-filing AIS reviews are built into our engagements. See <a href="https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/">Accounting, MIS &amp; Virtual CFO</a>, <a href="https://tbc-henna.vercel.app/services/gst-indirect-taxes/">GST &amp; Indirect Taxes</a> and <a href="https://tbc-henna.vercel.app/services/direct-taxation/">Direct Taxation</a>.</p>]]></content:encoded>
   </item>
   <item>
     <title>Advance tax in four instalments: 15%, 45%, 75% and 100%</title>
-    <link>https://iodex99.github.io/tbc/insights/advance-tax-instalments-15-45-75-100/</link>
-    <guid isPermaLink="true">https://iodex99.github.io/tbc/insights/advance-tax-instalments-15-45-75-100/</guid>
+    <link>https://tbc-henna.vercel.app/insights/advance-tax-instalments-15-45-75-100/</link>
+    <guid isPermaLink="true">https://tbc-henna.vercel.app/insights/advance-tax-instalments-15-45-75-100/</guid>
     <pubDate>Fri, 11 Dec 2026 03:30:00 GMT</pubDate>
     <category>Income tax</category>
     <description>Who has to pay advance tax, the four due dates, how each instalment is computed and how interest applies when payments fall short. With a worked example.</description>
@@ -197,7 +197,7 @@
 <h2 id="a-worked-example">A worked example</h2>
 <p>A consultant estimates total tax for the year at ₹4,00,000. Clients are expected to deduct TDS of ₹1,00,000. The advance-tax liability is therefore ₹3,00,000.</p>
 <div class="table-wrap" tabindex="0" role="region" aria-label="Table"><table><thead><tr><th scope="col">By</th><th scope="col">Cumulative</th><th scope="col">Instalment</th></tr></thead><tbody><tr><td>15 June</td><td>₹45,000</td><td>₹45,000</td></tr><tr><td>15 September</td><td>₹1,35,000</td><td>₹90,000</td></tr><tr><td>15 December</td><td>₹2,25,000</td><td>₹90,000</td></tr><tr><td>15 March</td><td>₹3,00,000</td><td>₹75,000</td></tr></tbody></table></div>
-<p>You can run your own numbers in the <a href="https://iodex99.github.io/tbc/tools/advance-tax-calculator/">advance-tax calculator</a>.</p>
+<p>You can run your own numbers in the <a href="https://tbc-henna.vercel.app/tools/advance-tax-calculator/">advance-tax calculator</a>.</p>
 <h2 id="what-happens-if-you-pay-late-or-short">What happens if you pay late or short</h2>
 <p>Interest is charged at <strong>1% per month</strong> in two ways:</p>
 <ul><li><strong>For deferring an instalment:</strong> where the amount paid by a due date is less than the required cumulative percentage, interest applies on the shortfall for that instalment period.</li><li><strong>For an overall shortfall:</strong> where advance tax paid during the year is less than 90% of the assessed tax, interest applies on the shortfall from 1 April after the year-end until the tax is paid.</li></ul>
@@ -207,12 +207,12 @@
 <ol><li><strong>Start from last year's tax</strong> and adjust for known changes in income and rates.</li><li><strong>Re-estimate before each due date</strong> using actual results to date. The September and December instalments are the chance to correct the June figure.</li><li><strong>Add one-off income as it arises:</strong> a property sale, a large redemption, a bonus.</li><li><strong>Deduct only TDS you are confident of.</strong> Check Form 26AS; tax that a client has deducted but not deposited is not yet credit.</li><li><strong>Keep the working.</strong> A short note on the assumptions behind each instalment is useful if interest is later questioned.</li></ol>
 <aside class="callout callout--note"><p class="callout__label">Note</p><p>15 June falls within return season and 15 March within year-end closing. Put all four dates in your cash-flow forecast at the start of the year.</p></aside>
 <h2 id="how-we-help">How we help</h2>
-<p>We compute each instalment ahead of the due date, with a note on the assumptions used, and track payments against the <a href="https://iodex99.github.io/tbc/compliance-calendar/">compliance calendar</a>. See <a href="https://iodex99.github.io/tbc/services/direct-taxation/">Direct Taxation</a>.</p>]]></content:encoded>
+<p>We compute each instalment ahead of the due date, with a note on the assumptions used, and track payments against the <a href="https://tbc-henna.vercel.app/compliance-calendar/">compliance calendar</a>. See <a href="https://tbc-henna.vercel.app/services/direct-taxation/">Direct Taxation</a>.</p>]]></content:encoded>
   </item>
   <item>
     <title>DPDP Act readiness for finance and HR teams: a plan to 13 May 2027</title>
-    <link>https://iodex99.github.io/tbc/insights/dpdp-act-readiness-finance-hr/</link>
-    <guid isPermaLink="true">https://iodex99.github.io/tbc/insights/dpdp-act-readiness-finance-hr/</guid>
+    <link>https://tbc-henna.vercel.app/insights/dpdp-act-readiness-finance-hr/</link>
+    <guid isPermaLink="true">https://tbc-henna.vercel.app/insights/dpdp-act-readiness-finance-hr/</guid>
     <pubDate>Fri, 11 Dec 2026 03:30:00 GMT</pubDate>
     <category>Data protection</category>
     <description>India's data-protection rules were notified in November 2025; all obligations and penalties apply from 13 May 2027. What finance and HR teams should do now.</description>
@@ -234,12 +234,12 @@
 <h2 id="three-quick-wins">Three quick wins</h2>
 <ol><li><strong>Stop emailing payroll files.</strong> Share them through a folder with named access.</li><li><strong>Mask what you do not need.</strong> A vendor master rarely needs a full Aadhaar number.</li><li><strong>Delete old recruitment data.</strong> CVs of candidates who were not hired are among the easiest records to justify removing.</li></ol>
 <h2 id="how-we-help">How we help</h2>
-<p>We run DPDP gap assessments for finance and HR data: the inventory, the notices, the access review and a dated action plan. See <a href="https://iodex99.github.io/tbc/services/risk-forensic-governance/">Risk, Forensic &amp; Governance</a>.</p>]]></content:encoded>
+<p>We run DPDP gap assessments for finance and HR data: the inventory, the notices, the access review and a dated action plan. See <a href="https://tbc-henna.vercel.app/services/risk-forensic-governance/">Risk, Forensic &amp; Governance</a>.</p>]]></content:encoded>
   </item>
   <item>
     <title>NRI selling property in India: TDS, capital gains and repatriation</title>
-    <link>https://iodex99.github.io/tbc/insights/nri-selling-property-in-india-tds-capital-gains-repatriation/</link>
-    <guid isPermaLink="true">https://iodex99.github.io/tbc/insights/nri-selling-property-in-india-tds-capital-gains-repatriation/</guid>
+    <link>https://tbc-henna.vercel.app/insights/nri-selling-property-in-india-tds-capital-gains-repatriation/</link>
+    <guid isPermaLink="true">https://tbc-henna.vercel.app/insights/nri-selling-property-in-india-tds-capital-gains-repatriation/</guid>
     <pubDate>Fri, 11 Dec 2026 03:30:00 GMT</pubDate>
     <category>NRI &amp; FEMA</category>
     <description>For non-residents selling property in India: how the buyer withholds tax, how a lower-deduction certificate reduces it, and how to send the money abroad.</description>
@@ -264,12 +264,12 @@
 <h2 id="a-timeline-that-works">A timeline that works</h2>
 <div class="table-wrap" tabindex="0" role="region" aria-label="Table"><table><thead><tr><th scope="col">Stage</th><th scope="col">Action</th></tr></thead><tbody><tr><td>Before listing</td><td>Confirm residential status; collect title and cost documents</td></tr><tr><td>On agreeing a price</td><td>Apply for the lower-deduction certificate</td></tr><tr><td>At registration</td><td>Buyer deducts tax at the certified rate and deposits it</td></tr><tr><td>After the sale</td><td>Obtain the TDS certificate; plan any reinvestment within the time limits</td></tr><tr><td>For remittance</td><td>Forms 15CA and 15CB; submit documents to the bank</td></tr><tr><td>After year-end</td><td>File the return and track any refund</td></tr></tbody></table></div>
 <h2 id="how-we-help">How we help</h2>
-<p>We handle the certificate application, the capital-gains computation, Forms 15CA and 15CB and the return, remotely and end to end. See <a href="https://iodex99.github.io/tbc/services/fema-international-nri/">FEMA, International &amp; NRI</a> and our page for <a href="https://iodex99.github.io/tbc/who-we-serve/#nris-global-indians">NRIs and global Indians</a>.</p>]]></content:encoded>
+<p>We handle the certificate application, the capital-gains computation, Forms 15CA and 15CB and the return, remotely and end to end. See <a href="https://tbc-henna.vercel.app/services/fema-international-nri/">FEMA, International &amp; NRI</a> and our page for <a href="https://tbc-henna.vercel.app/who-we-serve/#nris-global-indians">NRIs and global Indians</a>.</p>]]></content:encoded>
   </item>
   <item>
     <title>Start-up compliance checklist: from incorporation to the first funding round</title>
-    <link>https://iodex99.github.io/tbc/insights/start-up-compliance-checklist-incorporation-to-funding/</link>
-    <guid isPermaLink="true">https://iodex99.github.io/tbc/insights/start-up-compliance-checklist-incorporation-to-funding/</guid>
+    <link>https://tbc-henna.vercel.app/insights/start-up-compliance-checklist-incorporation-to-funding/</link>
+    <guid isPermaLink="true">https://tbc-henna.vercel.app/insights/start-up-compliance-checklist-incorporation-to-funding/</guid>
     <pubDate>Fri, 11 Dec 2026 03:30:00 GMT</pubDate>
     <category>Start-ups</category>
     <description>What a private limited start-up must do in its first 30, 60 and 180 days, every year after, and when it raises money: company-law, tax and FEMA steps.</description>
@@ -280,7 +280,7 @@
 <p>Two voluntary registrations are worth doing early: <strong>Udyam</strong> registration as an MSME, and <strong>DPIIT recognition</strong> under Start-up India, which is the gateway to several start-up benefits.</p>
 <h2 id="every-year">Every year</h2>
 <ul><li><strong>Board meetings:</strong> a company that qualifies as a start-up or small company may hold one meeting in each half of the calendar year, at least 90 days apart. Others need four a year.</li><li><strong>Annual general meeting:</strong> within six months of the year-end, that is, by 30 September.</li><li><strong>AOC-4:</strong> financial statements, within 30 days of the AGM.</li><li><strong>MGT-7 or MGT-7A:</strong> annual return, within 60 days of the AGM.</li><li><strong>DIR-3 KYC:</strong> for every director, by 30 September.</li><li><strong>DPT-3:</strong> return of deposits and exempted loans, by 30 June.</li><li><strong>Income-tax return</strong> and, where applicable, tax audit and transfer-pricing reports.</li><li><strong>Monthly and quarterly:</strong> GST returns, TDS deposits and returns, PF and ESI.</li></ul>
-<p>The dates are on our <a href="https://iodex99.github.io/tbc/compliance-calendar/">compliance calendar</a>.</p>
+<p>The dates are on our <a href="https://tbc-henna.vercel.app/compliance-calendar/">compliance calendar</a>.</p>
 <h2 id="when-you-raise-money">When you raise money</h2>
 <p>A funding round is a sequence of filings, each with its own deadline.</p>
 <ol><li><strong>Check the authorised capital.</strong> Increase it first if the new shares will not fit, and file the increase with the MCA within 30 days.</li><li><strong>Get the valuation.</strong> A valuation report is needed for the issue of shares, and the pricing guidelines under FEMA apply when the investor is a non-resident.</li><li><strong>Pass the resolutions.</strong> Board and shareholder approvals, with the special resolution filed with the MCA.</li><li><strong>Issue the offer letter</strong> for a private placement, and receive the money in a <strong>separate bank account</strong> through banking channels, from the investor's own account.</li><li><strong>Allot the shares</strong> within the permitted period and file the <strong>return of allotment (PAS-3) within 15 days</strong> of allotment. The money cannot be used until this is filed.</li><li><strong>Report foreign investment</strong> in <strong>Form FC-GPR within 30 days</strong> of allotment, if any investor is a non-resident.</li><li><strong>Issue share certificates</strong> or credit the shares in dematerialised form, and update the register of members.</li></ol>
@@ -292,12 +292,12 @@
 <h2 id="what-investors-will-ask-for">What investors will ask for</h2>
 <ul><li>Incorporation documents, registers and minutes</li><li>A cap table that agrees with MCA filings</li><li>Founder agreements, employment contracts and IP assignments</li><li>Financial statements, MIS and tax filings to date</li><li>Proof that statutory dues are paid</li></ul>
 <h2 id="how-we-help">How we help</h2>
-<p>We incorporate start-ups, keep their records and books investor-ready, and run the filings around each round. See <a href="https://iodex99.github.io/tbc/services/corporate-roc-compliance/">Corporate &amp; ROC Compliance</a>, <a href="https://iodex99.github.io/tbc/services/advisory-transactions/">Advisory &amp; Transactions</a> and our page for <a href="https://iodex99.github.io/tbc/who-we-serve/#start-ups-founders">start-ups and founders</a>.</p>]]></content:encoded>
+<p>We incorporate start-ups, keep their records and books investor-ready, and run the filings around each round. See <a href="https://tbc-henna.vercel.app/services/corporate-roc-compliance/">Corporate &amp; ROC Compliance</a>, <a href="https://tbc-henna.vercel.app/services/advisory-transactions/">Advisory &amp; Transactions</a> and our page for <a href="https://tbc-henna.vercel.app/who-we-serve/#start-ups-founders">start-ups and founders</a>.</p>]]></content:encoded>
   </item>
   <item>
     <title>The MSME 45-day payment rule and Form MSME-1: what buyers must track</title>
-    <link>https://iodex99.github.io/tbc/insights/msme-45-day-payment-rule-and-msme-1/</link>
-    <guid isPermaLink="true">https://iodex99.github.io/tbc/insights/msme-45-day-payment-rule-and-msme-1/</guid>
+    <link>https://tbc-henna.vercel.app/insights/msme-45-day-payment-rule-and-msme-1/</link>
+    <guid isPermaLink="true">https://tbc-henna.vercel.app/insights/msme-45-day-payment-rule-and-msme-1/</guid>
     <pubDate>Fri, 11 Dec 2026 03:30:00 GMT</pubDate>
     <category>Compliance</category>
     <description>Delayed payments to micro and small enterprises can cost a buyer its tax deduction, attract compound interest and require half-yearly reporting in MSME-1.</description>
@@ -325,12 +325,12 @@
 <h2 id="if-you-are-the-supplier">If you are the supplier</h2>
 <p>Register on the Udyam portal, print the registration number on invoices, and state credit terms clearly. Delayed-payment disputes can be referred to the Micro and Small Enterprises Facilitation Council.</p>
 <h2 id="how-we-help">How we help</h2>
-<p>We build MSME tagging and creditor ageing into monthly closing, run the year-end payment review and file MSME-1. See <a href="https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/">Accounting, MIS &amp; Virtual CFO</a> and <a href="https://iodex99.github.io/tbc/services/corporate-roc-compliance/">Corporate &amp; ROC Compliance</a>.</p>]]></content:encoded>
+<p>We build MSME tagging and creditor ageing into monthly closing, run the year-end payment review and file MSME-1. See <a href="https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/">Accounting, MIS &amp; Virtual CFO</a> and <a href="https://tbc-henna.vercel.app/services/corporate-roc-compliance/">Corporate &amp; ROC Compliance</a>.</p>]]></content:encoded>
   </item>
   <item>
     <title>Virtual CFO: when a growing business needs one, and what to expect</title>
-    <link>https://iodex99.github.io/tbc/insights/virtual-cfo-when-a-growing-business-needs-one/</link>
-    <guid isPermaLink="true">https://iodex99.github.io/tbc/insights/virtual-cfo-when-a-growing-business-needs-one/</guid>
+    <link>https://tbc-henna.vercel.app/insights/virtual-cfo-when-a-growing-business-needs-one/</link>
+    <guid isPermaLink="true">https://tbc-henna.vercel.app/insights/virtual-cfo-when-a-growing-business-needs-one/</guid>
     <pubDate>Fri, 11 Dec 2026 03:30:00 GMT</pubDate>
     <category>Virtual CFO</category>
     <description>A Virtual CFO gives a growing company finance leadership without a full-time hire. The signs you need one and what the role covers month by month.</description>
@@ -344,7 +344,7 @@
 <h3 id="every-month">Every month</h3>
 <ul><li>Reviews the closing and signs off the MIS pack</li><li>Presents a one-page summary: revenue, margins, cash, receivables, and what changed</li><li>Updates the rolling cash-flow forecast, including tax, payroll and loan outflows</li><li>Checks statutory-compliance status across GST, TDS, payroll and MCA filings</li></ul>
 <h3 id="every-quarter">Every quarter</h3>
-<ul><li>Compares actuals with the budget and explains variances</li><li>Prepares board packs and lender or investor reports</li><li>Reviews working capital: debtor ageing, stock levels, creditor terms</li><li>Computes <a href="https://iodex99.github.io/tbc/insights/advance-tax-instalments-15-45-75-100/">advance tax</a> ahead of the due date</li></ul>
+<ul><li>Compares actuals with the budget and explains variances</li><li>Prepares board packs and lender or investor reports</li><li>Reviews working capital: debtor ageing, stock levels, creditor terms</li><li>Computes <a href="https://tbc-henna.vercel.app/insights/advance-tax-instalments-15-45-75-100/">advance tax</a> ahead of the due date</li></ul>
 <h3 id="every-year">Every year</h3>
 <ul><li>Leads the budget and the annual plan</li><li>Coordinates the statutory audit and tax filings</li><li>Reviews banking arrangements, insurance and entity structure</li><li>Assesses the impact of new law, from GST rates to the Labour Codes</li></ul>
 <h3 id="when-it-is-needed">When it is needed</h3>
@@ -353,7 +353,7 @@
 <ul><li><strong>Who will attend our review meetings?</strong> Finance leadership cannot be delegated entirely to juniors.</li><li><strong>What will we receive, and on what date each month?</strong> The MIS calendar should be written into the engagement letter.</li><li><strong>What do you need from us?</strong> A Virtual CFO depends on timely data from sales, operations and the accounting team.</li><li><strong>Where does the role stop?</strong> Be clear about decisions that remain with the owners.</li><li><strong>Is there a conflict?</strong> A firm that is your statutory auditor cannot also act as your accountant or run your finance function.</li></ul>
 <aside class="callout callout--key-point"><p class="callout__label">Key point</p><p>The measure of a Virtual CFO is not the thickness of the MIS pack. It is whether a decision was made differently because of it.</p></aside>
 <h2 id="how-we-help">How we help</h2>
-<p>Our Virtual CFO engagements combine monthly MIS and board packs, budgets and forecasts, and lender and investor reporting, with a partner in the review. See <a href="https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/">Accounting, MIS &amp; Virtual CFO</a> and our <a href="https://iodex99.github.io/tbc/approach/#engagement-models">engagement models</a>.</p>]]></content:encoded>
+<p>Our Virtual CFO engagements combine monthly MIS and board packs, budgets and forecasts, and lender and investor reporting, with a partner in the review. See <a href="https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/">Accounting, MIS &amp; Virtual CFO</a> and our <a href="https://tbc-henna.vercel.app/approach/#engagement-models">engagement models</a>.</p>]]></content:encoded>
   </item>
 </channel>
 </rss>

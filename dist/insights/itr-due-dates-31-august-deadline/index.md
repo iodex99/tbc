@@ -1,7 +1,7 @@
 ---
 title: "ITR due dates after 2026: the new 31 August deadline explained"
 description: "Non-audit business and professional returns (ITR-3 and ITR-4) are now due on 31 August, a month after other individual returns. The full filing calendar."
-url: https://iodex99.github.io/tbc/insights/itr-due-dates-31-august-deadline/
+url: https://tbc-henna.vercel.app/insights/itr-due-dates-31-august-deadline/
 updated: 2026-12-11
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
@@ -55,15 +55,15 @@ An extra month helps only if it is used for reconciliation and not for delay. A 
 
 1. **By 30 April:** close the books for the year and finalise stock, debtors and creditors.
 2. **By 31 May:** Q4 TDS returns are filed by deductors. From early June, your Form 26AS and Annual Information Statement are substantially complete.
-3. **June:** [reconcile AIS, Form 26AS and GST returns with the books](https://iodex99.github.io/tbc/insights/reconcile-before-you-file-ais-26as-gstr-2b/). Turnover in the income-tax return should be explainable against turnover in GSTR-3B.
+3. **June:** [reconcile AIS, Form 26AS and GST returns with the books](https://tbc-henna.vercel.app/insights/reconcile-before-you-file-ais-26as-gstr-2b/). Turnover in the income-tax return should be explainable against turnover in GSTR-3B.
 4. **July:** finalise the computation, pay any self-assessment tax, and file.
 5. **August:** keep as a buffer, not as the plan.
 
-> **Note:** The first [advance-tax instalment](https://iodex99.github.io/tbc/insights/advance-tax-instalments-15-45-75-100/) for the next year falls on 15 June, in the middle of return season. Plan cash for both.
+> **Note:** The first [advance-tax instalment](https://tbc-henna.vercel.app/insights/advance-tax-instalments-15-45-75-100/) for the next year falls on 15 June, in the middle of return season. Plan cash for both.
 
 ## How we help
 
-We run return season on a calendar: document requests in April, reconciliation in June, filing well before the due date. See [Direct Taxation](https://iodex99.github.io/tbc/services/direct-taxation/) and the full [compliance calendar](https://iodex99.github.io/tbc/compliance-calendar/).
+We run return season on a calendar: document requests in April, reconciliation in June, filing well before the due date. See [Direct Taxation](https://tbc-henna.vercel.app/services/direct-taxation/) and the full [compliance calendar](https://tbc-henna.vercel.app/compliance-calendar/).
 
 ---
 

@@ -1,12 +1,12 @@
 ---
 title: "Careers & Articleship"
 description: "Careers at The Bassein Consultancy for Chartered Accountants, article assistants, semi-qualified professionals and accounts and payroll staff."
-url: https://iodex99.github.io/tbc/careers/
+url: https://tbc-henna.vercel.app/careers/
 updated: 2026-12-11
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 
-- [Home](https://iodex99.github.io/tbc/)
+- [Home](https://tbc-henna.vercel.app/)
 - Careers
 
 Careers
@@ -73,4 +73,4 @@ Plain-language advice and relationships that last for years.
 
 ## How to apply
 
-We do not list individual openings on this page. If the work described here interests you, write to us through the [contact page](https://iodex99.github.io/tbc/contact/) with a short note on your background, the practice area you are interested in and when you could start. Articleship applicants should mention their CA Intermediate status.
+We do not list individual openings on this page. If the work described here interests you, write to us through the [contact page](https://tbc-henna.vercel.app/contact/) with a short note on your background, the practice area you are interested in and when you could start. Articleship applicants should mention their CA Intermediate status.

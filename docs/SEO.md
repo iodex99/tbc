@@ -55,9 +55,9 @@ feeds, manifest, and Markdown mirrors free of HTML.
 
 ## Known limits
 
-- **Sub-path hosting.** `robots.txt`, `llms.txt` and `sitemap.xml` are only looked for at a host root. At
-  `iodex99.github.io/tbc/` they exist but crawlers will not find them on their own. A custom domain fixes this; until
-  then, submit the sitemap URL by hand in Search Console.
+- **Domain.** The site is served at the root of `tbc-henna.vercel.app`, so crawlers find `robots.txt`, `llms.txt` and
+  `sitemap.xml` on their own. A `vercel.app` subdomain carries no brand and cannot be moved later without a redirect;
+  move to the firm's own domain before building links to the site.
 - **Local search.** With no address or phone published, the firm cannot rank in map results. Filling in
   `site.config.json` and creating a Google Business Profile is the single biggest step.
 - **Authority.** Articles are attributed to the firm. Named, reviewed authorship (see `CONTENT-TODO.md`) improves

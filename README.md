@@ -34,12 +34,14 @@ The list is in [docs/CONTENT-TODO.md](docs/CONTENT-TODO.md).
 
 ## Deploying
 
-`dist/` is a complete static site and can be served by any host.
+The live site is **https://tbc-henna.vercel.app**, hosted on Vercel.
 
-- **GitHub Pages:** enable Pages with "GitHub Actions" as the source, then run the *Deploy to GitHub Pages* workflow
-  from the Actions tab.
-- **Another host or a custom domain:** set `siteUrl` in `site.config.json` (or `SITE_URL=https://example.com npm run
-  build`), rebuild and upload `dist/`.
+```
+vercel deploy --prod     # builds and checks on Vercel, then publishes
+```
+
+To move to a custom domain, add it in the Vercel project, set `siteUrl` in `site.config.json`, run `npm test` and
+deploy again. `dist/` is a complete static site, so any other static host works too.
 
 ## Documentation
 

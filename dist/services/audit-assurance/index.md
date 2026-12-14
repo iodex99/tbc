@@ -1,13 +1,13 @@
 ---
 title: "Audit & Assurance Services"
 description: "Statutory audits with CARO reporting, tax audits, internal and concurrent audits, bank branch audits, IFC testing and Ind AS advice from The Bassein Consultancy."
-url: https://iodex99.github.io/tbc/services/audit-assurance/
+url: https://tbc-henna.vercel.app/services/audit-assurance/
 updated: 2026-12-11
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 
-- [Home](https://iodex99.github.io/tbc/)
-- [Services](https://iodex99.github.io/tbc/services/)
+- [Home](https://tbc-henna.vercel.app/)
+- [Services](https://tbc-henna.vercel.app/services/)
 - Audit & Assurance
 
 Practice area 01 of 08
@@ -32,7 +32,7 @@ Every audit starts with an understanding of how your business earns, spends and 
 - Internal financial controls (IFC) testing
 - Ind AS / AS implementation and accounting-policy advice
 
-[Discuss this service](https://iodex99.github.io/tbc/contact/)
+[Discuss this service](https://tbc-henna.vercel.app/contact/)
 
 How we work on it
 
@@ -134,6 +134,6 @@ Related services
 
 ## Often engaged *together*
 
-[Next: Direct Taxation](https://iodex99.github.io/tbc/services/direct-taxation/)
+[Next: Direct Taxation](https://tbc-henna.vercel.app/services/direct-taxation/)
 
-[02 Direct Taxation Returns, planning, TDS, assessments and appeals.](https://iodex99.github.io/tbc/services/direct-taxation/)[08 Risk, Forensic & Governance Controls, investigations, ESG and new-law readiness.](https://iodex99.github.io/tbc/services/risk-forensic-governance/)[05 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/)
+[02 Direct Taxation Returns, planning, TDS, assessments and appeals.](https://tbc-henna.vercel.app/services/direct-taxation/)[08 Risk, Forensic & Governance Controls, investigations, ESG and new-law readiness.](https://tbc-henna.vercel.app/services/risk-forensic-governance/)[05 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)

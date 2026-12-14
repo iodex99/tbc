@@ -1,7 +1,7 @@
 ---
 title: "Virtual CFO: when a growing business needs one, and what to expect"
 description: "A Virtual CFO gives a growing company finance leadership without a full-time hire. The signs you need one and what the role covers month by month."
-url: https://iodex99.github.io/tbc/insights/virtual-cfo-when-a-growing-business-needs-one/
+url: https://tbc-henna.vercel.app/insights/virtual-cfo-when-a-growing-business-needs-one/
 updated: 2026-12-11
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
@@ -49,7 +49,7 @@ Both are necessary. The first without the second produces compliant books that n
 - Compares actuals with the budget and explains variances
 - Prepares board packs and lender or investor reports
 - Reviews working capital: debtor ageing, stock levels, creditor terms
-- Computes [advance tax](https://iodex99.github.io/tbc/insights/advance-tax-instalments-15-45-75-100/) ahead of the due date
+- Computes [advance tax](https://tbc-henna.vercel.app/insights/advance-tax-instalments-15-45-75-100/) ahead of the due date
 
 ### Every year
 
@@ -77,7 +77,7 @@ Both are necessary. The first without the second produces compliant books that n
 
 ## How we help
 
-Our Virtual CFO engagements combine monthly MIS and board packs, budgets and forecasts, and lender and investor reporting, with a partner in the review. See [Accounting, MIS & Virtual CFO](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/) and our [engagement models](https://iodex99.github.io/tbc/approach/#engagement-models).
+Our Virtual CFO engagements combine monthly MIS and board packs, budgets and forecasts, and lender and investor reporting, with a partner in the review. See [Accounting, MIS & Virtual CFO](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/) and our [engagement models](https://tbc-henna.vercel.app/approach/#engagement-models).
 
 ---
 

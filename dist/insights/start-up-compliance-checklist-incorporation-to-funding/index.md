@@ -1,7 +1,7 @@
 ---
 title: "Start-up compliance checklist: from incorporation to the first funding round"
 description: "What a private limited start-up must do in its first 30, 60 and 180 days, every year after, and when it raises money: company-law, tax and FEMA steps."
-url: https://iodex99.github.io/tbc/insights/start-up-compliance-checklist-incorporation-to-funding/
+url: https://tbc-henna.vercel.app/insights/start-up-compliance-checklist-incorporation-to-funding/
 updated: 2026-12-11
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
@@ -38,7 +38,7 @@ Two voluntary registrations are worth doing early: **Udyam** registration as an 
 - **Income-tax return** and, where applicable, tax audit and transfer-pricing reports.
 - **Monthly and quarterly:** GST returns, TDS deposits and returns, PF and ESI.
 
-The dates are on our [compliance calendar](https://iodex99.github.io/tbc/compliance-calendar/).
+The dates are on our [compliance calendar](https://tbc-henna.vercel.app/compliance-calendar/).
 
 ## When you raise money
 
@@ -74,7 +74,7 @@ An employee stock option plan needs a scheme approved by a special resolution, a
 
 ## How we help
 
-We incorporate start-ups, keep their records and books investor-ready, and run the filings around each round. See [Corporate & ROC Compliance](https://iodex99.github.io/tbc/services/corporate-roc-compliance/), [Advisory & Transactions](https://iodex99.github.io/tbc/services/advisory-transactions/) and our page for [start-ups and founders](https://iodex99.github.io/tbc/who-we-serve/#start-ups-founders).
+We incorporate start-ups, keep their records and books investor-ready, and run the filings around each round. See [Corporate & ROC Compliance](https://tbc-henna.vercel.app/services/corporate-roc-compliance/), [Advisory & Transactions](https://tbc-henna.vercel.app/services/advisory-transactions/) and our page for [start-ups and founders](https://tbc-henna.vercel.app/who-we-serve/#start-ups-founders).
 
 ---
 

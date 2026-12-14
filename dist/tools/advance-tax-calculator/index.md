@@ -1,13 +1,13 @@
 ---
 title: "Advance-tax Instalment Calculator"
 description: "Free advance-tax calculator for India. Convert your estimated annual tax into the 15%, 45%, 75% and 100% instalments due in June, September, December and March."
-url: https://iodex99.github.io/tbc/tools/advance-tax-calculator/
+url: https://tbc-henna.vercel.app/tools/advance-tax-calculator/
 updated: 2026-12-11
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 
-- [Home](https://iodex99.github.io/tbc/)
-- [Tools](https://iodex99.github.io/tbc/tools/)
+- [Home](https://tbc-henna.vercel.app/)
+- [Tools](https://tbc-henna.vercel.app/tools/)
 - Advance-tax calculator
 
 Tool
@@ -35,6 +35,6 @@ Advance tax payable: **₹3,00,000**
 - A resident senior citizen with no business or professional income is not required to pay advance tax.
 - Short or late payment attracts interest at 1% per month.
 
-Re-estimate before each due date using actual results. For the detail and a worked example, read [Advance tax in four instalments](https://iodex99.github.io/tbc/insights/advance-tax-instalments-15-45-75-100/), or see the [compliance calendar](https://iodex99.github.io/tbc/compliance-calendar/).
+Re-estimate before each due date using actual results. For the detail and a worked example, read [Advance tax in four instalments](https://tbc-henna.vercel.app/insights/advance-tax-instalments-15-45-75-100/), or see the [compliance calendar](https://tbc-henna.vercel.app/compliance-calendar/).
 
 This tool schedules a tax figure you provide. It does not compute your tax liability and is not professional advice.

@@ -15,7 +15,8 @@ Always rebuild before committing.
 
 ## Relative links at build time
 
-The same output has to work at `https://iodex99.github.io/tbc/` and at a future domain root. Templates write
+The output was first meant for `https://iodex99.github.io/tbc/` and now runs at a domain root on Vercel; it has to
+keep working wherever it moves. Templates write
 root-absolute links and the build makes them relative, so nothing depends on the base path except the 404 page and
 the absolute SEO URLs, which come from `siteUrl`.
 
@@ -69,7 +70,9 @@ The output depends only on the repository contents: no build-time timestamps (th
 `SITE_UPDATED`), and `.gitattributes` forces LF line endings so asset hashes match on Windows and Linux. CI rebuilds
 and fails if the committed `dist/` differs.
 
-## Nothing deployed without the owner
+## Hosted on Vercel; deploys are manual
 
-Pushing code was asked for; publishing the site was not. Enabling hosting is left to the owner because contact details
-are still placeholders and the articles are unreviewed.
+The owner asked for Vercel (14 December 2026). Vercel builds from the uploaded source and runs the static checks,
+with security and content-type headers set in `vercel.json`. Deploys run only when asked (`vercel deploy --prod`);
+the GitHub repository is not connected, so a push does not publish. The earlier GitHub Pages workflow was removed:
+two hosts serving the same pages would compete in search.

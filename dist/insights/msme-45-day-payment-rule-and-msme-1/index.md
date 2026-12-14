@@ -1,7 +1,7 @@
 ---
 title: "The MSME 45-day payment rule and Form MSME-1: what buyers must track"
 description: "Delayed payments to micro and small enterprises can cost a buyer its tax deduction, attract compound interest and require half-yearly reporting in MSME-1."
-url: https://iodex99.github.io/tbc/insights/msme-45-day-payment-rule-and-msme-1/
+url: https://tbc-henna.vercel.app/insights/msme-45-day-payment-rule-and-msme-1/
 updated: 2026-12-11
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
@@ -73,7 +73,7 @@ Register on the Udyam portal, print the registration number on invoices, and sta
 
 ## How we help
 
-We build MSME tagging and creditor ageing into monthly closing, run the year-end payment review and file MSME-1. See [Accounting, MIS & Virtual CFO](https://iodex99.github.io/tbc/services/accounting-mis-virtual-cfo/) and [Corporate & ROC Compliance](https://iodex99.github.io/tbc/services/corporate-roc-compliance/).
+We build MSME tagging and creditor ageing into monthly closing, run the year-end payment review and file MSME-1. See [Accounting, MIS & Virtual CFO](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/) and [Corporate & ROC Compliance](https://tbc-henna.vercel.app/services/corporate-roc-compliance/).
 
 ---
 
