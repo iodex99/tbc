@@ -39,7 +39,9 @@ Browser tests (need playwright-core and a Chromium; see `tests/README.md`): `tes
    figure cannot be verified, leave it out. Articles carry an "as of" date and a disclaimer.
 6. **Internal links are written root-absolute** (`/services/`) in templates and content. The build rewrites them to
    relative paths so the site works at a domain root or under `/tbc/`. Do not hard-code `/tbc/`.
-7. Bump `SITE_UPDATED` in `build/site.mjs` when content changes (it drives `lastmod`, "last reviewed" and feeds).
+7. Bump `SITE_UPDATED` in `build/site.mjs` when site-wide content or the tax content is reviewed (it drives
+   `lastmod`, the "last reviewed" date in `llms.txt` and feeds). For a change to a single page, set `updated` on that
+   page object instead (see `docs/DECISIONS.md`).
 
 ## Where things are
 

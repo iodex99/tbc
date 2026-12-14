@@ -2,7 +2,7 @@
 title: "About the Firm"
 description: "The Bassein Consultancy is a partner-led firm of Chartered Accountants governed by the ICAI Code of Ethics. Our vision, mission, six principles and people."
 url: https://tbc-henna.vercel.app/about/
-updated: 2026-12-11
+updated: 2026-12-14
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 
@@ -98,8 +98,6 @@ The motto of the Institute of Chartered Accountants of India, drawn from the Kat
 People
 
 ## Partner-led, from first meeting to final *sign-off*
-
-NJ
 
 ### CA Nitesh Jha
 

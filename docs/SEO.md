@@ -24,7 +24,7 @@ What is in place, where it is generated, and what to do after launch.
 | `DefinedTermSet` | glossary |
 | `Dataset` | compliance calendar |
 | `WebApplication` | the two calculators |
-| `Person` | about page (grows as `people` is filled in) |
+| `Person` | about page, with `image` (the partner portrait); grows as `people` is filled in |
 
 Address, phone, founding date and `sameAs` are added to the firm entity automatically once they exist in
 `site.config.json`.

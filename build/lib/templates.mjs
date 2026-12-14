@@ -266,7 +266,7 @@ export function orgSchema(cfg) {
   if (f.hours) o.openingHours = f.hours;
   const same = Object.values(cfg.social || {}).filter(Boolean);
   if (same.length) o.sameAs = same;
-  if (cfg.people?.length) o.employee = cfg.people.map((p) => ({ '@type': 'Person', name: p.name, ...(p.role ? { jobTitle: p.role } : {}) }));
+  if (cfg.people?.length) o.employee = cfg.people.map((p) => ({ '@type': 'Person', name: p.name, ...(p.role ? { jobTitle: p.role } : {}), ...(p.photo ? { image: cfg.siteUrl + p.photo } : {}) }));
   return o;
 }
 

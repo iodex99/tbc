@@ -70,6 +70,12 @@ The output depends only on the repository contents: no build-time timestamps (th
 `SITE_UPDATED`), and `.gitattributes` forces LF line endings so asset hashes match on Windows and Linux. CI rebuilds
 and fails if the committed `dist/` differs.
 
+## Page dates move one page at a time
+
+`SITE_UPDATED` is also the "last reviewed" date that `llms.txt` gives for regulatory figures. A change to one page
+that is not a review of the tax content (such as adding the partner photo) sets `updated` on that page object
+instead, so the site does not claim a fresh review that did not happen.
+
 ## Hosted on Vercel; deploys are manual
 
 The owner asked for Vercel (14 December 2026). Vercel builds from the uploaded source and runs the static checks,

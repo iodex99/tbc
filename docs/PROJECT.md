@@ -109,6 +109,15 @@ All vanilla JS. Everything respects `prefers-reduced-motion`, and the page is fu
 - Page scripts: `calendar.js` (filters, current month), `insights.js` (filters, table of contents, glossary filter),
   `tools.js` (GST and advance-tax calculators), `contact.js` (validation and delivery).
 
+## Partner photos
+
+`people[].photo` in `site.config.json` is a root-absolute path to a JPEG, for example
+`/assets/img/people/nitesh-jha-880.jpg`. If the name ends in `-880.jpg` and files `<name>-440.jpg`,
+`<name>-440.webp` and `<name>-880.webp` exist beside it, the about page serves them as a responsive `<picture>`
+(`partnerPhoto()` in `build/pages-main.mjs`). Portraits are 4:5. To add one: crop to 4:5, export 440×550 and 880×1100
+as JPEG (quality about 84) and WebP (about 82) into `src/assets/img/people/`, and set `photo`. The original stays in
+`reference/`, outside git. The photo also goes into the `Person` and organisation `employee` schema as `image`.
+
 ## Contact form
 
 `src/assets/js/contact.js`. Delivery order: `formEndpoint` (a form backend such as Formspree or Web3Forms) → `firm.email`

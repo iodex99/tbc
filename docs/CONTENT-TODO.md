@@ -17,7 +17,8 @@ rebuild; each one appears automatically (header, footer, contact page, schema, l
 | `firm.icaiFrn` | ICAI firm registration number, footer and about page |
 | `firm.established` | "Established" on the about page, schema `foundingDate` |
 | `firm.partners`, `firm.teamStrength`, `team.*` | Figures on the about page |
-| `people[0].role`, `qualifications`, `membershipNo`, `bio`, `photo` | Partner card on the about page, `Person` schema |
+| `people[0].role`, `qualifications`, `membershipNo`, `bio` | Partner card on the about page, `Person` schema |
+| ~~`people[0].photo`~~ | Done 14 Dec 2026: CA Nitesh Jha's portrait is on the about page |
 | `formEndpoint` | Connects the enquiry form to an inbox (Formspree, Web3Forms or similar) |
 | `social.*` | Footer links and schema `sameAs` |
 | `googleSiteVerification`, `bingSiteVerification` | Search Console and Bing Webmaster verification tags |
@@ -52,7 +53,7 @@ the two verification fields above.
 
 ## 4. Nice to have
 
-- Real photographs (office, partner). The site uses none at present.
+- Office photographs. The partner portrait is in place; there are no other photographs yet.
 - A Google Business Profile once the address is public, with the same name, address and phone as the site.
 - Decide whether the compliance calendar should be regenerated each April; dates are for a regular filer under
   current law and can move by notification.

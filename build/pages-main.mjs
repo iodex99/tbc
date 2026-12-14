@@ -3,6 +3,22 @@ import { esc, icon, eyebrow, btn, linkArrow, sectionHead, pageHero, serviceCard,
 import { services } from '../content/services.mjs';
 import * as F from '../content/firm.mjs';
 import * as CAL from '../content/calendar.mjs';
+import { existsSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+
+const ASSET_ROOT = fileURLToPath(new URL('../src', import.meta.url));
+
+/* Partner photo. `photo` in site.config.json points at a JPEG under /assets/. If sibling files named
+   <name>-440.jpg / <name>-880.jpg and the matching .webp exist, they are offered as a responsive set. */
+function partnerPhoto(p) {
+  const src = p.photo, alt = `Portrait of ${p.name}`;
+  const m = /^(.*)-(\d+)\.jpe?g$/i.exec(src);
+  const sizes = '(max-width: 560px) 160px, 240px';
+  const set = (ext) => m ? [440, 880].filter((w) => existsSync(ASSET_ROOT + `${m[1]}-${w}.${ext}`)).map((w) => `${m[1]}-${w}.${ext} ${w}w`).join(', ') : '';
+  const jpg = set('jpg'), webp = set('webp');
+  const img = `<img src="${esc(src)}"${jpg ? ` srcset="${jpg}" sizes="${sizes}"` : ''} alt="${esc(alt)}" width="440" height="550" loading="lazy" decoding="async">`;
+  return webp ? `<picture><source type="image/webp" srcset="${webp}" sizes="${sizes}">${img}</picture>` : img;
+}
 
 /* ---------- shared blocks ---------- */
 export const calData = () => `<script type="application/json" id="cal-data">${JSON.stringify({ monthly: CAL.monthly, months: CAL.months, categories: CAL.categories }).replace(/</g, '\\u003c')}</script>`;
@@ -400,7 +416,7 @@ ${mottoSection()}
     <div class="people">
       <div class="people__partners" data-stagger>
         ${cfg.people.map((p) => `<article class="partner card" data-reveal>
-          <div class="partner__photo">${p.photo ? `<img src="${esc(p.photo)}" alt="${esc(p.name)}" width="320" height="400" loading="lazy" decoding="async">` : `<span class="partner__initials" aria-hidden="true">${initials(p.name)}</span>`}</div>
+          <div class="partner__photo${p.photo ? ' has-photo' : ''}">${p.photo ? partnerPhoto(p) : `<span class="partner__initials" aria-hidden="true">${initials(p.name)}</span>`}</div>
           <div class="partner__body">
             <h3 class="partner__name">${esc(p.name)}</h3>
             ${p.role ? `<p class="partner__role">${esc(p.role)}</p>` : '<p class="partner__role">Chartered Accountant</p>'}
@@ -433,10 +449,10 @@ ${mottoSection()}
 ${ctaBand()}`;
 
   return {
-    id: 'about', path: '/about/', title: 'About the Firm',
+    id: 'about', path: '/about/', title: 'About the Firm', updated: '2026-12-14',
     description: 'The Bassein Consultancy is a partner-led firm of Chartered Accountants governed by the ICAI Code of Ethics. Our vision, mission, six principles and people.',
     crumbs: [{ label: 'About' }], body, schemaType: 'AboutPage', og: 'about',
-    schema: cfg.people.map((p) => ({ '@type': 'Person', name: p.name, ...(p.role ? { jobTitle: p.role } : {}), worksFor: { '@id': `${cfg.siteUrl}/#organization` }, hasOccupation: { '@type': 'Occupation', name: 'Chartered Accountant' } }))
+    schema: cfg.people.map((p) => ({ '@type': 'Person', name: p.name, ...(p.role ? { jobTitle: p.role } : {}), ...(p.photo ? { image: cfg.siteUrl + p.photo } : {}), worksFor: { '@id': `${cfg.siteUrl}/#organization` }, hasOccupation: { '@type': 'Occupation', name: 'Chartered Accountant' } }))
   };
 }
 

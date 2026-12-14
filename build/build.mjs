@@ -41,6 +41,7 @@ function relativize(html, page) {
   const prefix = page.is404 ? cfg.basePath : depth === 0 ? './' : '../'.repeat(depth);
   return html
     .replace(/\b(href|src|action|poster|data-root)="\/(?!\/)([^"]*)"/g, (_, attr, rest) => `${attr}="${prefix}${rest}"`)
+    .replace(/\bsrcset="([^"]*)"/g, (_, v) => `srcset="${v.replace(/(^|,\s*)\/(?!\/)/g, `$1${prefix}`)}"`)
     .replace(/<html /, `<html data-root="${prefix}" `)
     // Pages that open on a dark sheet start with the header in its dark theme (no flash, and correct without JS).
     .replace(/<header class="site-header" data-header>(?=[\s\S]*?<main[^>]*>\s*<section[^>]*data-theme="dark")/, '<header class="site-header" data-header data-over="dark">');

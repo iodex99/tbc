@@ -2,6 +2,25 @@
 
 Newest first. One entry per working session: what changed, and the test results at the end of it.
 
+## 2026-12-14 — Partner photo
+
+**Changed**
+
+- Added CA Nitesh Jha's portrait (supplied by the owner in `reference/`) to the partner card on the about page.
+  Served as a responsive `<picture>`: 440 and 880 px wide, WebP with JPEG fallback (14 to 95 kB, against the 2.1 MB
+  original). Metadata stripped. Alt text "Portrait of CA Nitesh Jha".
+- `people[0].photo` set in `site.config.json`; the photo is added to the `Person` and `employee` schema as `image`.
+- The build now rewrites `srcset` URLs for the page depth, like `src` and `href`.
+- The about page carries its own `updated` date (14 Dec 2026); `SITE_UPDATED` is unchanged because no tax content
+  was reviewed.
+
+**Test results**
+
+- `npm test`: 40 pages, 3,984 internal links. 0 errors, 0 warnings. 15 firm fields still unset (was 16).
+- Browser check of the about page at 1440 px and 390 px: image loads (WebP), 240×300 and 160×200, no errors.
+- `tests/sweep.mjs` locally: 40 pages at 1440 px and 390 px. No console errors, failed requests or horizontal overflow.
+- Deployed to https://tbc-henna.vercel.app.
+
 ## 2026-12-14 — Live on Vercel
 
 **Changed**
