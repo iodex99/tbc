@@ -30,7 +30,8 @@ Newest first. One entry per working session: what changed, and the test results 
 - `tests/interact.mjs` locally: 56 passed, 0 failed (including reduced motion and no-JavaScript passes).
 - Screenshots checked at 1440 px and 390 px: home (intro, service cards, sector reel, call-to-action), a service
   page, industries, insights, an article, who we serve, contact.
-- Not deployed in this session.
+- Deployed to https://tbc-henna.vercel.app; `tests/sweep.mjs` against the live site: 40 pages at both sizes, no
+  problems.
 
 ## 2026-12-14 — Partner photo
 
