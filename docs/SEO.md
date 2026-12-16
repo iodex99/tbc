@@ -50,7 +50,7 @@ last reviewed, so that citations are framed correctly.
 
 `npm run check` enforces all of the above on every build: titles and descriptions (presence, length, uniqueness),
 canonical, Open Graph image exists, one `h1`, heading order, alt text, accessible names, form labels, valid JSON-LD
-with the expected types, every internal link and anchor resolves, sitemap matches the pages, robots, llms files,
+with the expected types, every internal link, anchor and `srcset` file resolves, sitemap matches the pages, robots, llms files,
 feeds, manifest, and Markdown mirrors free of HTML.
 
 ## Known limits

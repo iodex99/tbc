@@ -48,10 +48,12 @@ for (const vp of [{ name: 'desktop', width: 1440, height: 900 }, { name: 'mobile
         }
       }
       const hidden = [...document.querySelectorAll('[data-reveal],[data-stagger]>*,[data-split]')].filter((el) => { const s = getComputedStyle(el); return el.offsetParent && parseFloat(s.opacity) < 0.05; }).length;
-      return { sw: de.scrollWidth, vw, over: over.slice(0, 6), hidden, h: de.scrollHeight };
+      const unwiped = [...document.querySelectorAll('.ph[data-wipe]:not(.is-in)')].filter((el) => el.offsetParent).length;
+      return { sw: de.scrollWidth, vw, over: over.slice(0, 6), hidden, unwiped, h: de.scrollHeight };
     });
     if (info.sw > info.vw + 1) log(`horizontal overflow ${info.sw} > ${info.vw}: ${info.over.join(' | ')}`);
     if (info.hidden) log(`${info.hidden} reveal elements still invisible after scrolling`);
+    if (info.unwiped) log(`${info.unwiped} photos never revealed (data-wipe without is-in)`);
     const key = p === '/' ? 'home' : p.replace(/^\/|\/$/g, '').replace(/[\/.]/g, '_');
     if (SHOTS.includes('all') || SHOTS.includes(key)) {
       await page.evaluate(() => window.scrollTo(0, 0)); await page.waitForTimeout(350);

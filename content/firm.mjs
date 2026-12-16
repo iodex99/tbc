@@ -81,18 +81,18 @@ export const clientGroups = [
 ];
 
 export const industries = [
-  { title: 'Manufacturing & exports', text: 'Inventory, costing, export refunds', more: 'Stock records and costing that support both the audit and the GST refund claim, with export documentation reconciled to shipping bills.' },
-  { title: 'Real estate & construction', text: 'Project accounting, GST on works contracts', more: 'Project-wise revenue recognition, GST on works contracts and joint developments, and RERA-linked account certifications.' },
-  { title: 'Start-ups & technology', text: 'Funding compliance, ESOPs, SaaS revenue', more: 'Subscription revenue and deferred income, ESOP accounting and perquisite tax, and FEMA reporting for foreign investors.' },
-  { title: 'Healthcare & pharma', text: 'Clinic and hospital accounts, GST exemptions', more: 'Separating exempt healthcare services from taxable supplies, pharmacy stock controls and doctor-payout TDS.' },
-  { title: 'Retail & D2C brands', text: 'Marketplace reconciliations, TCS credits', more: 'Matching marketplace settlement reports to sales, commission and returns, and claiming TCS and TDS credits withheld by operators.' },
-  { title: 'Hospitality & food', text: 'Outlet-level MIS, GST rate mapping', more: 'Outlet-wise profitability, food-cost tracking and correct GST rates across dine-in, delivery and accommodation.' },
-  { title: 'Education & coaching', text: 'Fee accounting, multi-branch MIS', more: 'Fee receivables and advance fees by batch, branch-wise MIS and the line between exempt education and taxable coaching.' },
-  { title: 'Logistics & trading', text: 'E-way bills, working capital, credit control', more: 'E-way bill and e-invoice discipline, debtor ageing and credit limits, and working-capital data for bankers.' },
-  { title: 'Media & creative', text: 'Royalties, withholding tax, cross-border fees', more: 'Royalty and licence income, withholding tax on payments to artists and non-residents, and Form 15CA/15CB for foreign fees.' },
-  { title: 'Banks, NBFCs & co-operatives', text: 'Statutory, concurrent and branch audits', more: 'Branch and concurrent audits, income recognition and asset classification checks, and regulatory returns.' },
-  { title: 'Professionals & consultants', text: 'Presumptive tax, advance tax, books', more: 'Choosing between presumptive and regular taxation, advance-tax instalments, GST on professional fees and simple, usable books.' },
-  { title: 'Non-profits & institutions', text: 'Exemptions, CSR and FCRA', more: 'Exemption registrations, application-of-income tracking, CSR utilisation certificates and FCRA returns.' }
+  { title: 'Manufacturing & exports', photo: 'ind-manufacturing', text: 'Inventory, costing, export refunds', more: 'Stock records and costing that support both the audit and the GST refund claim, with export documentation reconciled to shipping bills.' },
+  { title: 'Real estate & construction', photo: 'ind-realestate', text: 'Project accounting, GST on works contracts', more: 'Project-wise revenue recognition, GST on works contracts and joint developments, and RERA-linked account certifications.' },
+  { title: 'Start-ups & technology', photo: 'ind-tech', text: 'Funding compliance, ESOPs, SaaS revenue', more: 'Subscription revenue and deferred income, ESOP accounting and perquisite tax, and FEMA reporting for foreign investors.' },
+  { title: 'Healthcare & pharma', photo: 'ind-health', text: 'Clinic and hospital accounts, GST exemptions', more: 'Separating exempt healthcare services from taxable supplies, pharmacy stock controls and doctor-payout TDS.' },
+  { title: 'Retail & D2C brands', photo: 'ind-retail', text: 'Marketplace reconciliations, TCS credits', more: 'Matching marketplace settlement reports to sales, commission and returns, and claiming TCS and TDS credits withheld by operators.' },
+  { title: 'Hospitality & food', photo: 'ind-hospitality', text: 'Outlet-level MIS, GST rate mapping', more: 'Outlet-wise profitability, food-cost tracking and correct GST rates across dine-in, delivery and accommodation.' },
+  { title: 'Education & coaching', photo: 'ind-education', text: 'Fee accounting, multi-branch MIS', more: 'Fee receivables and advance fees by batch, branch-wise MIS and the line between exempt education and taxable coaching.' },
+  { title: 'Logistics & trading', photo: 'ind-logistics', text: 'E-way bills, working capital, credit control', more: 'E-way bill and e-invoice discipline, debtor ageing and credit limits, and working-capital data for bankers.' },
+  { title: 'Media & creative', photo: 'ind-media', text: 'Royalties, withholding tax, cross-border fees', more: 'Royalty and licence income, withholding tax on payments to artists and non-residents, and Form 15CA/15CB for foreign fees.' },
+  { title: 'Banks, NBFCs & co-operatives', photo: 'ind-banking', text: 'Statutory, concurrent and branch audits', more: 'Branch and concurrent audits, income recognition and asset classification checks, and regulatory returns.' },
+  { title: 'Professionals & consultants', photo: 'ind-professionals', text: 'Presumptive tax, advance tax, books', more: 'Choosing between presumptive and regular taxation, advance-tax instalments, GST on professional fees and simple, usable books.' },
+  { title: 'Non-profits & institutions', photo: 'ngos-trusts-section-8', text: 'Exemptions, CSR and FCRA', more: 'Exemption registrations, application-of-income tracking, CSR utilisation certificates and FCRA returns.' }
 ];
 
 export const processSteps = [

@@ -1,5 +1,6 @@
 // Shared layout + components. All internal links are written root-absolute ("/services/")
 // and rewritten to relative paths by build.mjs, so the site works at any base path.
+import { readFileSync } from 'node:fs';
 import { icon, mark } from './icons.mjs';
 import { esc } from './markdown.mjs';
 import { services } from '../../content/services.mjs';
@@ -23,6 +24,18 @@ export const RESOURCES = [
   { label: 'Glossary', href: '/glossary/', text: 'AIS to Virtual CFO, in plain words', icon: 'book' },
   { label: 'FAQs', href: '/faq/', text: 'How we work, answered', icon: 'chat' }
 ];
+
+/* ---------- photographs ----------
+   Stock photographs (CC0) live in src/assets/img/photos/<key>-{480,960}.{webp,jpg}; content/photos.json holds
+   alt text and credits. photo() returns a <span> so it is valid inside a card link. */
+export const PHOTOS = JSON.parse(readFileSync(new URL('../../content/photos.json', import.meta.url), 'utf8'));
+export function photo(key, { sizes = '(max-width: 680px) 100vw, (max-width: 1100px) 50vw, 33vw', cls = '', alt, eager = false, wipe = false, parallax = false } = {}) {
+  const p = PHOTOS[key];
+  if (!p) return '';
+  const b = `/assets/img/photos/${key}`;
+  const set = (ext) => `${b}-480.${ext} 480w, ${b}-960.${ext} 960w`;
+  return `<span class="ph${cls ? ' ' + cls : ''}"${wipe ? ' data-wipe' : ''}${parallax ? ' data-parallax' : ''}><picture><source type="image/webp" srcset="${set('webp')}" sizes="${sizes}"><img src="${b}-960.jpg" srcset="${set('jpg')}" sizes="${sizes}" alt="${esc(alt === undefined ? p.alt : alt)}" width="${p.width}" height="${p.height}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async"></picture></span>`;
+}
 
 const fmtDate = (iso) => new Date(iso + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 export { fmtDate };
@@ -51,26 +64,32 @@ export function breadcrumbs(crumbs) {
   </ol></nav>`;
 }
 
-export function pageHero({ eyebrow: eb, title, lede = '', crumbs = [], dark = false, extra = '', num = '' }) {
-  return `<section class="page-hero${dark ? ' sheet sheet--dark' : ''}"${dark ? ' data-theme="dark"' : ''}>
-    ${dark ? '<div class="page-hero__glow" aria-hidden="true"></div>' : ''}
-    <div class="wrap">
-      ${breadcrumbs(crumbs)}
-      <div class="page-hero__grid">
+export function pageHero({ eyebrow: eb, title, lede = '', crumbs = [], dark = false, extra = '', num = '', image = '' }) {
+  const numEl = num ? `<!--md:skip--><p class="page-hero__num" aria-hidden="true">${num}</p><!--/md:skip-->` : '';
+  const main = `<div class="page-hero__grid">
         <div>
           ${eb ? eyebrow(eb) : ''}
           <h1 class="h1" data-split>${title}</h1>
         </div>
-        ${num ? `<!--md:skip--><p class="page-hero__num" aria-hidden="true">${num}</p><!--/md:skip-->` : ''}
+        ${image ? '' : numEl}
       </div>
       ${lede ? `<p class="lede page-hero__lede" data-reveal>${lede}</p>` : ''}
-      ${extra}
+      ${extra}`;
+  return `<section class="page-hero${dark ? ' sheet sheet--dark' : ''}${image ? ' page-hero--img' : ''}"${dark ? ' data-theme="dark"' : ''}>
+    ${dark ? '<div class="page-hero__glow" aria-hidden="true"></div>' : ''}
+    <div class="wrap">
+      ${breadcrumbs(crumbs)}
+      ${image ? `<div class="page-hero__cols">
+        <div class="page-hero__main">${main}</div>
+        <!--md:skip--><div class="page-hero__media">${photo(image, { sizes: '(max-width: 900px) 100vw, 42vw', alt: '', eager: true, wipe: true, parallax: true })}${num ? `<p class="page-hero__num" aria-hidden="true">${num}</p>` : ''}</div><!--/md:skip-->
+      </div>` : main}
     </div>
   </section>`;
 }
 
 export function serviceCard(s, { dark = true } = {}) {
-  return `<a class="card card--link spot${dark ? ' card--dark' : ''}" href="/services/${s.slug}/" data-reveal>
+  return `<a class="card card--link card--photo spot${dark ? ' card--dark' : ''}" href="/services/${s.slug}/" data-reveal>
+    ${photo(s.slug, { cls: 'card__ph', alt: '', sizes: '(max-width: 680px) 100vw, (max-width: 1100px) 50vw, 25vw' })}
     <span class="card__top"><span class="card__num">${s.num}</span>${icon(s.icon, 'card__icon')}</span>
     <span class="card__title">${esc(s.title)}</span>
     <span class="card__text">${esc(s.short)}</span>
@@ -81,6 +100,7 @@ export function serviceCard(s, { dark = true } = {}) {
 export function postCard(p) {
   return `<article class="post-card spot" data-reveal data-category="${esc(p.category)}">
     <a class="post-card__link" href="${p.path}">
+      ${photo(p.slug, { cls: 'post-card__ph', alt: '' })}
       <p class="post-card__meta"><span class="chip chip--sm">${esc(p.category)}</span><span>${p.readingTime} min read</span></p>
       <h3 class="post-card__title">${esc(p.title)}</h3>
       <p class="post-card__text">${esc(p.description)}</p>
@@ -98,8 +118,9 @@ export function faqList(faqs) {
   </div>`;
 }
 
-export function ctaBand({ title = 'Let us understand your business, and how we can <em>help.</em>', text = 'Tell us about your entities, your current filings and what is on your mind. A partner will respond.', label = 'Start a conversation', href = '/contact/' } = {}) {
-  return `<!--md:skip--><section class="cta sheet sheet--dark" data-theme="dark">
+export function ctaBand({ title = 'Let us understand your business, and how we can <em>help.</em>', text = 'Tell us about your entities, your current filings and what is on your mind. A partner will respond.', label = 'Start a conversation', href = '/contact/', image = '' } = {}) {
+  return `<!--md:skip--><section class="cta sheet sheet--dark${image ? ' cta--img' : ''}" data-theme="dark">
+    ${image ? `<div class="cta__bg" aria-hidden="true">${photo(image, { sizes: '100vw', alt: '', parallax: true })}</div>` : ''}
     <div class="cta__orb" aria-hidden="true"></div>
     <div class="wrap cta__inner">
       ${eyebrow('Talk to us')}

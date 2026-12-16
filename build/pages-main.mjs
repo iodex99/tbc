@@ -1,5 +1,5 @@
 // Page renderers: home, about, services, who we serve, industries, approach.
-import { esc, icon, eyebrow, btn, linkArrow, sectionHead, pageHero, serviceCard, postCard, faqList, ctaBand, faqSchema } from './lib/templates.mjs';
+import { esc, icon, eyebrow, btn, linkArrow, sectionHead, pageHero, serviceCard, postCard, faqList, ctaBand, faqSchema, photo } from './lib/templates.mjs';
 import { services } from '../content/services.mjs';
 import * as F from '../content/firm.mjs';
 import * as CAL from '../content/calendar.mjs';
@@ -144,6 +144,7 @@ export function home({ cfg, posts }) {
         <p>Every engagement is partner-led and governed by the ICAI Code of Ethics: independent in judgement, confidential by default and planned around statutory deadlines.</p>
         <p>We work with owner-managed businesses, start-ups, professionals, NRIs, trusts and growing companies.</p>
         <p class="intro__links">${linkArrow('About the firm', '/about/')}</p>
+        ${photo('home-firm', { cls: 'intro__ph', alt: '', sizes: '(max-width: 860px) 100vw, 40vw', wipe: true, parallax: true })}
       </div>
       <ul class="facts" data-stagger>
         <li class="fact" data-reveal><span class="fact__n" data-count="8">8</span><span class="fact__l">Practice areas</span></li>
@@ -222,20 +223,24 @@ export function home({ cfg, posts }) {
       <p class="split-head__aside" data-reveal>${linkArrow('Who we serve', '/who-we-serve/')}</p>
     </div>
     <div class="grid cols-4" data-stagger>
-      ${F.clientGroups.map((g) => `<a class="card card--link card--group spot" href="/who-we-serve/#${g.slug}" data-reveal>
+      ${F.clientGroups.map((g) => `<a class="card card--link card--group card--photo spot" href="/who-we-serve/#${g.slug}" data-reveal>
+        ${photo(g.slug, { cls: 'card__ph', alt: '', sizes: '(max-width: 680px) 100vw, (max-width: 1100px) 50vw, 25vw' })}
         <span class="card__top"><span class="card__num">${g.num}</span>${icon(g.icon, 'card__icon')}</span>
         <span class="card__title">${g.title}</span>
         <ul class="ticks">${g.points.map((p) => `<li>${p}</li>`).join('')}</ul>
         <span class="card__go" aria-hidden="true">${icon('arrow-up-right')}</span>
       </a>`).join('')}
     </div>
-    <div class="sectors" data-reveal>
+    <div class="sectors sectors--reel" data-reveal>
       <p class="sectors__label">Sector knowledge that shortens every conversation</p>
-      <ul class="sectors__list">
-        ${F.industries.map((i) => `<li><a class="chip" href="/industries/">${i.title}</a></li>`).join('')}
-      </ul>
+      <p class="sectors__aside">${linkArrow('All twelve sectors', '/industries/')}</p>
     </div>
   </div>
+  <!--md:skip--><div class="reel" data-reel>
+    ${[0, 6].map((start) => `<ul class="reel__track" data-reel-track>
+      ${F.industries.slice(start, start + 6).map((i, n) => `<li class="reel__item"><a href="/industries/">${photo(i.photo, { cls: 'reel__ph', alt: '', sizes: '(max-width: 680px) 72vw, 31vw' })}<span class="reel__cap"><span class="reel__n">${String(start + n + 1).padStart(2, '0')}</span>${i.title}</span></a></li>`).join('')}
+    </ul>`).join('')}
+  </div><!--/md:skip-->
 </section>
 
 ${mottoSection()}
@@ -281,7 +286,7 @@ ${mottoSection()}
   </div>
 </section>
 
-${ctaBand()}
+${ctaBand({ image: 'home-band' })}
 ${calData()}`;
 
   return {
@@ -366,7 +371,7 @@ export function about({ cfg }) {
   const initials = (n) => n.replace(/^CA\s+/i, '').split(/\s+/).map((w) => w[0]).slice(0, 2).join('');
 
   const body = `
-${pageHero({ eyebrow: 'About the firm', title: 'A partner-led chartered accountancy <em>practice</em>', lede: 'The Bassein Consultancy is a firm of Chartered Accountants providing audit and assurance, direct and indirect taxation, corporate compliance, accounting and advisory services.', crumbs: [{ label: 'About' }] })}
+${pageHero({ eyebrow: 'About the firm', title: 'A partner-led chartered accountancy <em>practice</em>', lede: 'The Bassein Consultancy is a firm of Chartered Accountants providing audit and assurance, direct and indirect taxation, corporate compliance, accounting and advisory services.', crumbs: [{ label: 'About' }], image: 'page-about' })}
 
 <section class="section section--flush-top">
   <div class="wrap about-intro">
@@ -459,7 +464,7 @@ ${ctaBand()}`;
 /* ---------- services index ---------- */
 export function servicesIndex({ cfg }) {
   const body = `
-${pageHero({ eyebrow: 'Services', title: 'Eight practice areas, one <em>accountable</em> team', lede: 'From the statutory audit to the board pack, the work is organised into eight practice areas and delivered by one team, with a partner accountable for each engagement.', crumbs: [{ label: 'Services' }], dark: true })}
+${pageHero({ eyebrow: 'Services', title: 'Eight practice areas, one <em>accountable</em> team', lede: 'From the statutory audit to the board pack, the work is organised into eight practice areas and delivered by one team, with a partner accountable for each engagement.', crumbs: [{ label: 'Services' }], dark: true, image: 'page-services' })}
 
 <section class="section">
   <div class="wrap">
@@ -515,7 +520,7 @@ export function servicePage(s, { cfg, posts }) {
   const idx = services.indexOf(s);
   const next = services[(idx + 1) % services.length];
   const body = `
-${pageHero({ eyebrow: `Practice area ${s.num} of 08`, title: esc(s.title), lede: esc(s.lede), crumbs: [{ label: 'Services', href: '/services/' }, { label: s.title }], dark: true, num: s.num, extra: `<p class="page-hero__for" data-reveal>${icon('users')}<span>${esc(s.forWhom)}</span></p>` })}
+${pageHero({ eyebrow: `Practice area ${s.num} of 08`, title: esc(s.title), lede: esc(s.lede), crumbs: [{ label: 'Services', href: '/services/' }, { label: s.title }], dark: true, num: s.num, image: s.slug, extra: `<p class="page-hero__for" data-reveal>${icon('users')}<span>${esc(s.forWhom)}</span></p>` })}
 
 <section class="section">
   <div class="wrap svc">
@@ -597,7 +602,7 @@ ${ctaBand({ title: `Talk to a partner about <em>${esc(s.title)}.</em>` })}`;
 /* ---------- who we serve ---------- */
 export function whoWeServe({ cfg, posts }) {
   const body = `
-${pageHero({ eyebrow: 'Who we serve', title: 'Focused support for four <em>client groups</em>', lede: 'We work with owner-managed businesses, start-ups, professionals, NRIs, trusts and growing companies. Four groups have needs distinct enough to deserve their own playbook.', crumbs: [{ label: 'Who we serve' }], extra: `<ul class="jump" data-reveal>${F.clientGroups.map((g) => `<li><a class="chip chip--lg" href="#${g.slug}">${icon(g.icon)}${g.title}</a></li>`).join('')}</ul>` })}
+${pageHero({ eyebrow: 'Who we serve', title: 'Focused support for four <em>client groups</em>', lede: 'We work with owner-managed businesses, start-ups, professionals, NRIs, trusts and growing companies. Four groups have needs distinct enough to deserve their own playbook.', crumbs: [{ label: 'Who we serve' }], image: 'page-who', extra: `<ul class="jump" data-reveal>${F.clientGroups.map((g) => `<li><a class="chip chip--lg" href="#${g.slug}">${icon(g.icon)}${g.title}</a></li>`).join('')}</ul>` })}
 
 <section class="section section--flush-top">
   <div class="wrap groups">
@@ -605,8 +610,8 @@ ${pageHero({ eyebrow: 'Who we serve', title: 'Focused support for four <em>clien
       const post = g.post && posts.find((p) => p.slug === g.post);
       return `<article class="group sheet ${Number(g.num) % 2 ? 'sheet--paper' : 'sheet--dark'}" id="${g.slug}"${Number(g.num) % 2 ? '' : ' data-theme="dark"'}>
         <div class="group__head" data-reveal>
-          <span class="group__num">${g.num}</span>
-          ${icon(g.icon, 'group__icon')}
+          <span class="group__top"><span class="group__num">${g.num}</span>${icon(g.icon, 'group__icon')}</span>
+          ${photo(g.slug, { cls: 'group__ph', alt: '', sizes: '(max-width: 900px) 100vw, 30vw', wipe: true, parallax: true })}
         </div>
         <div class="group__body">
           <h2 class="h2" data-split>${g.title}</h2>
@@ -647,12 +652,13 @@ ${ctaBand()}`;
 /* ---------- industries ---------- */
 export function industries() {
   const body = `
-${pageHero({ eyebrow: 'Industries', title: 'Sector knowledge that <em>shortens</em> every conversation', lede: 'Twelve sectors where we already know the accounting questions, the GST positions and the reports your lenders and regulators expect.', crumbs: [{ label: 'Industries' }] })}
+${pageHero({ eyebrow: 'Industries', title: 'Sector knowledge that <em>shortens</em> every conversation', lede: 'Twelve sectors where we already know the accounting questions, the GST positions and the reports your lenders and regulators expect.', crumbs: [{ label: 'Industries' }], image: 'page-industries' })}
 
 <section class="section section--flush-top">
   <div class="wrap">
     <div class="grid cols-3" data-stagger>
-      ${F.industries.map((i, n) => `<article class="card spot" data-reveal>
+      ${F.industries.map((i, n) => `<article class="card card--photo spot" data-reveal>
+        ${photo(i.photo, { cls: 'card__ph', alt: '' })}
         <span class="card__num">${String(n + 1).padStart(2, '0')}</span>
         <h2 class="card__title">${i.title}</h2>
         <p class="card__kicker">${i.text}</p>
@@ -683,7 +689,7 @@ ${ctaBand()}`;
 /* ---------- approach ---------- */
 export function approach() {
   const body = `
-${pageHero({ eyebrow: 'Approach', title: 'A six-step engagement <em>rhythm</em>', lede: 'The same sequence on every engagement, large or small: understand, diagnose, plan, execute, report and stay ahead.', crumbs: [{ label: 'Approach' }], dark: true, extra: `<ul class="promises promises--hero" data-reveal>${F.processPromises.map((p) => `<li><span class="dot" aria-hidden="true"></span>${p}</li>`).join('')}</ul>` })}
+${pageHero({ eyebrow: 'Approach', title: 'A six-step engagement <em>rhythm</em>', lede: 'The same sequence on every engagement, large or small: understand, diagnose, plan, execute, report and stay ahead.', crumbs: [{ label: 'Approach' }], dark: true, image: 'page-approach', extra: `<ul class="promises promises--hero" data-reveal>${F.processPromises.map((p) => `<li><span class="dot" aria-hidden="true"></span>${p}</li>`).join('')}</ul>` })}
 
 <section class="section">
   <div class="wrap narrow-wide">

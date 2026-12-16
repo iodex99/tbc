@@ -82,3 +82,12 @@ The owner asked for Vercel (14 December 2026). Vercel builds from the uploaded s
 with security and content-type headers set in `vercel.json`. Deploys run only when asked (`vercel deploy --prod`);
 the GitHub repository is not connected, so a push does not publish. The earlier GitHub Pages workflow was removed:
 two hosts serving the same pages would compete in search.
+
+## Stock photographs: CC0, illustrative, no people posed as the firm
+
+The owner asked for free stock images "wherever possible" (16 December 2026). Only CC0 photographs are used, so there
+is no licence condition to track; they are credited on the disclaimer page anyway. Pictures were chosen to show
+objects, places and work (ledgers, warehouses, offices, tools) rather than posed staff or handshakes, because a
+stock face next to the firm's name would imply a person who does not work there. Public figures and politicians were
+excluded. The images carry no `ImageObject` schema and are not used as social images: they illustrate, they are not
+the firm. Applying them did not move `SITE_UPDATED` or page dates, because no content was reviewed.

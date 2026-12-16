@@ -1,5 +1,5 @@
 // Page renderers: calendar, tracker, insights, tools, FAQ, glossary, careers, contact, legal, sitemap, 404.
-import { esc, icon, eyebrow, btn, linkArrow, sectionHead, pageHero, serviceCard, postCard, faqList, ctaBand, faqSchema, fmtDate, RESOURCES } from './lib/templates.mjs';
+import { esc, icon, eyebrow, btn, linkArrow, sectionHead, pageHero, serviceCard, postCard, faqList, ctaBand, faqSchema, fmtDate, RESOURCES, photo, PHOTOS } from './lib/templates.mjs';
 import { services } from '../content/services.mjs';
 import * as F from '../content/firm.mjs';
 import * as CAL from '../content/calendar.mjs';
@@ -15,7 +15,7 @@ const ord = (d) => (d % 10 === 1 && d !== 11 ? 'st' : d % 10 === 2 && d !== 12 ?
 export function calendar({ cfg, posts }) {
   const rel = ['itr-due-dates-31-august-deadline', 'advance-tax-instalments-15-45-75-100', 'gstr-9-9c-year-end-reconciliation-checklist'].map((s) => posts.find((p) => p.slug === s)).filter(Boolean);
   const body = `
-${pageHero({ eyebrow: 'Compliance calendar', title: 'Your statutory year at a <em>glance</em>', lede: 'Income tax, TDS, GST, MCA and payroll due dates for a regular filer, from April to March. Filter by category, see what is due next, or add the dates to your own calendar.', crumbs: [{ label: 'Compliance calendar' }] })}
+${pageHero({ eyebrow: 'Compliance calendar', title: 'Your statutory year at a <em>glance</em>', lede: 'Income tax, TDS, GST, MCA and payroll due dates for a regular filer, from April to March. Filter by category, see what is due next, or add the dates to your own calendar.', crumbs: [{ label: 'Compliance calendar' }], image: 'page-calendar' })}
 
 <section class="section section--flush-top">
   <div class="wrap">
@@ -119,7 +119,7 @@ const trackerActions = {
 
 export function tracker({ cfg, posts }) {
   const body = `
-${pageHero({ eyebrow: 'Regulatory tracker', title: 'India’s compliance rulebook has been <em>rewritten</em> since 2025', lede: 'GST 2.0, four Labour Codes, data-protection rules, a new Income-tax Act and a new filing calendar, all within twenty months. Here is each change, with what to do about it.', crumbs: [{ label: 'Regulatory tracker' }], dark: true })}
+${pageHero({ eyebrow: 'Regulatory tracker', title: 'India’s compliance rulebook has been <em>rewritten</em> since 2025', lede: 'GST 2.0, four Labour Codes, data-protection rules, a new Income-tax Act and a new filing calendar, all within twenty months. Here is each change, with what to do about it.', crumbs: [{ label: 'Regulatory tracker' }], dark: true, image: 'page-tracker' })}
 
 <section class="section">
   <div class="wrap narrow-wide">
@@ -179,7 +179,7 @@ ${ctaBand({ title: 'We turn each change into a dated action list for your <em>bu
 export function insightsIndex({ cfg, posts }) {
   const cats = [...new Set(posts.map((p) => p.category))];
   const body = `
-${pageHero({ eyebrow: 'Insights', title: 'Plain-language guides to what <em>changed</em>, and what to do', lede: 'Working notes on income tax, GST, payroll, company law and cross-border rules, written for owners and finance teams.', crumbs: [{ label: 'Insights' }] })}
+${pageHero({ eyebrow: 'Insights', title: 'Plain-language guides to what <em>changed</em>, and what to do', lede: 'Working notes on income tax, GST, payroll, company law and cross-border rules, written for owners and finance teams.', crumbs: [{ label: 'Insights' }], image: 'page-insights' })}
 
 <section class="section section--flush-top">
   <div class="wrap">
@@ -222,6 +222,7 @@ export function postPage(p, { cfg, posts }) {
       <p class="post__by" data-reveal>By <a href="/about/">The Bassein Consultancy</a>, Chartered Accountants</p>
     </div>
   </header>
+  ${PHOTOS[p.slug] ? `<!--md:skip--><div class="wrap narrow-wide"><figure class="post__cover">${photo(p.slug, { sizes: '(max-width: 1180px) 100vw, 1100px', eager: true, wipe: true, parallax: true })}</figure></div><!--/md:skip-->` : ''}
   <div class="wrap narrow-wide post__grid">
     <!--md:skip-->
     <aside class="toc" aria-label="On this page">
@@ -298,7 +299,7 @@ export function toolsIndex() {
     { href: '/compliance-calendar/', icon: 'calendar', title: 'Compliance calendar', text: 'Every statutory due date for a regular filer, month by month, with category filters and a calendar download.' }
   ];
   const body = `
-${pageHero({ eyebrow: 'Tools', title: 'Small tools for <em>everyday</em> numbers', lede: 'Free, private calculators that run entirely in your browser. Nothing you type is sent anywhere.', crumbs: [{ label: 'Tools' }] })}
+${pageHero({ eyebrow: 'Tools', title: 'Small tools for <em>everyday</em> numbers', lede: 'Free, private calculators that run entirely in your browser. Nothing you type is sent anywhere.', crumbs: [{ label: 'Tools' }], image: 'page-tools' })}
 <section class="section section--flush-top">
   <div class="wrap">
     <div class="grid cols-3" data-stagger>
@@ -443,7 +444,7 @@ ${ctaBand()}`;
 export function faq({ cfg }) {
   const all = faqGroups.flatMap((g) => g.items);
   const body = `
-${pageHero({ eyebrow: 'FAQs', title: 'Questions we are asked <em>most</em>', lede: 'About the firm, how an engagement runs, and the compliance changes of 2026 and 2027.', crumbs: [{ label: 'FAQs' }] })}
+${pageHero({ eyebrow: 'FAQs', title: 'Questions we are asked <em>most</em>', lede: 'About the firm, how an engagement runs, and the compliance changes of 2026 and 2027.', crumbs: [{ label: 'FAQs' }], image: 'page-faq' })}
 <section class="section section--flush-top">
   <div class="wrap narrow">
     ${faqGroups.map((g) => `<div class="faq-group">
@@ -462,7 +463,7 @@ export function glossaryPage({ cfg }) {
   const sorted = [...glossary].sort((a, b) => a.term.localeCompare(b.term, 'en', { sensitivity: 'base' }));
   const letters = [...new Set(sorted.map((g) => g.term[0].toUpperCase()))];
   const body = `
-${pageHero({ eyebrow: 'Glossary', title: 'Compliance terms, in <em>plain</em> words', lede: `${sorted.length} terms that appear in returns, notices and audit reports, each defined in a sentence or two.`, crumbs: [{ label: 'Glossary' }] })}
+${pageHero({ eyebrow: 'Glossary', title: 'Compliance terms, in <em>plain</em> words', lede: `${sorted.length} terms that appear in returns, notices and audit reports, each defined in a sentence or two.`, crumbs: [{ label: 'Glossary' }], image: 'page-glossary' })}
 <section class="section section--flush-top">
   <div class="wrap narrow-wide">
     <div class="gloss-bar" data-reveal>
@@ -493,7 +494,7 @@ ${ctaBand()}`;
 /* ---------- careers ---------- */
 export function careers() {
   const body = `
-${pageHero({ eyebrow: 'Careers', title: 'Work where every file gets a second <em>review</em>', lede: 'We are a partner-led practice across eight areas of audit, tax and advisory. People who join us work close to partners and close to clients.', crumbs: [{ label: 'Careers' }], dark: true })}
+${pageHero({ eyebrow: 'Careers', title: 'Work where every file gets a second <em>review</em>', lede: 'We are a partner-led practice across eight areas of audit, tax and advisory. People who join us work close to partners and close to clients.', crumbs: [{ label: 'Careers' }], dark: true, image: 'page-careers' })}
 <section class="section">
   <div class="wrap">
     ${sectionHead({ eyebrow: 'Who we look for', title: 'Three ways to <em>join</em>' })}
@@ -533,7 +534,7 @@ export function contact({ cfg }) {
   ].filter(Boolean);
   const connected = Boolean(cfg.formEndpoint || f.email);
   const body = `
-${pageHero({ eyebrow: 'Contact', title: 'We would be glad to understand your <em>business</em>', lede: 'Tell us about your entities, your current filings and what is on your mind. Every query is acknowledged within one working day.', crumbs: [{ label: 'Contact' }], dark: true })}
+${pageHero({ eyebrow: 'Contact', title: 'We would be glad to understand your <em>business</em>', lede: 'Tell us about your entities, your current filings and what is on your mind. Every query is acknowledged within one working day.', crumbs: [{ label: 'Contact' }], dark: true, image: 'page-contact' })}
 <section class="section">
   <div class="wrap contact">
     <div class="contact__side">
@@ -625,7 +626,12 @@ export function disclaimer() {
 <h2>Third-party names and links</h2>
 <p>Product and platform names mentioned on the website are trademarks of their respective owners and are referred to for identification only. Links to other websites are provided for convenience; the firm is not responsible for their content.</p>
 <h2>Copyright</h2>
-<p>The content of this website belongs to The Bassein Consultancy. It may be quoted with attribution and a link to the source page.</p>`);
+<p>The content of this website belongs to The Bassein Consultancy, except the photographs listed below. It may be quoted with attribution and a link to the source page.</p>
+<h2 id="photo-credits">Photographs</h2>
+<p>Photographs on this website are stock images released under the Creative Commons CC0 1.0 public-domain dedication. They are illustrative only: they do not show the firm, its people, its offices or its clients. Credit is given below although the licence does not require it.</p>
+<ul class="credits">
+${Object.values(Object.fromEntries(Object.values(PHOTOS).map((c) => [c.url, c]))).map((c) => `  <li><a href="${esc(c.url)}" rel="nofollow">${esc(c.title)}</a>${c.creator ? `, ${esc(c.creator)}` : ''} (${esc(c.source)}, ${esc(c.license)})</li>`).join('\n')}
+</ul>`);
 }
 
 /* ---------- sitemap (HTML) ---------- */

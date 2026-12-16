@@ -97,6 +97,15 @@ for (const f of htmlFiles) {
     if (!existsSync(target)) { err(name, `broken link: ${raw}`); continue; }
     if (hash && target.endsWith('.html') && !idsOf.get(target)?.has(decodeURIComponent(hash))) err(name, `broken anchor: ${raw}`);
   }
+  // ---- responsive image candidates ----
+  if (!is404) for (const m of html.matchAll(/\ssrcset="([^"]*)"/g)) {
+    for (const cand of m[1].split(',')) {
+      const url = cand.trim().split(/\s+/)[0];
+      if (!url || /^(https?:|data:)/.test(url)) continue;
+      links++;
+      if (!existsSync(resolve(dirname(f), url))) err(name, `srcset file not found: ${url}`);
+    }
+  }
 }
 
 // ---- site-level files ----

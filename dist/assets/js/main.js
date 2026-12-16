@@ -48,7 +48,7 @@
       setTimeout(() => { el.removeAttribute('data-reveal'); el.style.removeProperty('--i'); }, 1100 + delay);
     }
   };
-  const revealables = $$('[data-reveal], [data-split]');
+  const revealables = $$('[data-reveal], [data-split], [data-wipe]');
   if (reduced || !('IntersectionObserver' in window)) revealables.forEach((el) => el.classList.add('is-in'));
   else {
     const io = new IntersectionObserver((entries) => {
@@ -115,6 +115,10 @@
   const collectDark = () => { darkEls = $$('[data-theme="dark"]').filter((el) => !el.closest('[data-header]') && !el.closest('dialog')); };
   let lastY = scrollY, ticking = false, menuOpen = false;
 
+  // photographs: inner parallax, and two rows of sector photos that drift in opposite directions
+  const parallax = reduced ? [] : $$('[data-parallax]');
+  const reels = reduced ? [] : $$('[data-reel]').map((el) => { el.classList.add('is-driven'); return { el, rows: $$('[data-reel-track]', el) }; });
+
   function frame() {
     ticking = false;
     const y = scrollY, vh = innerHeight, max = Math.max(1, doc.scrollHeight - vh);
@@ -163,6 +167,22 @@
       const active = Math.min(pin.steps.length - 1, Math.floor(p * (pin.steps.length - 1) + 0.72));
       if (active !== pin.active) { pin.steps.forEach((s, i) => s.classList.toggle('is-active', i === active)); pin.active = active; }
     }
+    parallax.forEach((el) => {
+      const r = el.getBoundingClientRect();
+      if (r.bottom < 0 || r.top > vh) return;
+      const p = (r.top + r.height / 2 - vh / 2) / (vh / 2 + r.height / 2);
+      el.style.setProperty('--py', `${(p * r.height * -0.07).toFixed(1)}px`);
+    });
+    reels.forEach(({ el, rows }) => {
+      const r = el.getBoundingClientRect();
+      if (r.bottom < -100 || r.top > vh + 100) return;
+      const p = clamp((vh - r.top) / (vh + r.height));
+      rows.forEach((row, i) => {
+        const range = Math.max(0, row.offsetWidth - el.clientWidth);
+        const x = i % 2 ? -range * (1 - p) : -range * p;
+        row.style.transform = `translate3d(${x.toFixed(1)}px,0,0)`;
+      });
+    });
     lastY = y;
   }
   const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(frame); } };

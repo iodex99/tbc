@@ -33,8 +33,8 @@ node tests/sweep.mjs http://localhost:4174/tbc
 node tests/interact.mjs http://localhost:4174/tbc
 ```
 
-- `sweep.mjs [baseUrl] [screenshotDir] [names|all]` reports console errors, failed requests, horizontal overflow and
-  reveal elements that never become visible. Pass page names (for example `home,contact`) or `all` as the third
+- `sweep.mjs [baseUrl] [screenshotDir] [names|all]` reports console errors, failed requests, horizontal overflow,
+  reveal elements that never become visible and photos whose wipe reveal never ran. Pass page names (for example `home,contact`) or `all` as the third
   argument to save screenshots. The 404 page links to the base path of `siteUrl` (now `/`), so test at a root-level
   server; under a sub-path only the 404 page reports missing assets.
 - Both scripts also run against the live site: `node tests/sweep.mjs https://tbc-henna.vercel.app`.
@@ -43,3 +43,6 @@ node tests/interact.mjs http://localhost:4174/tbc
   motion and a no-JavaScript pass. Some checks depend on today's date (the current month is highlighted).
 
 Screenshots go to `test-results/`, which is ignored by git.
+
+On Windows, Git Bash rewrites arguments that start with `/` into Windows paths. Set `MSYS_NO_PATHCONV=1` before
+passing page paths, and give `PLAYWRIGHT_CORE` and `CHROME_PATH` as `C:/...` paths.

@@ -2,6 +2,36 @@
 
 Newest first. One entry per working session: what changed, and the test results at the end of it.
 
+## 2026-12-16 — Stock photographs
+
+**Changed**
+
+- 50 CC0 stock photographs (Openverse: StockSnap, rawpixel, Flickr public-domain uploads), cropped to 3:2, lightly
+  desaturated, metadata stripped, served as 480 and 960 px WebP with JPEG fallback (WebP about 47 kB at 960 px).
+  Registry with alt text and credits in `content/photos.json`; credits listed on the disclaimer page.
+- Where: two-column page heroes with a photo on 21 pages (each service page shows its number over its photo), photos
+  on service, article, client-group and industry cards, article covers, the client-group panels, the home intro,
+  and a photo behind the home call-to-action.
+- New home effect: the sector chips became two rows of sector photos that drift in opposite directions as the page
+  scrolls. Photos wipe in from the bottom as they enter view and move with a slow parallax; card photos zoom on
+  hover. All of it is off under reduced motion, and without JavaScript the photos are static and the reel scrolls
+  by hand.
+- `npm run check` now verifies every `srcset` file. `tests/sweep.mjs` now flags photos whose wipe never ran.
+- Fixed during testing: a photo clipped to nothing by its own `clip-path` never counts as intersecting in Chrome,
+  so the wipe now clips the inner `<picture>`.
+- No content was reviewed, so `SITE_UPDATED` and page dates are unchanged (see `docs/DECISIONS.md`).
+
+**Test results**
+
+- `npm test`: 40 pages, 4,889 internal links and image files (including every `srcset` candidate). 0 errors,
+  0 warnings.
+- `tests/sweep.mjs` locally: 40 pages at 1440 px and 390 px. No console errors, failed requests or horizontal
+  overflow.
+- `tests/interact.mjs` locally: 56 passed, 0 failed (including reduced motion and no-JavaScript passes).
+- Screenshots checked at 1440 px and 390 px: home (intro, service cards, sector reel, call-to-action), a service
+  page, industries, insights, an article, who we serve, contact.
+- Not deployed in this session.
+
 ## 2026-12-14 — Partner photo
 
 **Changed**
