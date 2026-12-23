@@ -6,7 +6,8 @@
   "outputDirectory": "dist",
   "trailingSlash": true,
   "redirects": [
-    { "source": "/services/audit-assurance/:file*", "destination": "/services/", "permanent": true }
+    { "source": "/services/audit-assurance/", "destination": "/services/", "permanent": true },
+    { "source": "/services/audit-assurance/:file+", "destination": "/services/", "permanent": true }
   ],
   "headers": [
     {
