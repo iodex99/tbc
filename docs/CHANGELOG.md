@@ -20,6 +20,7 @@ Newest first. One entry per working session: what changed, and the test results 
 - `tests/sweep.mjs` locally: 39 pages at 1440 px and 390 px, no problems.
 - `tests/interact.mjs` locally: 56 passed, 0 failed (reduced motion and no-JavaScript included).
 - Home page on integrated graphics (Intel UHD): 54 frames a second idle, 48 while scrolling. Not measured on a phone.
+- Deployed to https://tbc-henna.vercel.app; `tests/sweep.mjs` against the live site: 39 pages at both sizes, no problems.
 
 ## 2026-12-23 — Redesign, new logo, Audit & Assurance removed, People hidden
 
