@@ -3,7 +3,7 @@
 import { readFileSync } from 'node:fs';
 import { icon, mark } from './icons.mjs';
 import { esc } from './markdown.mjs';
-import { services } from '../../content/services.mjs';
+import { services, countWord } from '../../content/services.mjs';
 
 export { esc, icon, mark };
 
@@ -34,17 +34,20 @@ export function photo(key, { sizes = '(max-width: 680px) 100vw, (max-width: 1100
   if (!p) return '';
   const b = `/assets/img/photos/${key}`;
   const set = (ext) => `${b}-480.${ext} 480w, ${b}-960.${ext} 960w`;
-  return `<span class="ph${cls ? ' ' + cls : ''}"${wipe ? ' data-wipe' : ''}${parallax ? ' data-parallax' : ''}><picture><source type="image/webp" srcset="${set('webp')}" sizes="${sizes}"><img src="${b}-960.jpg" srcset="${set('jpg')}" sizes="${sizes}" alt="${esc(alt === undefined ? p.alt : alt)}" width="${p.width}" height="${p.height}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async"></picture></span>`;
+  return `<span class="ph${cls ? ' ' + cls : ''}"${wipe ? ' data-wipe' : ''}${parallax ? ' data-parallax' : ''}${alt === '' ? ' aria-hidden="true"' : ''}><picture><source type="image/webp" srcset="${set('webp')}" sizes="${sizes}"><img src="${b}-960.jpg" srcset="${set('jpg')}" sizes="${sizes}" alt="${esc(alt === undefined ? p.alt : alt)}" width="${p.width}" height="${p.height}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async"></picture></span>`;
 }
 
 const fmtDate = (iso) => new Date(iso + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 export { fmtDate };
 
 /* ---------- small components ---------- */
-export const eyebrow = (text, cls = '') => `<p class="eyebrow${cls ? ' ' + cls : ''}"><span class="dot" aria-hidden="true"></span>${text}</p>`;
+export const eyebrow = (text, cls = '') => `<p class="eyebrow${cls ? ' ' + cls : ''}"><span class="tri" aria-hidden="true"></span>${text}</p>`;
 
-export const btn = (label, href, variant = 'red', ic = 'arrow-right') =>
+export const btn = (label, href, variant = 'primary', ic = 'arrow-right') =>
   `<a class="btn btn--${variant}" href="${href}" data-magnetic><span>${label}</span>${ic ? icon(ic) : ''}</a>`;
+
+/* A display word whose end dissolves in a diagonal motion blur. Decorative: wrap it in aria-hidden. */
+export const smear = (word, cls = '') => `<span class="smear${cls ? ' ' + cls : ''}" data-text="${word}">${word}</span>`;
 
 export const linkArrow = (label, href) => `<a class="link-arrow" href="${href}"><span>${label}</span>${icon('arrow-right')}</a>`;
 
@@ -64,7 +67,7 @@ export function breadcrumbs(crumbs) {
   </ol></nav>`;
 }
 
-export function pageHero({ eyebrow: eb, title, lede = '', crumbs = [], dark = false, extra = '', num = '', image = '' }) {
+export function pageHero({ eyebrow: eb, title, lede = '', crumbs = [], extra = '', num = '', image = '' }) {
   const numEl = num ? `<!--md:skip--><p class="page-hero__num" aria-hidden="true">${num}</p><!--/md:skip-->` : '';
   const main = `<div class="page-hero__grid">
         <div>
@@ -75,8 +78,8 @@ export function pageHero({ eyebrow: eb, title, lede = '', crumbs = [], dark = fa
       </div>
       ${lede ? `<p class="lede page-hero__lede" data-reveal>${lede}</p>` : ''}
       ${extra}`;
-  return `<section class="page-hero${dark ? ' sheet sheet--dark' : ''}${image ? ' page-hero--img' : ''}"${dark ? ' data-theme="dark"' : ''}>
-    ${dark ? '<div class="page-hero__glow" aria-hidden="true"></div>' : ''}
+  return `<section class="page-hero sheet sheet--dark${image ? ' page-hero--img' : ''}" data-theme="dark">
+    <div class="aurora" aria-hidden="true"></div>
     <div class="wrap">
       ${breadcrumbs(crumbs)}
       ${image ? `<div class="page-hero__cols">
@@ -87,24 +90,64 @@ export function pageHero({ eyebrow: eb, title, lede = '', crumbs = [], dark = fa
   </section>`;
 }
 
-export function serviceCard(s, { dark = true } = {}) {
-  return `<a class="card card--link card--photo spot${dark ? ' card--dark' : ''}" href="/services/${s.slug}/" data-reveal>
-    ${photo(s.slug, { cls: 'card__ph', alt: '', sizes: '(max-width: 680px) 100vw, (max-width: 1100px) 50vw, 25vw' })}
-    <span class="card__top"><span class="card__num">${s.num}</span>${icon(s.icon, 'card__icon')}</span>
+export function serviceCard(s) {
+  return `<a class="card card--link card--photo spot" href="/services/${s.slug}/" data-reveal>
+    ${photo(s.slug, { cls: 'card__ph', alt: '', sizes: '(max-width: 680px) 100vw, (max-width: 1100px) 50vw, 33vw' })}
+    <span class="card__top"><span class="tri" aria-hidden="true"></span><span class="card__num">${s.num}</span></span>
     <span class="card__title">${esc(s.title)}</span>
     <span class="card__text">${esc(s.short)}</span>
-    <span class="card__go" aria-hidden="true">${icon('arrow-up-right')}</span>
+    <span class="card__go" aria-hidden="true">${icon('arrow-right')}</span>
   </a>`;
+}
+
+/* All practice areas on a dark section: the first is a large gradient card, the rest are small white ones that
+   show their photograph on hover. The grid is drawn for one large and six small cards. */
+export function serviceBento() {
+  const [first, ...rest] = services;
+  return `<div class="bento" data-stagger>
+    <a class="bento__card bento__card--lead" href="/services/${first.slug}/" data-reveal>
+      <span class="bento__num">${first.num}</span>
+      <span class="tri" aria-hidden="true"></span>
+      <span class="bento__title">${esc(first.title)}</span>
+      <span class="bento__text">${esc(first.lede)}</span>
+      <span class="bento__foot"><span class="caps-link">Explore more</span><span class="round" aria-hidden="true">${icon('arrow-right')}</span></span>
+    </a>
+    ${rest.map((s) => `<a class="bento__card" href="/services/${s.slug}/" data-reveal>
+      ${photo(s.slug, { cls: 'bento__ph', alt: '', sizes: '(max-width: 680px) 100vw, 22vw' })}
+      <span class="bento__num">${s.num}</span>
+      <span class="tri" aria-hidden="true"></span>
+      <span class="bento__title">${esc(s.title)}</span>
+      <span class="bento__text">${esc(s.short)}</span>
+      <span class="round" aria-hidden="true">${icon('arrow-right')}</span>
+    </a>`).join('')}
+  </div>`;
 }
 
 export function postCard(p) {
   return `<article class="post-card spot" data-reveal data-category="${esc(p.category)}">
     <a class="post-card__link" href="${p.path}">
       ${photo(p.slug, { cls: 'post-card__ph', alt: '' })}
-      <p class="post-card__meta"><span class="chip chip--sm">${esc(p.category)}</span><span>${p.readingTime} min read</span></p>
+      <p class="post-card__meta"><span>${esc(p.category)}</span><span>${p.readingTime} min read</span></p>
       <h3 class="post-card__title">${esc(p.title)}</h3>
       <p class="post-card__text">${esc(p.description)}</p>
-      <span class="post-card__foot"><time datetime="${p.date}">${fmtDate(p.date)}</time><span class="post-card__go" aria-hidden="true">${icon('arrow-right')}</span></span>
+      <span class="post-card__foot"><time datetime="${p.date}">${fmtDate(p.date)}</time><span class="round" aria-hidden="true">${icon('arrow-right')}</span></span>
+    </a>
+  </article>`;
+}
+
+/* The same article as a wide row: topic, picture, title. Used on the home page and the insights index. */
+export function postRow(p) {
+  return `<article class="post-card post-card--row" data-reveal data-category="${esc(p.category)}">
+    <a class="post-card__link" href="${p.path}">
+      <p class="post-card__meta"><span>${esc(p.category)}</span><time datetime="${p.date}">${fmtDate(p.date)}</time></p>
+      ${photo(p.slug, { cls: 'post-card__ph', alt: '', sizes: '(max-width: 760px) 100vw, 300px' })}
+      <div class="post-card__body">
+        <h3 class="post-card__title">${esc(p.title)}</h3>
+        <p class="post-card__text">${esc(p.description)}</p>
+        <p class="post-card__time">${p.readingTime} min read</p>
+        <span class="post-card__more" aria-hidden="true"><span>Read the guide</span>${icon('arrow-right')}</span>
+      </div>
+      <span class="tri" aria-hidden="true"></span>
     </a>
   </article>`;
 }
@@ -118,16 +161,15 @@ export function faqList(faqs) {
   </div>`;
 }
 
-export function ctaBand({ title = 'Let us understand your business, and how we can <em>help.</em>', text = 'Tell us about your entities, your current filings and what is on your mind. A partner will respond.', label = 'Start a conversation', href = '/contact/', image = '' } = {}) {
-  return `<!--md:skip--><section class="cta sheet sheet--dark${image ? ' cta--img' : ''}" data-theme="dark">
-    ${image ? `<div class="cta__bg" aria-hidden="true">${photo(image, { sizes: '100vw', alt: '', parallax: true })}</div>` : ''}
+export function ctaBand({ title = 'Let us understand your business, and how we can <em>help.</em>', text = 'Tell us about your entities, your current filings and what is on your mind. A partner will respond.', label = 'Start a conversation', href = '/contact/' } = {}) {
+  return `<!--md:skip--><section class="cta sheet sheet--dark" data-theme="dark">
     <div class="cta__orb" aria-hidden="true"></div>
     <div class="wrap cta__inner">
       ${eyebrow('Talk to us')}
       <h2 class="h1 cta__title" data-split>${title}</h2>
       <p class="lede cta__text" data-reveal>${text}</p>
       <div class="cta__actions" data-reveal>
-        ${btn(label, href, 'red')}
+        ${btn(label, href, 'primary')}
         ${btn('See how we work', '/approach/', 'ghost', '')}
       </div>
     </div>
@@ -140,7 +182,7 @@ function header() {
     <div class="mega__grid">
       ${services.map((s) => `<a class="mega__item" href="/services/${s.slug}/">${icon(s.icon)}<span><strong>${esc(s.title)}</strong><small>${esc(s.short)}</small></span></a>`).join('')}
     </div>
-    <a class="mega__all" href="/services/"><span>All eight practice areas</span>${icon('arrow-right')}</a>
+    <a class="mega__all" href="/services/"><span>All ${countWord(services.length)} practice areas</span>${icon('arrow-right')}</a>
   </div>`;
   const resMenu = `<div class="mega mega--narrow" data-menu-panel>
     <div class="mega__grid">
@@ -151,7 +193,7 @@ function header() {
 <div class="progress" aria-hidden="true"><span data-progress></span></div>
 <header class="site-header" data-header>
   <a class="brand" href="/" aria-label="The Bassein Consultancy, home">
-    <span class="brand__mark">${mark({ top: '#fff' })}</span>
+    <span class="brand__mark">${mark()}</span>
     <span class="brand__name">The Bassein<br>Consultancy</span>
   </a>
   <nav class="nav" aria-label="Primary">
@@ -163,7 +205,7 @@ function header() {
   </nav>
   <div class="header-actions">
     <button class="pill-btn" type="button" data-search-open aria-label="Search the site">${icon('search')}<span class="pill-btn__label">Search</span><kbd>Ctrl K</kbd></button>
-    <a class="btn btn--red btn--sm header-cta" href="/contact/"><span>Contact</span></a>
+    <a class="btn btn--primary btn--sm header-cta" href="/contact/"><span>Get in touch</span></a>
     <button class="pill-btn menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle><span class="menu-toggle__bars" aria-hidden="true"><i></i><i></i></span><span class="sr-only">Menu</span></button>
   </div>
 </header>
@@ -201,15 +243,16 @@ function footer(cfg) {
     addr ? `<li>${icon('pin')}<span>${esc(addr)}</span></li>` : ''
   ].filter(Boolean).join('');
   const social = Object.entries(cfg.social || {}).filter(([, v]) => v).map(([k, v]) => `<a href="${esc(v)}" rel="noopener noreferrer me" target="_blank">${k === 'x' ? 'X' : k[0].toUpperCase() + k.slice(1)}</a>`).join('');
-  return `<footer class="site-footer sheet sheet--dark" data-theme="dark">
+  return `<footer class="site-footer sheet--dark" data-theme="dark">
+  <div class="flare" aria-hidden="true"></div>
   <div class="wrap">
     <div class="footer__top">
       <div class="footer__brand">
         <a class="brand brand--lg" href="/" aria-label="The Bassein Consultancy, home">
-          <span class="brand__mark">${mark({ top: '#fff' })}</span>
+          <span class="brand__mark">${mark()}</span>
           <span class="brand__name">The Bassein<br>Consultancy</span>
         </a>
-        <p class="footer__desc">Chartered Accountants. Audit and assurance, direct and indirect tax, corporate compliance and advisory, led by partners from the first meeting to the final sign-off.</p>
+        <p class="footer__desc">Chartered Accountants. Direct and indirect tax, corporate compliance, accounting and advisory, led by partners from the first meeting to the final sign-off.</p>
         ${contactBits ? `<ul class="footer__contact">${contactBits}</ul>` : `<p class="footer__contact-link">${linkArrow('Contact the firm', '/contact/')}</p>`}
         ${social ? `<p class="footer__social">${social}</p>` : ''}
       </div>
@@ -240,7 +283,7 @@ function footer(cfg) {
         </ul>
       </nav>
     </div>
-    <p class="footer__word" aria-hidden="true"><span>The Bassein Consultancy</span></p>
+    <p class="footer__word" aria-hidden="true">${smear('Bassein')}</p>
     <p class="footer__disclaimer">This website is provided for information only, in line with the ICAI Code of Ethics. It is not an offer, a solicitation or professional advice. Regulatory dates and figures are as published at the time of writing; verify against the latest notifications before relying on them.</p>
     <div class="footer__bottom">
       <p>© ${cfg.year} The Bassein Consultancy, Chartered Accountants.${f.icaiFrn ? ` ICAI Firm Registration No. ${esc(f.icaiFrn)}.` : ''}</p>
@@ -273,7 +316,7 @@ export function orgSchema(cfg) {
     image: `${url}/assets/img/og/default.jpg`,
     slogan: 'Partner-led, from first meeting to final sign-off',
     areaServed: { '@type': 'Country', name: 'India' },
-    knowsAbout: ['Statutory audit', 'Tax audit', 'Income tax', 'Goods and Services Tax', 'Corporate compliance', 'Accounting', 'Virtual CFO', 'Business valuation', 'Due diligence', 'FEMA', 'NRI taxation', 'Internal audit', 'Forensic accounting'],
+    knowsAbout: ['Income tax', 'Goods and Services Tax', 'Corporate compliance', 'Accounting', 'Virtual CFO', 'Business valuation', 'Due diligence', 'FEMA', 'NRI taxation', 'Internal controls', 'Forensic accounting'],
     memberOf: { '@type': 'Organization', name: 'The Institute of Chartered Accountants of India', url: 'https://www.icai.org/' },
     hasOfferCatalog: {
       '@type': 'OfferCatalog', name: 'Practice areas',
@@ -287,7 +330,7 @@ export function orgSchema(cfg) {
   if (f.hours) o.openingHours = f.hours;
   const same = Object.values(cfg.social || {}).filter(Boolean);
   if (same.length) o.sameAs = same;
-  if (cfg.people?.length) o.employee = cfg.people.map((p) => ({ '@type': 'Person', name: p.name, ...(p.role ? { jobTitle: p.role } : {}), ...(p.photo ? { image: cfg.siteUrl + p.photo } : {}) }));
+  if (cfg.showPeople && cfg.people?.length) o.employee = cfg.people.map((p) => ({ '@type': 'Person', name: p.name, ...(p.role ? { jobTitle: p.role } : {}), ...(p.photo ? { image: cfg.siteUrl + p.photo } : {}) }));
   return o;
 }
 
@@ -338,7 +381,7 @@ export function layout({ cfg, page, body, assets }) {
 <meta name="robots" content="${robots}">
 ${page.is404 ? '' : `<link rel="canonical" href="${url}">`}
 <meta name="author" content="${esc(cfg.name)}">
-<meta name="theme-color" content="#1b2128">
+<meta name="theme-color" content="#05060f">
 <meta name="color-scheme" content="light">
 <meta property="og:type" content="${page.ogType || 'website'}">
 <meta property="og:site_name" content="${esc(cfg.name)}">
@@ -364,7 +407,8 @@ ${cfg.bingSiteVerification ? `<meta name="msvalidate.01" content="${esc(cfg.bing
 ${page.is404 ? '' : `<link rel="alternate" type="text/markdown" href="${page.path}index.md" title="Markdown version of this page">`}
 <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="${esc(cfg.name)} — Insights">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
-<link rel="preload" href="/assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/mona-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/main.css?v=${assets.css}">
 <script>document.documentElement.classList.add('js');</script>
 <script type="application/ld+json">${jsonld}</script>

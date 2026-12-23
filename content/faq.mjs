@@ -3,7 +3,7 @@ export const faqGroups = [
   {
     title: 'About the firm',
     items: [
-      { q: 'What does The Bassein Consultancy do?', a: 'The Bassein Consultancy is a firm of Chartered Accountants providing audit and assurance, direct and indirect taxation, corporate compliance, accounting and advisory services. The work is organised into eight practice areas, from statutory audit and income tax to FEMA, forensic and governance work.' },
+      { q: 'What does The Bassein Consultancy do?', a: 'The Bassein Consultancy is a firm of Chartered Accountants providing direct and indirect taxation, corporate compliance, accounting and advisory services. The work is organised into seven practice areas, from income tax and GST to FEMA, forensic and governance work.' },
       { q: 'Who do you work with?', a: 'Owner-managed businesses, start-ups, professionals, NRIs, trusts and growing companies. We also offer focused support for four groups: start-ups and founders; NRIs and global Indians; NGOs, trusts and Section 8 companies; and families and high-net-worth individuals.' },
       { q: 'What does “partner-led” mean in practice?', a: 'A partner is involved from the first meeting to the final sign-off. Work is carried out by a dedicated team, reviewed by a senior, and every deliverable is reviewed by a partner before it leaves the firm. One partner remains accountable for the engagement throughout.' },
       { q: 'How is the firm regulated?', a: 'Every engagement is governed by the Code of Ethics of the Institute of Chartered Accountants of India (ICAI): integrity, objectivity, professional competence and due care, confidentiality and professional behaviour. This website is provided for information only, in line with that code.' }
@@ -13,12 +13,12 @@ export const faqGroups = [
     title: 'Working with us',
     items: [
       { q: 'How does an engagement begin?', a: 'With a discovery meeting about your business, entities, people and current filings. That is followed by a written compliance health-check and an engagement letter that sets out scope, timelines, owners and a dated calendar. Only then does execution start.' },
-      { q: 'What engagement models do you offer?', a: 'Four: a compliance retainer for businesses that want every filing handled all year; project assignments for defined pieces of work such as an audit, valuation or restructuring; Virtual CFO support for growing companies without a full-time finance head; and advisory on call for owners who want advice before they decide.' },
+      { q: 'What engagement models do you offer?', a: 'Four: a compliance retainer for businesses that want every filing handled all year; project assignments for defined pieces of work such as an incorporation, valuation or restructuring; Virtual CFO support for growing companies without a full-time finance head; and advisory on call for owners who want advice before they decide.' },
       { q: 'How are fees decided?', a: 'Fees depend on the scope, volume and complexity of the work and are agreed in writing in the engagement letter before work begins. In line with professional guidelines, we do not publish fee schedules on this website.' },
       { q: 'How quickly will you respond?', a: 'Every query is acknowledged within one working day. Where a full answer needs research or documents, the acknowledgement says when to expect it.' },
       { q: 'Can you work with clients in other cities or abroad?', a: 'Yes. Documents are exchanged through access-controlled cloud folders, meetings are held online and filings are made on government portals. Returns, refunds and notices for NRIs are handled remotely, end to end.' },
       { q: 'How do you handle our documents and data?', a: 'Documents are exchanged through access-controlled cloud folders instead of loose email attachments, and access is limited to the team working on your engagement. Confidentiality is a professional duty under the ICAI Code of Ethics, and our document handling is aligned with the DPDP Act.' },
-      { q: 'We already have a chartered accountant. How does a change work?', a: 'A change of auditor follows a set professional process. The incoming auditor communicates with the outgoing auditor in writing before accepting the appointment, and the company completes the required resolutions and filings. For non-audit work such as accounting or advisory, a handover of records is usually all that is needed.' }
+      { q: 'We already have a chartered accountant. How does a change work?', a: 'For accounting, tax and compliance work, a handover of records is usually all that is needed. We agree a list of documents with you, review past filings during the health-check and set out any open points in writing before we take over.' }
     ]
   },
   {

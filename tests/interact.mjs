@@ -56,7 +56,7 @@ const newPage = async (ctx, path) => { const p = await ctx.newPage(); p.on('page
   await p.keyboard.press('Escape'); await p.waitForTimeout(200);
   ok('nav: Escape closes mega menu', (await p.evaluate(() => document.querySelector('[data-menu] [aria-expanded]')?.getAttribute('aria-expanded'))) === 'false');
   // search
-  await p.keyboard.press('Control+k'); await p.waitForTimeout(500);
+  await p.keyboard.press('Control+k'); await p.locator('.search__item').nth(7).waitFor({ timeout: 5000 }).catch(() => {});
   ok('search: Ctrl+K opens dialog', await p.evaluate(() => document.querySelector('[data-search]').open));
   ok('search: suggestions shown when empty', (await p.locator('.search__item').count()) >= 8);
   await p.keyboard.type('nri property'); await p.waitForTimeout(250);
@@ -211,7 +211,7 @@ await desk.close();
 // ---------- no JS ----------
 {
   const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 }, javaScriptEnabled: false });
-  for (const path of ['/', '/services/audit-assurance/', '/compliance-calendar/', '/insights/', '/contact/']) {
+  for (const path of ['/', '/services/direct-taxation/', '/compliance-calendar/', '/insights/', '/contact/']) {
     const p = await ctx.newPage(); await p.goto(B + path, { waitUntil: 'load' });
     const r = await p.evaluate(() => ({ hidden: [...document.querySelectorAll('main *')].filter((e) => e.offsetParent && parseFloat(getComputedStyle(e).opacity) < 0.3 && !e.closest('[aria-hidden="true"]')).length, h1: !!document.querySelector('h1') && document.querySelector('h1').getBoundingClientRect().height > 20, links: document.querySelectorAll('header a[href]').length }));
     ok(`no-JS: ${path} content visible and navigable`, r.hidden === 0 && r.h1 && r.links > 5, JSON.stringify(r));

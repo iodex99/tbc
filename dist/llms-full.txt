@@ -6,13 +6,12 @@
 
 # The Bassein Consultancy — Chartered Accountants
 
-> Audit and assurance, direct and indirect tax, corporate compliance and advisory for owner-managed businesses, start-ups, NRIs, trusts and families.
+> Direct and indirect tax, corporate compliance, accounting and advisory for owner-managed businesses, start-ups, NRIs, trusts and families.
 
-The Bassein Consultancy is a firm of Chartered Accountants providing audit and assurance, direct and indirect taxation, corporate compliance, accounting and advisory services. Every engagement is partner-led and governed by the ICAI Code of Ethics: independent in judgement, confidential by default and planned around statutory deadlines. The firm works with owner-managed businesses, start-ups, professionals, NRIs, trusts and growing companies.
+The Bassein Consultancy is a firm of Chartered Accountants providing direct and indirect taxation, corporate compliance, accounting and advisory services. Every engagement is partner-led and governed by the ICAI Code of Ethics: independent in judgement, confidential by default and planned around statutory deadlines. The firm works with owner-managed businesses, start-ups, professionals, NRIs, trusts and growing companies.
 
-## Eight practice areas
+## Seven practice areas
 
-- [Audit & Assurance](https://tbc-henna.vercel.app/services/audit-assurance/): Statutory, tax, internal and specialised audits. For companies, LLPs, firms, co-operatives, banks and trusts.
 - [Direct Taxation](https://tbc-henna.vercel.app/services/direct-taxation/): Returns, planning, TDS, assessments and appeals. For individuals, HUFs, firms, LLPs, companies and trusts.
 - [GST & Indirect Taxes](https://tbc-henna.vercel.app/services/gst-indirect-taxes/): Returns, reconciliations, refunds and disputes. For manufacturers, traders, service providers and exporters.
 - [Corporate & ROC Compliance](https://tbc-henna.vercel.app/services/corporate-roc-compliance/): Incorporation, MCA filings and statutory records. For companies, LLPs, Section 8 entities and start-ups.
@@ -56,7 +55,7 @@ One point of contact · One shared calendar · One partner accountable
 
 - **Start-ups & founders:** Entity choice and incorporation; Start-up India recognition and tax-benefit eligibility; Cap tables, ESOPs and fund-raising compliance; Investor-ready books, MIS and due-diligence prep.
 - **NRIs & global Indians:** Residential status and treaty relief; Property sales, capital gains and lower-TDS certificates; Repatriation and NRE / NRO compliance; Returns, refunds and notices, handled remotely.
-- **NGOs, trusts & Section 8:** Tax-exemption registrations and renewals; CSR-1 registration and CSR reporting; FCRA registration and annual returns; Trust audits, utilisation and donor reporting.
+- **NGOs, trusts & Section 8:** Tax-exemption registrations and renewals; CSR-1 registration and CSR reporting; FCRA registration and annual returns; Utilisation statements and donor reporting.
 - **Families & HNIs:** Household tax planning across all income; Capital-gains and investment-income reporting; Succession, HUF and family-holding structures; Advance-tax tracking and notice management.
 
 ## What every client can expect
@@ -99,7 +98,7 @@ About the firm
 
 # A partner-led chartered accountancy *practice*
 
-The Bassein Consultancy is a firm of Chartered Accountants providing audit and assurance, direct and indirect taxation, corporate compliance, accounting and advisory services.
+The Bassein Consultancy is a firm of Chartered Accountants providing direct and indirect taxation, corporate compliance, accounting and advisory services.
 
 Every engagement is partner-led and governed by the ICAI Code of Ethics: independent in judgement, confidential by default and planned around statutory deadlines.
 
@@ -109,11 +108,11 @@ We work with owner-managed businesses, start-ups, professionals, NRIs, trusts an
 - ICAI-governed
 - Digital-first
 
-**Practice areas** — 8
+**Practice areas** — 7
 
 **Client groups** — 4
 
-**Sectors** — 12
+**Sectors** — 11
 
 **Engagement models** — 4
 
@@ -127,7 +126,7 @@ To be the chartered accountants our clients turn to first, for every number that
 
 Mission
 
-To deliver audit, tax and advisory work with technical rigour, partner-level attention and on-time compliance, so that our clients stay compliant, informed and ready to grow.
+To deliver tax, compliance and advisory work with technical rigour, partner-level attention and on-time compliance, so that our clients stay compliant, informed and ready to grow.
 
 Grounded in the profession’s first principles: integrity, objectivity, professional competence, confidentiality and professional behaviour.
 
@@ -180,24 +179,6 @@ ya esha supteshu jagarti
 > “One who stays awake while others sleep.”
 
 The motto of the Institute of Chartered Accountants of India, drawn from the Katha Upanishad. For us it describes the work itself: staying alert to every deadline, amendment and risk, so that our clients don’t have to.
-
-People
-
-## Partner-led, from first meeting to final *sign-off*
-
-### CA Nitesh Jha
-
-Chartered Accountant
-
-Leads the firm’s engagements. A partner is involved from the first meeting to the final sign-off, and reviews every deliverable before it leaves the firm.
-
-The team
-
-- Chartered Accountants
-- Semi-qualified professionals and article assistants
-- Accounts, payroll and support staff
-
-**Associate network.** Company Secretaries, advocates and registered valuers we work alongside when an engagement needs them.
 
 Our commitments
 
@@ -278,7 +259,7 @@ Typically includes
 
 - Accounting and GST
 - TDS and payroll
-- Audit, ITR and ROC
+- ITR and ROC filings
 
 02
 
@@ -290,7 +271,7 @@ Defined pieces of work with a clear end-point.
 
 Typically includes
 
-- Audits, certifications
+- Incorporation, registrations
 - Valuation, due diligence
 - Entity restructuring
 
@@ -406,18 +387,17 @@ Reports that say what was done, what it means and what comes next.
 
 Services
 
-# Eight practice areas, one *accountable* team
+# Seven practice areas, one *accountable* team
 
-From the statutory audit to the board pack, the work is organised into eight practice areas and delivered by one team, with a partner accountable for each engagement.
+From the tax return to the board pack, the work is organised into seven practice areas and delivered by one team, with a partner accountable for each engagement.
 
-- [01 Audit & Assurance For companies, LLPs, firms, co-operatives, banks and trusts Statutory audits under the Companies Act, 2013, with CARO reporting Tax audits and audit-report filing Internal, concurrent and management audits Bank branch, stock and receivables audits + 3 more](https://tbc-henna.vercel.app/services/audit-assurance/)
-- [02 Direct Taxation For individuals, HUFs, firms, LLPs, companies and trusts Income-tax returns and year-round tax planning Advance-tax computation and payment schedules TDS / TCS compliance, returns and certificates Faceless assessments, scrutiny and notice responses + 3 more](https://tbc-henna.vercel.app/services/direct-taxation/)
-- [03 GST & Indirect Taxes For manufacturers, traders, service providers and exporters GST registration, amendments and cancellation Monthly and quarterly returns: GSTR-1, IFF and GSTR-3B Annual return and reconciliation: GSTR-9 and 9C Input-tax-credit reconciliation with GSTR-2B + 3 more](https://tbc-henna.vercel.app/services/gst-indirect-taxes/)
-- [04 Corporate & ROC Compliance For companies, LLPs, Section 8 entities and start-ups Company, LLP and partnership-firm incorporation Annual MCA filings: AOC-4, MGT-7, LLP Forms 8 and 11 Board and general-meeting documentation and registers Changes in capital, directors, objects and registered office + 3 more](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)
-- [05 Accounting, MIS & Virtual CFO For growing businesses without a full in-house finance team Bookkeeping on Tally Prime, Zoho Books and QuickBooks Monthly closing, reconciliations and financial statements MIS packs and management dashboards Payroll with PF, ESI and professional-tax compliance + 3 more](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)
-- [06 Advisory & Transactions For promoters, investors, lenders and family businesses Business and share valuation for tax, FEMA and commercial use Financial and tax due diligence Project reports and CMA data for bank finance Fund-raising support: cap tables, ESOPs and investor compliance + 3 more](https://tbc-henna.vercel.app/services/advisory-transactions/)
-- [07 FEMA, International & NRI For NRIs, foreign investors and Indian companies going global FDI reporting: FC-GPR, FC-TRS and the annual FLA return Overseas direct investment (ODI) compliance Foreign-remittance certification and compliance NRI returns, property sales, TDS refunds and repatriation + 3 more](https://tbc-henna.vercel.app/services/fema-international-nri/)
-- [08 Risk, Forensic & Governance For boards, promoters, audit committees and lenders Risk-based internal audit and control design SOPs, delegation-of-authority and policy manuals Fraud investigation and forensic accounting Labour Codes transition: payroll and wage-structure review + 3 more](https://tbc-henna.vercel.app/services/risk-forensic-governance/)
+- [01 Direct Taxation For individuals, HUFs, firms, LLPs, companies and trusts Income-tax returns and year-round tax planning Advance-tax computation and payment schedules TDS / TCS compliance, returns and certificates Faceless assessments, scrutiny and notice responses + 3 more](https://tbc-henna.vercel.app/services/direct-taxation/)
+- [02 GST & Indirect Taxes For manufacturers, traders, service providers and exporters GST registration, amendments and cancellation Monthly and quarterly returns: GSTR-1, IFF and GSTR-3B Annual return and reconciliation: GSTR-9 and 9C Input-tax-credit reconciliation with GSTR-2B + 3 more](https://tbc-henna.vercel.app/services/gst-indirect-taxes/)
+- [03 Corporate & ROC Compliance For companies, LLPs, Section 8 entities and start-ups Company, LLP and partnership-firm incorporation Annual MCA filings: AOC-4, MGT-7, LLP Forms 8 and 11 Board and general-meeting documentation and registers Changes in capital, directors, objects and registered office + 3 more](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)
+- [04 Accounting, MIS & Virtual CFO For growing businesses without a full in-house finance team Bookkeeping on Tally Prime, Zoho Books and QuickBooks Monthly closing, reconciliations and financial statements MIS packs and management dashboards Payroll with PF, ESI and professional-tax compliance + 3 more](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)
+- [05 Advisory & Transactions For promoters, investors, lenders and family businesses Business and share valuation for tax, FEMA and commercial use Financial and tax due diligence Project reports and CMA data for bank finance Fund-raising support: cap tables, ESOPs and investor compliance + 3 more](https://tbc-henna.vercel.app/services/advisory-transactions/)
+- [06 FEMA, International & NRI For NRIs, foreign investors and Indian companies going global FDI reporting: FC-GPR, FC-TRS and the annual FLA return Overseas direct investment (ODI) compliance Foreign-remittance certification and compliance NRI returns, property sales, TDS refunds and repatriation + 3 more](https://tbc-henna.vercel.app/services/fema-international-nri/)
+- [07 Risk, Forensic & Governance For boards, promoters, audit committees and lenders Risk-based internal audit and control design SOPs, delegation-of-authority and policy manuals Fraud investigation and forensic accounting Labour Codes transition: payroll and wage-structure review + 3 more](https://tbc-henna.vercel.app/services/risk-forensic-governance/)
 
 Engagement models
 
@@ -435,7 +415,7 @@ Typically includes
 
 - Accounting and GST
 - TDS and payroll
-- Audit, ITR and ROC
+- ITR and ROC filings
 
 02
 
@@ -447,7 +427,7 @@ Defined pieces of work with a clear end-point.
 
 Typically includes
 
-- Audits, certifications
+- Incorporation, registrations
 - Valuation, due diligence
 - Entity restructuring
 
@@ -483,143 +463,7 @@ Who it is for
 
 ## Focused support for four *client groups*
 
-[01 Start-ups & founders From the choice of entity to the first institutional round, with books an investor can rely on.](https://tbc-henna.vercel.app/who-we-serve/#start-ups-founders)[02 NRIs & global Indians Indian tax and FEMA obligations handled remotely, wherever you live.](https://tbc-henna.vercel.app/who-we-serve/#nris-global-indians)[03 NGOs, trusts & Section 8 Registrations, audits and donor reporting for organisations that answer to the public.](https://tbc-henna.vercel.app/who-we-serve/#ngos-trusts-section-8)[04 Families & HNIs One view of the household’s income, taxes and succession.](https://tbc-henna.vercel.app/who-we-serve/#families-hnis)
-
----
-
-<!-- source: https://tbc-henna.vercel.app/services/audit-assurance/ -->
-
-- [Home](https://tbc-henna.vercel.app/)
-- [Services](https://tbc-henna.vercel.app/services/)
-- Audit & Assurance
-
-Practice area 01 of 08
-
-# Audit & Assurance
-
-An audit opinion is only as good as the evidence behind it. Ours are planned around risk, tested against source documents and signed by a partner who has read the file.
-
-For companies, LLPs, firms, co-operatives, banks and trusts
-
-Audit is where the firm’s first principles are most visible: independence in judgement, professional scepticism and conclusions that follow the evidence. We audit companies, LLPs, partnership firms, co-operative societies, bank branches and trusts, and we report in the form each statute requires.
-
-Every audit starts with an understanding of how your business earns, spends and records. From that we build a risk-based plan, agree a document list and timetable, and keep one point of contact through fieldwork, review and sign-off.
-
-## What we cover
-
-- Statutory audits under the Companies Act, 2013, with CARO reporting
-- Tax audits and audit-report filing
-- Internal, concurrent and management audits
-- Bank branch, stock and receivables audits
-- Limited reviews and certifications for lenders and regulators
-- Internal financial controls (IFC) testing
-- Ind AS / AS implementation and accounting-policy advice
-
-[Discuss this service](https://tbc-henna.vercel.app/contact/)
-
-How we work on it
-
-## The way the work is *done*
-
-01
-
-### Plan around risk
-
-We map revenue streams, related parties, estimates and system controls first, then decide where testing needs to go deep and where analytical review is enough.
-
-02
-
-### Ask once
-
-A single, dated requirements list is shared before fieldwork. Documents come through access-controlled folders, so nothing is requested twice or lost in email.
-
-03
-
-### Second review on every file
-
-Working papers are reviewed by a senior before they reach the partner. Open points are tracked in one list until each is closed or reported.
-
-04
-
-### Report in plain language
-
-Alongside the statutory report you receive a management letter: what we found, why it matters and what we suggest, ranked by priority.
-
-What you receive
-
-## Deliverables
-
-- Audit report in the statutory format, with CARO annexure where applicable
-- Tax-audit report uploaded within the due date
-- Management letter with control observations and recommendations
-- Certificates for lenders, regulators and tenders, issued with UDIN
-- A closing meeting with the people charged with governance
-
-When to call us
-
-## Typical triggers
-
-- You have incorporated a company and need to appoint a first auditor
-- Your turnover is approaching the tax-audit threshold
-- A lender has asked for a stock audit, limited review or certificate
-- The board wants an independent look at controls before a funding round
-- You are moving to Ind AS or changing a significant accounting policy
-
-Questions
-
-## Audit & Assurance: common *questions*
-
-**Which entities need a statutory audit?**
-
-Every company registered under the Companies Act, 2013 must have its financial statements audited each year, whatever its turnover. An LLP needs an audit once its turnover exceeds ₹40 lakh or its contribution exceeds ₹25 lakh. Trusts, societies and co-operatives are audited under the laws that govern them.
-
-**How is a tax audit different from a statutory audit?**
-
-A statutory audit gives shareholders an opinion on whether the financial statements show a true and fair view. A tax audit is required by income-tax law once turnover or receipts cross the prescribed limits, and it reports tax-relevant particulars in a prescribed form. Many businesses need both, and the two are planned together.
-
-**What is CARO?**
-
-The Companies (Auditor’s Report) Order, 2020 requires the auditor of specified companies to report on additional matters such as property records, inventory, loans, statutory dues, defaults and fraud. It is issued as an annexure to the main audit report.
-
-**Can our auditor also keep our books?**
-
-No. The Companies Act restricts a statutory auditor from providing accounting and book-keeping services to the company it audits. Where we act as statutory auditors, the books are kept by the client or by another firm; where we keep the books, the audit is done by someone else.
-
-Related insights
-
-## Further *reading*
-
-Income tax 3 min read
-
-### Income-tax Act, 2025: what changes from 1 April 2026, and what does not
-
-The Income-tax Act, 2025 replaces the 1961 Act from 1 April 2026 with 536 sections and a single tax year. What businesses and individuals need to re-map.
-
-11 December 2026
-
-GST 3 min read
-
-### GST 2.0: the 5%, 18% and 40% structure, and what businesses should re-check
-
-GST rates were rationalised from 22 September 2025 to two main slabs, 5% and 18%, with 40% for select goods. A checklist of masters, contracts and credits.
-
-11 December 2026
-
-GST 3 min read
-
-### GSTR-9 and GSTR-9C by 31 December: a year-end reconciliation checklist
-
-The GST annual return and reconciliation statement are due by 31 December. Who must file, what to reconcile first and how to deal with differences.
-
-11 December 2026
-
-Related services
-
-## Often engaged *together*
-
-[Next: Direct Taxation](https://tbc-henna.vercel.app/services/direct-taxation/)
-
-[02 Direct Taxation Returns, planning, TDS, assessments and appeals.](https://tbc-henna.vercel.app/services/direct-taxation/)[08 Risk, Forensic & Governance Controls, investigations, ESG and new-law readiness.](https://tbc-henna.vercel.app/services/risk-forensic-governance/)[05 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)
+[01 Start-ups & founders From the choice of entity to the first institutional round, with books an investor can rely on.](https://tbc-henna.vercel.app/who-we-serve/#start-ups-founders)[02 NRIs & global Indians Indian tax and FEMA obligations handled remotely, wherever you live.](https://tbc-henna.vercel.app/who-we-serve/#nris-global-indians)[03 NGOs, trusts & Section 8 Registrations, accounts and donor reporting for organisations that answer to the public.](https://tbc-henna.vercel.app/who-we-serve/#ngos-trusts-section-8)[04 Families & HNIs One view of the household’s income, taxes and succession.](https://tbc-henna.vercel.app/who-we-serve/#families-hnis)
 
 ---
 
@@ -629,7 +473,7 @@ Related services
 - [Services](https://tbc-henna.vercel.app/services/)
 - Direct Taxation
 
-Practice area 02 of 08
+Practice area 01 of 07
 
 # Direct Taxation
 
@@ -755,7 +599,7 @@ Related services
 
 [Next: GST & Indirect Taxes](https://tbc-henna.vercel.app/services/gst-indirect-taxes/)
 
-[03 GST & Indirect Taxes Returns, reconciliations, refunds and disputes.](https://tbc-henna.vercel.app/services/gst-indirect-taxes/)[07 FEMA, International & NRI Cross-border investment, remittances and NRI tax.](https://tbc-henna.vercel.app/services/fema-international-nri/)[01 Audit & Assurance Statutory, tax, internal and specialised audits.](https://tbc-henna.vercel.app/services/audit-assurance/)
+[02 GST & Indirect Taxes Returns, reconciliations, refunds and disputes.](https://tbc-henna.vercel.app/services/gst-indirect-taxes/)[06 FEMA, International & NRI Cross-border investment, remittances and NRI tax.](https://tbc-henna.vercel.app/services/fema-international-nri/)[04 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)
 
 ---
 
@@ -765,7 +609,7 @@ Related services
 - [Services](https://tbc-henna.vercel.app/services/)
 - GST & Indirect Taxes
 
-Practice area 03 of 08
+Practice area 02 of 07
 
 # GST & Indirect Taxes
 
@@ -891,7 +735,7 @@ Related services
 
 [Next: Corporate & ROC Compliance](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)
 
-[02 Direct Taxation Returns, planning, TDS, assessments and appeals.](https://tbc-henna.vercel.app/services/direct-taxation/)[05 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)[04 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)
+[01 Direct Taxation Returns, planning, TDS, assessments and appeals.](https://tbc-henna.vercel.app/services/direct-taxation/)[04 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)[03 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)
 
 ---
 
@@ -901,7 +745,7 @@ Related services
 - [Services](https://tbc-henna.vercel.app/services/)
 - Corporate & ROC Compliance
 
-Practice area 04 of 08
+Practice area 03 of 07
 
 # Corporate & ROC Compliance
 
@@ -1019,7 +863,7 @@ Related services
 
 [Next: Accounting, MIS & Virtual CFO](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)
 
-[06 Advisory & Transactions Valuation, due diligence, funding and restructuring.](https://tbc-henna.vercel.app/services/advisory-transactions/)[05 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)[07 FEMA, International & NRI Cross-border investment, remittances and NRI tax.](https://tbc-henna.vercel.app/services/fema-international-nri/)
+[05 Advisory & Transactions Valuation, due diligence, funding and restructuring.](https://tbc-henna.vercel.app/services/advisory-transactions/)[04 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)[06 FEMA, International & NRI Cross-border investment, remittances and NRI tax.](https://tbc-henna.vercel.app/services/fema-international-nri/)
 
 ---
 
@@ -1029,7 +873,7 @@ Related services
 - [Services](https://tbc-henna.vercel.app/services/)
 - Accounting, MIS & Virtual CFO
 
-Practice area 05 of 08
+Practice area 04 of 07
 
 # Accounting, MIS & Virtual CFO
 
@@ -1155,7 +999,7 @@ Related services
 
 [Next: Advisory & Transactions](https://tbc-henna.vercel.app/services/advisory-transactions/)
 
-[03 GST & Indirect Taxes Returns, reconciliations, refunds and disputes.](https://tbc-henna.vercel.app/services/gst-indirect-taxes/)[06 Advisory & Transactions Valuation, due diligence, funding and restructuring.](https://tbc-henna.vercel.app/services/advisory-transactions/)[08 Risk, Forensic & Governance Controls, investigations, ESG and new-law readiness.](https://tbc-henna.vercel.app/services/risk-forensic-governance/)
+[02 GST & Indirect Taxes Returns, reconciliations, refunds and disputes.](https://tbc-henna.vercel.app/services/gst-indirect-taxes/)[05 Advisory & Transactions Valuation, due diligence, funding and restructuring.](https://tbc-henna.vercel.app/services/advisory-transactions/)[07 Risk, Forensic & Governance Controls, investigations, ESG and new-law readiness.](https://tbc-henna.vercel.app/services/risk-forensic-governance/)
 
 ---
 
@@ -1165,7 +1009,7 @@ Related services
 - [Services](https://tbc-henna.vercel.app/services/)
 - Advisory & Transactions
 
-Practice area 06 of 08
+Practice area 05 of 07
 
 # Advisory & Transactions
 
@@ -1283,7 +1127,7 @@ Related services
 
 [Next: FEMA, International & NRI](https://tbc-henna.vercel.app/services/fema-international-nri/)
 
-[04 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)[07 FEMA, International & NRI Cross-border investment, remittances and NRI tax.](https://tbc-henna.vercel.app/services/fema-international-nri/)[05 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)
+[03 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)[06 FEMA, International & NRI Cross-border investment, remittances and NRI tax.](https://tbc-henna.vercel.app/services/fema-international-nri/)[04 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)
 
 ---
 
@@ -1293,7 +1137,7 @@ Related services
 - [Services](https://tbc-henna.vercel.app/services/)
 - FEMA, International & NRI
 
-Practice area 07 of 08
+Practice area 06 of 07
 
 # FEMA, International & NRI
 
@@ -1403,7 +1247,7 @@ Related services
 
 [Next: Risk, Forensic & Governance](https://tbc-henna.vercel.app/services/risk-forensic-governance/)
 
-[02 Direct Taxation Returns, planning, TDS, assessments and appeals.](https://tbc-henna.vercel.app/services/direct-taxation/)[06 Advisory & Transactions Valuation, due diligence, funding and restructuring.](https://tbc-henna.vercel.app/services/advisory-transactions/)[04 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)
+[01 Direct Taxation Returns, planning, TDS, assessments and appeals.](https://tbc-henna.vercel.app/services/direct-taxation/)[05 Advisory & Transactions Valuation, due diligence, funding and restructuring.](https://tbc-henna.vercel.app/services/advisory-transactions/)[03 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)
 
 ---
 
@@ -1413,7 +1257,7 @@ Related services
 - [Services](https://tbc-henna.vercel.app/services/)
 - Risk, Forensic & Governance
 
-Practice area 08 of 08
+Practice area 07 of 07
 
 # Risk, Forensic & Governance
 
@@ -1529,9 +1373,9 @@ Related services
 
 ## Often engaged *together*
 
-[Next: Audit & Assurance](https://tbc-henna.vercel.app/services/audit-assurance/)
+[Next: Direct Taxation](https://tbc-henna.vercel.app/services/direct-taxation/)
 
-[01 Audit & Assurance Statutory, tax, internal and specialised audits.](https://tbc-henna.vercel.app/services/audit-assurance/)[05 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)[04 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)
+[04 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)[03 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)[05 Advisory & Transactions Valuation, due diligence, funding and restructuring.](https://tbc-henna.vercel.app/services/advisory-transactions/)
 
 ---
 
@@ -1596,20 +1440,20 @@ Relevant services
 
 ## NGOs, trusts & Section 8
 
-Registrations, audits and donor reporting for organisations that answer to the public.
+Registrations, accounts and donor reporting for organisations that answer to the public.
 
 Non-profits carry more reporting than most businesses of their size: exemption conditions, application-of-income rules, CSR and FCRA returns and donor-specific utilisation statements. We keep the registrations alive and the reporting consistent across all of them.
 
 - Tax-exemption registrations and renewals
 - CSR-1 registration and CSR reporting
 - FCRA registration and annual returns
-- Trust audits, utilisation and donor reporting
+- Utilisation statements and donor reporting
 
 Relevant services
 
-- [Audit & Assurance](https://tbc-henna.vercel.app/services/audit-assurance/)
 - [Direct Taxation](https://tbc-henna.vercel.app/services/direct-taxation/)
 - [Corporate & ROC Compliance](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)
+- [Accounting, MIS & Virtual CFO](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)
 
 04
 
@@ -1636,7 +1480,7 @@ Industries
 
 ## Sector knowledge that *shortens* every conversation
 
-[All twelve sectors](https://tbc-henna.vercel.app/industries/)
+[All eleven sectors](https://tbc-henna.vercel.app/industries/)
 
 - **Manufacturing & exports** Inventory, costing, export refunds
 - **Real estate & construction** Project accounting, GST on works contracts
@@ -1647,7 +1491,6 @@ Industries
 - **Education & coaching** Fee accounting, multi-branch MIS
 - **Logistics & trading** E-way bills, working capital, credit control
 - **Media & creative** Royalties, withholding tax, cross-border fees
-- **Banks, NBFCs & co-operatives** Statutory, concurrent and branch audits
 - **Professionals & consultants** Presumptive tax, advance tax, books
 - **Non-profits & institutions** Exemptions, CSR and FCRA
 
@@ -1662,7 +1505,7 @@ Industries
 
 # Sector knowledge that *shortens* every conversation
 
-Twelve sectors where we already know the accounting questions, the GST positions and the reports your lenders and regulators expect.
+Eleven sectors where we already know the accounting questions, the GST positions and the reports your lenders and regulators expect.
 
 01
 
@@ -1738,21 +1581,13 @@ Royalty and licence income, withholding tax on payments to artists and non-resid
 
 10
 
-## Banks, NBFCs & co-operatives
-
-Statutory, concurrent and branch audits
-
-Branch and concurrent audits, income recognition and asset classification checks, and regulatory returns.
-
-11
-
 ## Professionals & consultants
 
 Presumptive tax, advance tax, books
 
 Choosing between presumptive and regular taxation, advance-tax instalments, GST on professional fees and simple, usable books.
 
-12
+11
 
 ## Non-profits & institutions
 
@@ -1762,11 +1597,11 @@ Exemption registrations, application-of-income tracking, CSR utilisation certifi
 
 Services
 
-## The same eight practice areas, applied to your *sector*
+## The same seven practice areas, applied to your *sector*
 
 [All services](https://tbc-henna.vercel.app/services/)
 
-[01 Audit & Assurance Statutory, tax, internal and specialised audits.](https://tbc-henna.vercel.app/services/audit-assurance/)[02 Direct Taxation Returns, planning, TDS, assessments and appeals.](https://tbc-henna.vercel.app/services/direct-taxation/)[03 GST & Indirect Taxes Returns, reconciliations, refunds and disputes.](https://tbc-henna.vercel.app/services/gst-indirect-taxes/)[04 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)[05 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)[06 Advisory & Transactions Valuation, due diligence, funding and restructuring.](https://tbc-henna.vercel.app/services/advisory-transactions/)[07 FEMA, International & NRI Cross-border investment, remittances and NRI tax.](https://tbc-henna.vercel.app/services/fema-international-nri/)[08 Risk, Forensic & Governance Controls, investigations, ESG and new-law readiness.](https://tbc-henna.vercel.app/services/risk-forensic-governance/)
+[01 Direct Taxation Income-tax work now runs on a new statute, a new filing calendar and a data-matched, faceless system. We handle the return, the plan behind it and the notice that may follow. Explore more](https://tbc-henna.vercel.app/services/direct-taxation/) [02 GST & Indirect Taxes Returns, reconciliations, refunds and disputes.](https://tbc-henna.vercel.app/services/gst-indirect-taxes/)[03 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)[04 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)[05 Advisory & Transactions Valuation, due diligence, funding and restructuring.](https://tbc-henna.vercel.app/services/advisory-transactions/)[06 FEMA, International & NRI Cross-border investment, remittances and NRI tax.](https://tbc-henna.vercel.app/services/fema-international-nri/)[07 Risk, Forensic & Governance Controls, investigations, ESG and new-law readiness.](https://tbc-henna.vercel.app/services/risk-forensic-governance/)
 
 ---
 
@@ -2801,7 +2636,7 @@ About the firm, how an engagement runs, and the compliance changes of 2026 and 2
 
 **What does The Bassein Consultancy do?**
 
-The Bassein Consultancy is a firm of Chartered Accountants providing audit and assurance, direct and indirect taxation, corporate compliance, accounting and advisory services. The work is organised into eight practice areas, from statutory audit and income tax to FEMA, forensic and governance work.
+The Bassein Consultancy is a firm of Chartered Accountants providing direct and indirect taxation, corporate compliance, accounting and advisory services. The work is organised into seven practice areas, from income tax and GST to FEMA, forensic and governance work.
 
 **Who do you work with?**
 
@@ -2823,7 +2658,7 @@ With a discovery meeting about your business, entities, people and current filin
 
 **What engagement models do you offer?**
 
-Four: a compliance retainer for businesses that want every filing handled all year; project assignments for defined pieces of work such as an audit, valuation or restructuring; Virtual CFO support for growing companies without a full-time finance head; and advisory on call for owners who want advice before they decide.
+Four: a compliance retainer for businesses that want every filing handled all year; project assignments for defined pieces of work such as an incorporation, valuation or restructuring; Virtual CFO support for growing companies without a full-time finance head; and advisory on call for owners who want advice before they decide.
 
 **How are fees decided?**
 
@@ -2843,7 +2678,7 @@ Documents are exchanged through access-controlled cloud folders instead of loose
 
 **We already have a chartered accountant. How does a change work?**
 
-A change of auditor follows a set professional process. The incoming auditor communicates with the outgoing auditor in writing before accepting the appointment, and the company completes the required resolutions and filings. For non-audit work such as accounting or advisory, a handover of records is usually all that is needed.
+For accounting, tax and compliance work, a handover of records is usually all that is needed. We agree a list of documents with you, review past filings during the health-check and set out any open points in writing before we take over.
 
 ## Compliance in 2026 and 2027
 
@@ -2863,7 +2698,7 @@ Because the tax system does. The Annual Information Statement cross-checks repor
 
 Note the section and the due date, download the complete notice from the portal, and avoid replying in haste. Share it with your chartered accountant along with the relevant return and workings. Most notices are resolved with a reconciliation and a reasoned reply filed on time.
 
-Each practice area has its own questions: [Audit & Assurance](https://tbc-henna.vercel.app/services/audit-assurance/#faq), [Direct Taxation](https://tbc-henna.vercel.app/services/direct-taxation/#faq), [GST & Indirect Taxes](https://tbc-henna.vercel.app/services/gst-indirect-taxes/#faq), [Corporate & ROC Compliance](https://tbc-henna.vercel.app/services/corporate-roc-compliance/#faq), [Accounting, MIS & Virtual CFO](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/#faq), [Advisory & Transactions](https://tbc-henna.vercel.app/services/advisory-transactions/#faq), [FEMA, International & NRI](https://tbc-henna.vercel.app/services/fema-international-nri/#faq), [Risk, Forensic & Governance](https://tbc-henna.vercel.app/services/risk-forensic-governance/#faq).
+Each practice area has its own questions: [Direct Taxation](https://tbc-henna.vercel.app/services/direct-taxation/#faq), [GST & Indirect Taxes](https://tbc-henna.vercel.app/services/gst-indirect-taxes/#faq), [Corporate & ROC Compliance](https://tbc-henna.vercel.app/services/corporate-roc-compliance/#faq), [Accounting, MIS & Virtual CFO](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/#faq), [Advisory & Transactions](https://tbc-henna.vercel.app/services/advisory-transactions/#faq), [FEMA, International & NRI](https://tbc-henna.vercel.app/services/fema-international-nri/#faq), [Risk, Forensic & Governance](https://tbc-henna.vercel.app/services/risk-forensic-governance/#faq).
 
 ---
 
@@ -2876,7 +2711,7 @@ Glossary
 
 # Compliance terms, in *plain* words
 
-43 terms that appear in returns, notices and audit reports, each defined in a sentence or two.
+43 terms that appear in returns, notices and company filings, each defined in a sentence or two.
 
 - A
 - B
@@ -3099,7 +2934,7 @@ Careers
 
 # Work where every file gets a second *review*
 
-We are a partner-led practice across eight areas of audit, tax and advisory. People who join us work close to partners and close to clients.
+We are a partner-led practice across seven areas of tax, compliance and advisory. People who join us work close to partners and close to clients.
 
 Who we look for
 
@@ -3107,11 +2942,11 @@ Who we look for
 
 ### Chartered Accountants
 
-Qualified professionals who want to own engagements across audit, direct tax, GST, corporate compliance or advisory, with a partner in the review.
+Qualified professionals who want to own engagements across direct tax, GST, corporate compliance or advisory, with a partner in the review.
 
 ### Articleship and semi-qualified
 
-Article assistants and semi-qualified professionals who want broad exposure: statutory and tax audits, return filing, GST reconciliations and MCA work.
+Article assistants and semi-qualified professionals who want broad exposure: return filing, GST reconciliations, book-keeping and MCA work.
 
 ### Accounts, payroll and support
 
@@ -3270,7 +3105,6 @@ The content of this website belongs to The Bassein Consultancy, except the photo
 
 Photographs on this website are stock images released under the Creative Commons CC0 1.0 public-domain dedication. They are illustrative only: they do not show the firm, its people, its offices or its clients. Credit is given below although the licence does not require it.
 
-- [Signing contract](https://www.rawpixel.com/image/5917619/signing-contract-free-public-domain-cc0-photo) (rawpixel, CC0 1.0)
 - [Calculator Numbers](https://stocksnap.io/photo/calculator-numbers-JY874BSKKC), Martin Vorel (StockSnap, CC0 1.0)
 - [Products being kept boxes warehouse](https://www.rawpixel.com/image/5904462/photo-image-public-domain-office-free) (rawpixel, CC0 1.0)
 - [Glass Building](https://stocksnap.io/photo/glass-building-CRXV0EN5I8), FOCA Stock (StockSnap, CC0 1.0)
@@ -3316,7 +3150,5 @@ Photographs on this website are stock images released under the Creative Commons
 - [Open Books](https://stocksnap.io/photo/open-books-HECYA5SP1L), Matt Bango (StockSnap, CC0 1.0)
 - [stack shipping containers forming colorful](https://www.rawpixel.com/image/3343103/free-photo-image-container-cc0-colorful) (rawpixel, CC0 1.0)
 - [Camera Flash](https://stocksnap.io/photo/camera-flash-VD8VMOR1EZ), Skitter Photo (StockSnap, CC0 1.0)
-- [Former Sevenoaks Savings Bank London Road Sevenoaks](https://www.flickr.com/photos/89918055@N05/51298570899), JOHN K THORNE (Flickr, CC0 1.0)
 - [Free office documents printer image](https://www.rawpixel.com/image/5916865/image-public-domain-person-marketing) (rawpixel, CC0 1.0)
 - [Tall Skyscraper](https://stocksnap.io/photo/tall-skyscraper-4Q1B85IO2H), Burst (StockSnap, CC0 1.0)
-- [Cityscape Skyline](https://stocksnap.io/photo/cityscape-skyline-KDOIQSH4ZW), Verne Ho (StockSnap, CC0 1.0)

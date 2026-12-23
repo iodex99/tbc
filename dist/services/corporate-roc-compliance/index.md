@@ -2,7 +2,7 @@
 title: "Corporate & ROC Compliance Services"
 description: "Company and LLP incorporation, annual MCA filings (AOC-4, MGT-7, LLP Forms 8 and 11), board records, share capital changes, Start-up India and Udyam registration."
 url: https://tbc-henna.vercel.app/services/corporate-roc-compliance/
-updated: 2026-12-11
+updated: 2026-12-23
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 
@@ -10,7 +10,7 @@ publisher: The Bassein Consultancy, Chartered Accountants
 - [Services](https://tbc-henna.vercel.app/services/)
 - Corporate & ROC Compliance
 
-Practice area 04 of 08
+Practice area 03 of 07
 
 # Corporate & ROC Compliance
 
@@ -128,4 +128,4 @@ Related services
 
 [Next: Accounting, MIS & Virtual CFO](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)
 
-[06 Advisory & Transactions Valuation, due diligence, funding and restructuring.](https://tbc-henna.vercel.app/services/advisory-transactions/)[05 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)[07 FEMA, International & NRI Cross-border investment, remittances and NRI tax.](https://tbc-henna.vercel.app/services/fema-international-nri/)
+[05 Advisory & Transactions Valuation, due diligence, funding and restructuring.](https://tbc-henna.vercel.app/services/advisory-transactions/)[04 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)[06 FEMA, International & NRI Cross-border investment, remittances and NRI tax.](https://tbc-henna.vercel.app/services/fema-international-nri/)

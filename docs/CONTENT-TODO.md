@@ -17,8 +17,8 @@ rebuild; each one appears automatically (header, footer, contact page, schema, l
 | `firm.icaiFrn` | ICAI firm registration number, footer and about page |
 | `firm.established` | "Established" on the about page, schema `foundingDate` |
 | `firm.partners`, `firm.teamStrength`, `team.*` | Figures on the about page |
-| `people[0].role`, `qualifications`, `membershipNo`, `bio` | Partner card on the about page, `Person` schema |
-| ~~`people[0].photo`~~ | Done 14 Dec 2026: CA Nitesh Jha's portrait is on the about page |
+| `people[0].role`, `qualifications`, `membershipNo`, `bio` | Partner card on the about page, `Person` schema. The People section is hidden until `showPeople` is `true` |
+| ~~`people[0].photo`~~ | Supplied 14 Dec 2026; shown when `showPeople` is `true` |
 | `formEndpoint` | Connects the enquiry form to an inbox (Formspree, Web3Forms or similar) |
 | `social.*` | Footer links and schema `sameAs` |
 | `googleSiteVerification`, `bingSiteVerification` | Search Console and Bing Webmaster verification tags |
@@ -36,6 +36,11 @@ law. **A Chartered Accountant must review each one before the site is promoted.*
 - that the wording fits the firm's house view.
 
 After review, add the reviewing partner as the author if the firm wants a named byline.
+
+Also confirm, after Audit & Assurance was removed on 23 December 2026:
+
+- whether "Risk-based internal audit" should stay under Risk, Forensic & Governance;
+- the reworded mission statement in `content/firm.mjs` (it no longer mentions assurance).
 
 ## 3. Hosting
 

@@ -1,8 +1,8 @@
 ---
 title: "About the Firm"
-description: "The Bassein Consultancy is a partner-led firm of Chartered Accountants governed by the ICAI Code of Ethics. Our vision, mission, six principles and people."
+description: "The Bassein Consultancy is a partner-led firm of Chartered Accountants governed by the ICAI Code of Ethics. Our vision, mission, principles and commitments."
 url: https://tbc-henna.vercel.app/about/
-updated: 2026-12-14
+updated: 2026-12-23
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 
@@ -13,7 +13,7 @@ About the firm
 
 # A partner-led chartered accountancy *practice*
 
-The Bassein Consultancy is a firm of Chartered Accountants providing audit and assurance, direct and indirect taxation, corporate compliance, accounting and advisory services.
+The Bassein Consultancy is a firm of Chartered Accountants providing direct and indirect taxation, corporate compliance, accounting and advisory services.
 
 Every engagement is partner-led and governed by the ICAI Code of Ethics: independent in judgement, confidential by default and planned around statutory deadlines.
 
@@ -23,11 +23,11 @@ We work with owner-managed businesses, start-ups, professionals, NRIs, trusts an
 - ICAI-governed
 - Digital-first
 
-**Practice areas** — 8
+**Practice areas** — 7
 
 **Client groups** — 4
 
-**Sectors** — 12
+**Sectors** — 11
 
 **Engagement models** — 4
 
@@ -41,7 +41,7 @@ To be the chartered accountants our clients turn to first, for every number that
 
 Mission
 
-To deliver audit, tax and advisory work with technical rigour, partner-level attention and on-time compliance, so that our clients stay compliant, informed and ready to grow.
+To deliver tax, compliance and advisory work with technical rigour, partner-level attention and on-time compliance, so that our clients stay compliant, informed and ready to grow.
 
 Grounded in the profession’s first principles: integrity, objectivity, professional competence, confidentiality and professional behaviour.
 
@@ -94,24 +94,6 @@ ya esha supteshu jagarti
 > “One who stays awake while others sleep.”
 
 The motto of the Institute of Chartered Accountants of India, drawn from the Katha Upanishad. For us it describes the work itself: staying alert to every deadline, amendment and risk, so that our clients don’t have to.
-
-People
-
-## Partner-led, from first meeting to final *sign-off*
-
-### CA Nitesh Jha
-
-Chartered Accountant
-
-Leads the firm’s engagements. A partner is involved from the first meeting to the final sign-off, and reviews every deliverable before it leaves the firm.
-
-The team
-
-- Chartered Accountants
-- Semi-qualified professionals and article assistants
-- Accounts, payroll and support staff
-
-**Associate network.** Company Secretaries, advocates and registered valuers we work alongside when an engagement needs them.
 
 Our commitments
 

@@ -1,6 +1,6 @@
 // Page renderers: home, about, services, who we serve, industries, approach.
-import { esc, icon, eyebrow, btn, linkArrow, sectionHead, pageHero, serviceCard, postCard, faqList, ctaBand, faqSchema, photo } from './lib/templates.mjs';
-import { services } from '../content/services.mjs';
+import { esc, icon, eyebrow, btn, linkArrow, sectionHead, pageHero, serviceCard, serviceBento, postCard, postRow, smear, faqList, ctaBand, faqSchema, photo } from './lib/templates.mjs';
+import { services, countWord } from '../content/services.mjs';
 import * as F from '../content/firm.mjs';
 import * as CAL from '../content/calendar.mjs';
 import { existsSync } from 'node:fs';
@@ -76,11 +76,12 @@ export function timelineBlock({ links = true } = {}) {
 
 export function statsBlock() {
   return `<div class="grid cols-4 stats" data-stagger>
-    ${F.stats.map((s) => `<article class="stat card" data-reveal>
+    ${F.stats.map((s) => `<article class="stat" data-reveal>
       <p class="stat__label">${s.label}</p>
       <p class="stat__value"><span class="stat__prefix">${s.prefix}</span><span data-count="${s.value}" data-decimals="${s.decimals}">${s.value}</span>${s.suffix ? `<sup>${s.suffix}</sup>` : ''}</p>
       <p class="stat__unit">${s.unit}</p>
       <p class="stat__source">${s.source}</p>
+      <span class="tri" aria-hidden="true"></span>
     </article>`).join('')}
   </div>`;
 }
@@ -102,69 +103,61 @@ const ticks = (items) => `<ul class="ticks">${items.map((i) => `<li>${esc(i)}</l
 
 /* ---------- home ---------- */
 export function home({ cfg, posts }) {
-  const bars = [22, 34, 30, 48, 42, 60, 78, 66, 92];
   const body = `
 <section class="hero sheet sheet--dark" data-theme="dark">
-  <div class="hero__bars" aria-hidden="true" data-hero-bars>
-    ${bars.map((h, i) => `<span class="hero__bar${i === 6 ? ' is-red' : ''}" style="--h:${h}%;--i:${i}"></span>`).join('')}
-  </div>
-  <div class="hero__veil" aria-hidden="true"></div>
+  <div class="aurora aurora--hero" aria-hidden="true" data-drift></div>
   <div class="wrap hero__inner">
-    <p class="eyebrow eyebrow--spaced hero__eyebrow"><span class="dot" aria-hidden="true"></span>Chartered Accountants</p>
-    <h1 class="hero__title" data-split="load">Partner-led, from the first meeting to the final <em>sign-off.</em></h1>
-    <p class="hero__lede" data-reveal="load">${esc(cfg.tagline)}</p>
-    <div class="hero__cta" data-reveal="load">
-      ${btn('Start a conversation', '/contact/', 'red')}
-      ${btn('Explore our services', '/services/', 'ghost', '')}
+    <div class="hero__lead">
+      <h1 class="hero__title" data-split="load">Partner-led, from the first meeting to the final <em>sign-off.</em></h1>
+      <p class="hero__lede" data-reveal="load">${esc(cfg.tagline)}</p>
+      <div class="hero__cta" data-reveal="load">
+        ${btn('Start a conversation', '/contact/', 'primary')}
+        <a class="caps-link" href="/services/">Explore our services</a>
+      </div>
     </div>
   </div>
-  <div class="wrap hero__foot" data-reveal="load">
-    <ul class="hero__pillars">
-      ${F.pillars.map((p) => `<li>${icon(p.icon)}<span>${p.label}</span></li>`).join('')}
-    </ul>
-    <a class="hero__next" href="/compliance-calendar/" data-next-one>
-      <span class="hero__next-label"><span class="pulse" aria-hidden="true"></span>Next statutory date</span>
-      <span class="hero__next-value" data-next-one-value>See the compliance calendar</span>
-    </a>
+  <div class="wrap hero__foot">
+    <!--md:skip--><p class="hero__word" aria-hidden="true" data-drift="word">${smear('Bassein')}</p><!--/md:skip-->
+    <div class="hero__side" data-reveal="load">
+      <a class="hero__next" href="/compliance-calendar/" data-next-one>
+        <span class="hero__next-label"><span class="pulse" aria-hidden="true"></span>Next statutory date</span>
+        <span class="hero__next-value" data-next-one-value>See the compliance calendar</span>
+      </a>
+      <p class="hero__caps">Chartered Accountants<br>${F.pillars.map((p) => p.label).join(' · ')}</p>
+    </div>
   </div>
 </section>
 
-<div class="marquee" aria-hidden="true">
-  <div class="marquee__track">
-    ${[0, 1].map(() => `<ul>${services.map((s) => `<li><span>${esc(s.title)}</span><i></i></li>`).join('')}</ul>`).join('')}
-  </div>
-</div>
-
 <section class="section intro">
   <div class="wrap">
-    ${eyebrow('The firm')}
-    <p class="scrub" data-scrub>The Bassein Consultancy is a firm of Chartered Accountants providing audit and assurance, direct and indirect taxation, corporate compliance, accounting and advisory services.</p>
+    <div class="section-head">
+      ${eyebrow('The firm')}
+      <p class="scrub" data-scrub>The Bassein Consultancy is a firm of Chartered Accountants providing direct and indirect taxation, corporate compliance, accounting and advisory services.</p>
+    </div>
     <div class="intro__grid">
       <div class="intro__copy" data-reveal>
         <p>Every engagement is partner-led and governed by the ICAI Code of Ethics: independent in judgement, confidential by default and planned around statutory deadlines.</p>
         <p>We work with owner-managed businesses, start-ups, professionals, NRIs, trusts and growing companies.</p>
         <p class="intro__links">${linkArrow('About the firm', '/about/')}</p>
-        ${photo('home-firm', { cls: 'intro__ph', alt: '', sizes: '(max-width: 860px) 100vw, 40vw', wipe: true, parallax: true })}
       </div>
       <ul class="facts" data-stagger>
-        <li class="fact" data-reveal><span class="fact__n" data-count="8">8</span><span class="fact__l">Practice areas</span></li>
-        <li class="fact" data-reveal><span class="fact__n" data-count="4">4</span><span class="fact__l">Client groups with focused support</span></li>
-        <li class="fact" data-reveal><span class="fact__n" data-count="12">12</span><span class="fact__l">Sectors we know well</span></li>
-        <li class="fact" data-reveal><span class="fact__n" data-count="6">6</span><span class="fact__l">Steps in every engagement</span></li>
+        <li class="fact" data-reveal><span class="fact__n" data-count="4">4</span><span class="fact__l">Client groups with focused support</span><span class="tri" aria-hidden="true"></span></li>
+        <li class="fact" data-reveal><span class="fact__n" data-count="6">6</span><span class="fact__l">Steps in every engagement</span><span class="tri" aria-hidden="true"></span></li>
+        <li class="fact" data-reveal><span class="fact__n" data-count="${services.length}">${services.length}</span><span class="fact__l">Practice areas</span><span class="tri" aria-hidden="true"></span></li>
+        <li class="fact" data-reveal><span class="fact__n" data-count="${F.industries.length}">${F.industries.length}</span><span class="fact__l">Sectors we know well</span><span class="tri" aria-hidden="true"></span></li>
       </ul>
     </div>
+    ${photo('home-firm', { cls: 'intro__ph', alt: '', sizes: '100vw', wipe: true, parallax: true })}
   </div>
 </section>
 
 <section class="section sheet sheet--dark" data-theme="dark" id="services">
   <div class="wrap">
     <div class="split-head">
-      ${sectionHead({ eyebrow: 'Services', title: 'Eight practice areas, one <em>accountable</em> team' })}
+      ${sectionHead({ eyebrow: 'Services', title: `${countWord(services.length, true)} practice areas, one <em>accountable</em> team` })}
       <p class="split-head__aside" data-reveal>${linkArrow('All services', '/services/')}</p>
     </div>
-    <div class="grid cols-4" data-stagger>
-      ${services.map((s) => serviceCard(s)).join('')}
-    </div>
+    ${serviceBento()}
   </div>
 </section>
 
@@ -187,7 +180,7 @@ export function home({ cfg, posts }) {
     <div class="strip strip--dark strip--why" data-reveal>
       <p class="strip__title">Why it matters</p>
       <p class="strip__text">${F.statsWhy}</p>
-      <p class="strip__punch"><span class="dot" aria-hidden="true"></span>${F.statsPunch}</p>
+      <p class="strip__punch"><span class="tri" aria-hidden="true"></span>${F.statsPunch}</p>
     </div>
   </div>
 </section>
@@ -210,7 +203,7 @@ export function home({ cfg, posts }) {
     <div class="wrap process__foot">
       <div class="process__bar" aria-hidden="true"><span data-pin-bar></span></div>
       <ul class="promises">
-        ${F.processPromises.map((p) => `<li><span class="dot" aria-hidden="true"></span>${p}</li>`).join('')}
+        ${F.processPromises.map((p) => `<li><span class="tri" aria-hidden="true"></span>${p}</li>`).join('')}
       </ul>
     </div>
   </div>
@@ -228,12 +221,12 @@ export function home({ cfg, posts }) {
         <span class="card__top"><span class="card__num">${g.num}</span>${icon(g.icon, 'card__icon')}</span>
         <span class="card__title">${g.title}</span>
         <ul class="ticks">${g.points.map((p) => `<li>${p}</li>`).join('')}</ul>
-        <span class="card__go" aria-hidden="true">${icon('arrow-up-right')}</span>
+        <span class="card__go" aria-hidden="true">${icon('arrow-right')}</span>
       </a>`).join('')}
     </div>
     <div class="sectors sectors--reel" data-reveal>
       <p class="sectors__label">Sector knowledge that shortens every conversation</p>
-      <p class="sectors__aside">${linkArrow('All twelve sectors', '/industries/')}</p>
+      <p class="sectors__aside">${linkArrow(`All ${countWord(F.industries.length)} sectors`, '/industries/')}</p>
     </div>
   </div>
   <!--md:skip--><div class="reel" data-reel>
@@ -261,7 +254,7 @@ ${mottoSection()}
         <ul class="monthly" data-reveal>
           ${CAL.monthly.map((m) => `<li><b>${m.day}<sup>th</sup></b><span>${m.label}</span></li>`).join('')}
         </ul>
-        <p data-reveal>${btn('Open the full calendar', '/compliance-calendar/', 'ink')}</p>
+        <p data-reveal>${btn('Open the full calendar', '/compliance-calendar/', 'primary')}</p>
       </div>
       <div class="cal-teaser__next" data-reveal>
         <p class="eyebrow"><span class="pulse" aria-hidden="true"></span>Coming up next</p>
@@ -280,19 +273,19 @@ ${mottoSection()}
       ${sectionHead({ eyebrow: 'Insights', title: 'Plain-language guides to what <em>changed</em>' })}
       <p class="split-head__aside" data-reveal>${linkArrow('All insights', '/insights/')}</p>
     </div>
-    <div class="grid cols-3" data-stagger>
-      ${posts.slice(0, 3).map(postCard).join('')}
+    <div class="posts--rows" data-stagger>
+      ${posts.slice(0, 4).map(postRow).join('')}
     </div>
   </div>
 </section>
 
-${ctaBand({ image: 'home-band' })}
+${ctaBand()}
 ${calData()}`;
 
   return {
-    id: 'home', path: '/', title: 'The Bassein Consultancy | Chartered Accountants: Audit, Tax, GST',
+    id: 'home', path: '/', title: 'The Bassein Consultancy | Chartered Accountants: Tax & GST',
     ogTitle: 'The Bassein Consultancy — Chartered Accountants',
-    description: 'A partner-led firm of Chartered Accountants: audit and assurance, income tax, GST, corporate compliance, accounting, Virtual CFO, FEMA and advisory.',
+    description: 'A partner-led firm of Chartered Accountants: income tax, GST, corporate compliance, accounting, Virtual CFO, FEMA and advisory.',
     body, crumbs: [], og: 'default', md: homeMd(cfg, posts)
   };
 }
@@ -302,9 +295,9 @@ function homeMd(cfg, posts) {
 
 > ${cfg.tagline}
 
-The Bassein Consultancy is a firm of Chartered Accountants providing audit and assurance, direct and indirect taxation, corporate compliance, accounting and advisory services. Every engagement is partner-led and governed by the ICAI Code of Ethics: independent in judgement, confidential by default and planned around statutory deadlines. The firm works with owner-managed businesses, start-ups, professionals, NRIs, trusts and growing companies.
+The Bassein Consultancy is a firm of Chartered Accountants providing direct and indirect taxation, corporate compliance, accounting and advisory services. Every engagement is partner-led and governed by the ICAI Code of Ethics: independent in judgement, confidential by default and planned around statutory deadlines. The firm works with owner-managed businesses, start-ups, professionals, NRIs, trusts and growing companies.
 
-## Eight practice areas
+## ${countWord(services.length, true)} practice areas
 
 ${services.map((s) => `- [${s.title}](/services/${s.slug}/): ${s.short} ${s.forWhom}.`).join('\n')}
 
@@ -361,7 +354,7 @@ export function about({ cfg }) {
     f.teamStrength && ['Team strength', f.teamStrength],
     f.city && ['Head office', f.city],
     f.icaiFrn && ['ICAI Firm Reg. No.', f.icaiFrn],
-    ['Practice areas', 8]
+    ['Practice areas', services.length]
   ].filter(Boolean);
   const teamRows = [
     t.charteredAccountants && [t.charteredAccountants, 'Chartered Accountants'],
@@ -371,7 +364,7 @@ export function about({ cfg }) {
   const initials = (n) => n.replace(/^CA\s+/i, '').split(/\s+/).map((w) => w[0]).slice(0, 2).join('');
 
   const body = `
-${pageHero({ eyebrow: 'About the firm', title: 'A partner-led chartered accountancy <em>practice</em>', lede: 'The Bassein Consultancy is a firm of Chartered Accountants providing audit and assurance, direct and indirect taxation, corporate compliance, accounting and advisory services.', crumbs: [{ label: 'About' }], image: 'page-about' })}
+${pageHero({ eyebrow: 'About the firm', title: 'A partner-led chartered accountancy <em>practice</em>', lede: 'The Bassein Consultancy is a firm of Chartered Accountants providing direct and indirect taxation, corporate compliance, accounting and advisory services.', crumbs: [{ label: 'About' }], image: 'page-about' })}
 
 <section class="section section--flush-top">
   <div class="wrap about-intro">
@@ -383,7 +376,7 @@ ${pageHero({ eyebrow: 'About the firm', title: 'A partner-led chartered accounta
     <dl class="fact-tiles" data-stagger>
       ${facts.map(([k, v]) => `<div class="fact-tile" data-reveal><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}
       <div class="fact-tile" data-reveal><dt>Client groups</dt><dd>4</dd></div>
-      <div class="fact-tile" data-reveal><dt>Sectors</dt><dd>12</dd></div>
+      <div class="fact-tile" data-reveal><dt>Sectors</dt><dd>${F.industries.length}</dd></div>
       <div class="fact-tile" data-reveal><dt>Engagement models</dt><dd>4</dd></div>
     </dl>
   </div>
@@ -415,7 +408,7 @@ ${pageHero({ eyebrow: 'About the firm', title: 'A partner-led chartered accounta
 
 ${mottoSection()}
 
-<section class="section" id="people">
+${cfg.showPeople ? `<section class="section" id="people">
   <div class="wrap">
     ${sectionHead({ eyebrow: 'People', title: 'Partner-led, from first meeting to final <em>sign-off</em>' })}
     <div class="people">
@@ -434,7 +427,7 @@ ${mottoSection()}
       <aside class="people__team" data-reveal>
         <p class="eyebrow">The team</p>
         ${teamRows.length ? `<dl class="team-rows">${teamRows.map(([n, l]) => `<div><dt>${esc(n)}</dt><dd>${l}</dd></div>`).join('')}</dl>` : `<ul class="team-list">
-          <li>${icon('audit')}<span>Chartered Accountants</span></li>
+          <li>${icon('seal')}<span>Chartered Accountants</span></li>
           <li>${icon('book')}<span>Semi-qualified professionals and article assistants</span></li>
           <li>${icon('users')}<span>Accounts, payroll and support staff</span></li>
         </ul>`}
@@ -442,7 +435,7 @@ ${mottoSection()}
       </aside>
     </div>
   </div>
-</section>
+</section>` : ''}
 
 <section class="section section--flush-top">
   <div class="wrap">
@@ -454,17 +447,17 @@ ${mottoSection()}
 ${ctaBand()}`;
 
   return {
-    id: 'about', path: '/about/', title: 'About the Firm', updated: '2026-12-14',
-    description: 'The Bassein Consultancy is a partner-led firm of Chartered Accountants governed by the ICAI Code of Ethics. Our vision, mission, six principles and people.',
+    id: 'about', path: '/about/', title: 'About the Firm',
+    description: 'The Bassein Consultancy is a partner-led firm of Chartered Accountants governed by the ICAI Code of Ethics. Our vision, mission, principles and commitments.',
     crumbs: [{ label: 'About' }], body, schemaType: 'AboutPage', og: 'about',
-    schema: cfg.people.map((p) => ({ '@type': 'Person', name: p.name, ...(p.role ? { jobTitle: p.role } : {}), ...(p.photo ? { image: cfg.siteUrl + p.photo } : {}), worksFor: { '@id': `${cfg.siteUrl}/#organization` }, hasOccupation: { '@type': 'Occupation', name: 'Chartered Accountant' } }))
+    schema: !cfg.showPeople ? [] : cfg.people.map((p) => ({ '@type': 'Person', name: p.name, ...(p.role ? { jobTitle: p.role } : {}), ...(p.photo ? { image: cfg.siteUrl + p.photo } : {}), worksFor: { '@id': `${cfg.siteUrl}/#organization` }, hasOccupation: { '@type': 'Occupation', name: 'Chartered Accountant' } }))
   };
 }
 
 /* ---------- services index ---------- */
 export function servicesIndex({ cfg }) {
   const body = `
-${pageHero({ eyebrow: 'Services', title: 'Eight practice areas, one <em>accountable</em> team', lede: 'From the statutory audit to the board pack, the work is organised into eight practice areas and delivered by one team, with a partner accountable for each engagement.', crumbs: [{ label: 'Services' }], dark: true, image: 'page-services' })}
+${pageHero({ eyebrow: 'Services', title: `${countWord(services.length, true)} practice areas, one <em>accountable</em> team`, lede: `From the tax return to the board pack, the work is organised into ${countWord(services.length)} practice areas and delivered by one team, with a partner accountable for each engagement.`, crumbs: [{ label: 'Services' }], image: 'page-services' })}
 
 <section class="section">
   <div class="wrap">
@@ -473,10 +466,11 @@ ${pageHero({ eyebrow: 'Services', title: 'Eight practice areas, one <em>accounta
         <a class="svc-row__link spot" href="/services/${s.slug}/">
           <span class="svc-row__num">${s.num}</span>
           <span class="svc-row__main">
-            <span class="svc-row__title"><span>${esc(s.title)}</span>${icon('arrow-up-right')}</span>
+            <span class="svc-row__title"><span>${esc(s.title)}</span></span>
             <span class="svc-row__for">${esc(s.forWhom)}</span>
           </span>
           <span class="svc-row__scope">${s.scope.slice(0, 4).map((x) => `<span>${esc(x)}</span>`).join('')}<span class="svc-row__more">+ ${s.scope.length - 4} more</span></span>
+          <span class="svc-row__go" aria-hidden="true">${icon('arrow-down-right')}</span>
         </a>
       </li>`).join('')}
     </ol>
@@ -498,7 +492,7 @@ ${pageHero({ eyebrow: 'Services', title: 'Eight practice areas, one <em>accounta
         <span class="card__top"><span class="card__num">${g.num}</span>${icon(g.icon, 'card__icon')}</span>
         <span class="card__title">${g.title}</span>
         <span class="card__text">${g.lede}</span>
-        <span class="card__go" aria-hidden="true">${icon('arrow-up-right')}</span>
+        <span class="card__go" aria-hidden="true">${icon('arrow-right')}</span>
       </a>`).join('')}
     </div>
   </div>
@@ -506,8 +500,8 @@ ${pageHero({ eyebrow: 'Services', title: 'Eight practice areas, one <em>accounta
 
 ${ctaBand()}`;
   return {
-    id: 'services', path: '/services/', title: 'Audit, Tax, GST & Advisory Services',
-    description: 'Eight practice areas: audit and assurance, direct tax, GST, corporate and ROC compliance, accounting and Virtual CFO, advisory, FEMA and NRI, and risk.',
+    id: 'services', path: '/services/', title: 'Tax, GST, ROC & Advisory Services',
+    description: `${countWord(services.length, true)} practice areas: direct tax, GST, corporate and ROC compliance, accounting and Virtual CFO, advisory, FEMA and NRI services, and risk and governance.`,
     crumbs: [{ label: 'Services' }], body, schemaType: 'CollectionPage', og: 'services',
     schema: [{ '@type': 'ItemList', name: 'Practice areas', itemListElement: services.map((s, i) => ({ '@type': 'ListItem', position: i + 1, name: s.title, url: `${cfg.siteUrl}/services/${s.slug}/` })) }]
   };
@@ -520,7 +514,7 @@ export function servicePage(s, { cfg, posts }) {
   const idx = services.indexOf(s);
   const next = services[(idx + 1) % services.length];
   const body = `
-${pageHero({ eyebrow: `Practice area ${s.num} of 08`, title: esc(s.title), lede: esc(s.lede), crumbs: [{ label: 'Services', href: '/services/' }, { label: s.title }], dark: true, num: s.num, image: s.slug, extra: `<p class="page-hero__for" data-reveal>${icon('users')}<span>${esc(s.forWhom)}</span></p>` })}
+${pageHero({ eyebrow: `Practice area ${s.num} of ${String(services.length).padStart(2, '0')}`, title: esc(s.title), lede: esc(s.lede), crumbs: [{ label: 'Services', href: '/services/' }, { label: s.title }], num: s.num, image: s.slug, extra: `<p class="page-hero__for" data-reveal>${icon('users')}<span>${esc(s.forWhom)}</span></p>` })}
 
 <section class="section">
   <div class="wrap svc">
@@ -530,7 +524,7 @@ ${pageHero({ eyebrow: `Practice area ${s.num} of 08`, title: esc(s.title), lede:
     <aside class="svc__scope card" data-reveal>
       <h2 class="svc__scope-title">What we cover</h2>
       <ul class="ticks ticks--lg">${s.scope.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
-      <p>${btn('Discuss this service', '/contact/', 'red')}</p>
+      <p>${btn('Discuss this service', '/contact/', 'primary')}</p>
     </aside>
   </div>
 </section>
@@ -539,7 +533,7 @@ ${pageHero({ eyebrow: `Practice area ${s.num} of 08`, title: esc(s.title), lede:
   <div class="wrap">
     ${sectionHead({ eyebrow: 'How we work on it', title: 'The way the work is <em>done</em>' })}
     <div class="grid cols-4" data-stagger>
-      ${s.approach.map((a, i) => `<article class="card card--dark spot" data-reveal>
+      ${s.approach.map((a, i) => `<article class="card spot" data-reveal>
         <span class="card__num">0${i + 1}</span>
         <h3 class="card__title">${esc(a.title)}</h3>
         <p class="card__text">${esc(a.text)}</p>
@@ -583,7 +577,7 @@ ${relPosts.length ? `<section class="section section--flush-top">
       ${sectionHead({ eyebrow: 'Related services', title: 'Often engaged <em>together</em>' })}
       <p class="split-head__aside" data-reveal>${linkArrow(`Next: ${esc(next.title)}`, `/services/${next.slug}/`)}</p>
     </div>
-    <div class="grid cols-3" data-stagger>${related.map((r) => serviceCard(r, { dark: false })).join('')}</div>
+    <div class="grid cols-3" data-stagger>${related.map((r) => serviceCard(r)).join('')}</div>
   </div>
 </section>
 
@@ -633,7 +627,7 @@ ${pageHero({ eyebrow: 'Who we serve', title: 'Focused support for four <em>clien
   <div class="wrap">
     <div class="split-head">
       ${sectionHead({ eyebrow: 'Industries', title: 'Sector knowledge that <em>shortens</em> every conversation' })}
-      <p class="split-head__aside" data-reveal>${linkArrow('All twelve sectors', '/industries/')}</p>
+      <p class="split-head__aside" data-reveal>${linkArrow(`All ${countWord(F.industries.length)} sectors`, '/industries/')}</p>
     </div>
     <ul class="sector-grid" data-stagger>
       ${F.industries.map((i) => `<li class="sector" data-reveal><strong>${i.title}</strong><span>${i.text}</span></li>`).join('')}
@@ -652,7 +646,7 @@ ${ctaBand()}`;
 /* ---------- industries ---------- */
 export function industries() {
   const body = `
-${pageHero({ eyebrow: 'Industries', title: 'Sector knowledge that <em>shortens</em> every conversation', lede: 'Twelve sectors where we already know the accounting questions, the GST positions and the reports your lenders and regulators expect.', crumbs: [{ label: 'Industries' }], image: 'page-industries' })}
+${pageHero({ eyebrow: 'Industries', title: 'Sector knowledge that <em>shortens</em> every conversation', lede: `${countWord(F.industries.length, true)} sectors where we already know the accounting questions, the GST positions and the reports your lenders and regulators expect.`, crumbs: [{ label: 'Industries' }], image: 'page-industries' })}
 
 <section class="section section--flush-top">
   <div class="wrap">
@@ -671,17 +665,17 @@ ${pageHero({ eyebrow: 'Industries', title: 'Sector knowledge that <em>shortens</
 <section class="section sheet sheet--dark" data-theme="dark">
   <div class="wrap">
     <div class="split-head">
-      ${sectionHead({ eyebrow: 'Services', title: 'The same eight practice areas, applied to your <em>sector</em>' })}
+      ${sectionHead({ eyebrow: 'Services', title: `The same ${countWord(services.length)} practice areas, applied to your <em>sector</em>` })}
       <p class="split-head__aside" data-reveal>${linkArrow('All services', '/services/')}</p>
     </div>
-    <div class="grid cols-4" data-stagger>${services.map((s) => serviceCard(s)).join('')}</div>
+    ${serviceBento()}
   </div>
 </section>
 
 ${ctaBand()}`;
   return {
-    id: 'industries', path: '/industries/', title: 'Industries We Work With: 12 Sectors',
-    description: 'Chartered accountancy for twelve sectors, including manufacturing, real estate, start-ups, healthcare, retail and D2C, hospitality, logistics, banks and non-profits.',
+    id: 'industries', path: '/industries/', title: `Industries We Work With: ${F.industries.length} Sectors`,
+    description: `Chartered accountancy for ${countWord(F.industries.length)} sectors, including manufacturing, real estate, start-ups, healthcare, retail and D2C, hospitality, logistics and non-profits.`,
     crumbs: [{ label: 'Industries' }], body, og: 'industries'
   };
 }
@@ -689,7 +683,7 @@ ${ctaBand()}`;
 /* ---------- approach ---------- */
 export function approach() {
   const body = `
-${pageHero({ eyebrow: 'Approach', title: 'A six-step engagement <em>rhythm</em>', lede: 'The same sequence on every engagement, large or small: understand, diagnose, plan, execute, report and stay ahead.', crumbs: [{ label: 'Approach' }], dark: true, image: 'page-approach', extra: `<ul class="promises promises--hero" data-reveal>${F.processPromises.map((p) => `<li><span class="dot" aria-hidden="true"></span>${p}</li>`).join('')}</ul>` })}
+${pageHero({ eyebrow: 'Approach', title: 'A six-step engagement <em>rhythm</em>', lede: 'The same sequence on every engagement, large or small: understand, diagnose, plan, execute, report and stay ahead.', crumbs: [{ label: 'Approach' }], image: 'page-approach', extra: `<ul class="promises promises--hero" data-reveal>${F.processPromises.map((p) => `<li><span class="tri" aria-hidden="true"></span>${p}</li>`).join('')}</ul>` })}
 
 <section class="section">
   <div class="wrap narrow-wide">
@@ -737,7 +731,7 @@ ${pageHero({ eyebrow: 'Approach', title: 'A six-step engagement <em>rhythm</em>'
   <div class="wrap">
     ${sectionHead({ eyebrow: 'Our commitments', title: 'What every client can <em>expect</em> from us' })}
     <div class="grid cols-3" data-stagger>
-      ${F.commitments.map((p) => `<article class="card card--dark spot" data-reveal>
+      ${F.commitments.map((p) => `<article class="card spot" data-reveal>
         <span class="card__top"><span class="card__num">${p.num}</span>${icon(p.icon, 'card__icon')}</span>
         <h3 class="card__title">${p.title}</h3>
         <p class="card__text">${p.text}</p>

@@ -2,7 +2,7 @@
 title: "Frequently Asked Questions"
 description: "Answers to common questions about The Bassein Consultancy: services, the partner-led model, engagement steps, fees, remote working and data handling."
 url: https://tbc-henna.vercel.app/faq/
-updated: 2026-12-11
+updated: 2026-12-23
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 
@@ -19,7 +19,7 @@ About the firm, how an engagement runs, and the compliance changes of 2026 and 2
 
 **What does The Bassein Consultancy do?**
 
-The Bassein Consultancy is a firm of Chartered Accountants providing audit and assurance, direct and indirect taxation, corporate compliance, accounting and advisory services. The work is organised into eight practice areas, from statutory audit and income tax to FEMA, forensic and governance work.
+The Bassein Consultancy is a firm of Chartered Accountants providing direct and indirect taxation, corporate compliance, accounting and advisory services. The work is organised into seven practice areas, from income tax and GST to FEMA, forensic and governance work.
 
 **Who do you work with?**
 
@@ -41,7 +41,7 @@ With a discovery meeting about your business, entities, people and current filin
 
 **What engagement models do you offer?**
 
-Four: a compliance retainer for businesses that want every filing handled all year; project assignments for defined pieces of work such as an audit, valuation or restructuring; Virtual CFO support for growing companies without a full-time finance head; and advisory on call for owners who want advice before they decide.
+Four: a compliance retainer for businesses that want every filing handled all year; project assignments for defined pieces of work such as an incorporation, valuation or restructuring; Virtual CFO support for growing companies without a full-time finance head; and advisory on call for owners who want advice before they decide.
 
 **How are fees decided?**
 
@@ -61,7 +61,7 @@ Documents are exchanged through access-controlled cloud folders instead of loose
 
 **We already have a chartered accountant. How does a change work?**
 
-A change of auditor follows a set professional process. The incoming auditor communicates with the outgoing auditor in writing before accepting the appointment, and the company completes the required resolutions and filings. For non-audit work such as accounting or advisory, a handover of records is usually all that is needed.
+For accounting, tax and compliance work, a handover of records is usually all that is needed. We agree a list of documents with you, review past filings during the health-check and set out any open points in writing before we take over.
 
 ## Compliance in 2026 and 2027
 
@@ -81,4 +81,4 @@ Because the tax system does. The Annual Information Statement cross-checks repor
 
 Note the section and the due date, download the complete notice from the portal, and avoid replying in haste. Share it with your chartered accountant along with the relevant return and workings. Most notices are resolved with a reconciliation and a reasoned reply filed on time.
 
-Each practice area has its own questions: [Audit & Assurance](https://tbc-henna.vercel.app/services/audit-assurance/#faq), [Direct Taxation](https://tbc-henna.vercel.app/services/direct-taxation/#faq), [GST & Indirect Taxes](https://tbc-henna.vercel.app/services/gst-indirect-taxes/#faq), [Corporate & ROC Compliance](https://tbc-henna.vercel.app/services/corporate-roc-compliance/#faq), [Accounting, MIS & Virtual CFO](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/#faq), [Advisory & Transactions](https://tbc-henna.vercel.app/services/advisory-transactions/#faq), [FEMA, International & NRI](https://tbc-henna.vercel.app/services/fema-international-nri/#faq), [Risk, Forensic & Governance](https://tbc-henna.vercel.app/services/risk-forensic-governance/#faq).
+Each practice area has its own questions: [Direct Taxation](https://tbc-henna.vercel.app/services/direct-taxation/#faq), [GST & Indirect Taxes](https://tbc-henna.vercel.app/services/gst-indirect-taxes/#faq), [Corporate & ROC Compliance](https://tbc-henna.vercel.app/services/corporate-roc-compliance/#faq), [Accounting, MIS & Virtual CFO](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/#faq), [Advisory & Transactions](https://tbc-henna.vercel.app/services/advisory-transactions/#faq), [FEMA, International & NRI](https://tbc-henna.vercel.app/services/fema-international-nri/#faq), [Risk, Forensic & Governance](https://tbc-henna.vercel.app/services/risk-forensic-governance/#faq).

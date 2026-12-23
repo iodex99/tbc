@@ -1,6 +1,6 @@
 # The Bassein Consultancy — website
 
-Website for The Bassein Consultancy, a partner-led firm of Chartered Accountants. Forty pages: eight practice areas,
+Website for The Bassein Consultancy, a partner-led firm of Chartered Accountants. Thirty-nine pages: seven practice areas,
 twelve articles, a compliance calendar, a regulatory tracker, two calculators, a glossary and FAQs, with scroll
 animation, on-site search, full SEO markup and machine-readable files for AI assistants.
 
@@ -59,4 +59,4 @@ The site is written to comply with the ICAI Code of Ethics: it is informational,
 or fee information, and includes a disclaimer on every page. Articles are general information and should be reviewed
 by a partner before the site is promoted.
 
-Fonts: Geist and Instrument Serif, both under the SIL Open Font License.
+Fonts: Mona Sans and Inter, both under the SIL Open Font License.

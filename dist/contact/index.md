@@ -2,7 +2,7 @@
 title: "Contact the Firm"
 description: "Contact The Bassein Consultancy, Chartered Accountants. Tell us about your business and current filings; every query is acknowledged within one working day."
 url: https://tbc-henna.vercel.app/contact/
-updated: 2026-12-11
+updated: 2026-12-23
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 

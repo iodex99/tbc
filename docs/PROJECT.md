@@ -1,6 +1,6 @@
 # Project memory
 
-Last updated: 2026-12-11. Update this file whenever the structure, pages or behaviour change.
+Last updated: 2026-12-23. Update this file whenever the structure, pages or behaviour change.
 
 ## What this is
 
@@ -30,7 +30,7 @@ src/assets, src/static ── copied ──────────────�
                                              site.webmanifest, compliance-calendar.ics, humans.txt, .nojekyll
 ```
 
-- `build/site.mjs` — loads config and posts, builds the list of 40 page objects, exports `SITE_UPDATED`.
+- `build/site.mjs` — loads config and posts, builds the list of 39 page objects, exports `SITE_UPDATED` and `LAW_REVIEWED`.
 - `build/pages-main.mjs` — home, about, services index, service page, who we serve, industries, approach.
 - `build/pages-more.mjs` — calendar, tracker, insights index, article, tools, calculators, FAQ, glossary, careers,
   contact, privacy, disclaimer, HTML sitemap, 404.
@@ -39,7 +39,7 @@ src/assets, src/static ── copied ──────────────�
 - `build/lib/icons.mjs` — inline SVG icons and the brand mark.
 - `build/check.mjs` — static QA over `dist/`. Fails the build on errors.
 - `build/og.mjs` — renders the 1200×630 social images into `src/assets/img/og/` (needs Chromium; see below).
-- `build/tools/make-icons.py` — regenerates favicon and app icons (Pillow).
+- `build/tools/make-icons.py` — regenerates favicon and app icons (Pillow). `build/tools/duotone.py` — the photo grade.
 
 A page object looks like `{ id, path, title, seoTitle?, description, crumbs, body, og, schemaType?, schema?, scripts?,
 md?, noindex? }`. `layout()` wraps it with head tags, header and footer.
@@ -52,13 +52,13 @@ use to find `search-index.json`. The 404 page is the exception: it is served at 
 links prefixed with the base path derived from `siteUrl`. Canonical, Open Graph, sitemap, feed and llms.txt URLs are
 absolute and come from `siteUrl`.
 
-## Pages (40)
+## Pages (39)
 
 | Section | Paths |
 | --- | --- |
 | Home | `/` |
 | Firm | `/about/`, `/approach/`, `/who-we-serve/`, `/industries/`, `/careers/`, `/contact/` |
-| Services | `/services/` and eight practice areas: `audit-assurance`, `direct-taxation`, `gst-indirect-taxes`, `corporate-roc-compliance`, `accounting-mis-virtual-cfo`, `advisory-transactions`, `fema-international-nri`, `risk-forensic-governance` |
+| Services | `/services/` and seven practice areas: `direct-taxation`, `gst-indirect-taxes`, `corporate-roc-compliance`, `accounting-mis-virtual-cfo`, `advisory-transactions`, `fema-international-nri`, `risk-forensic-governance` |
 | Insights | `/insights/` and 12 articles in `content/posts/` |
 | Resources | `/compliance-calendar/`, `/regulatory-tracker/`, `/tools/`, `/tools/gst-calculator/`, `/tools/advance-tax-calculator/`, `/faq/`, `/glossary/` |
 | Legal and utility | `/privacy/`, `/disclaimer/`, `/sitemap/`, `/404.html` |
@@ -68,7 +68,7 @@ triggers, four FAQs, related insights, related services.
 
 ## Content model
 
-- `content/services.mjs` — eight services. Scope bullets are from the deck; approach, deliverables, triggers and FAQs
+- `content/services.mjs` — seven services (Audit & Assurance was removed on 23 December 2026). Scope bullets are from the deck; approach, deliverables, triggers and FAQs
   were written for the site.
 - `content/firm.mjs` — vision, mission, six principles, ICAI motto, regulatory timeline, statistics, client groups,
   industries, process steps, engagement models, digital practices, platforms, commitments, sources.
@@ -83,14 +83,29 @@ To add an article: create the `.md` file, add its slug to `POST_ORDER` in `build
 
 ## Design system
 
-Taken from the deck and logo.
+Since 23 December 2026 the look follows the "Orbit" landing page the owner chose as a reference (Behance gallery
+253736431): deep indigo light on near-black, white sheets with large radii, wide headings, thin numerals. The style is
+borrowed; its name, artwork, copy and logo are not.
 
-- Colours: ink `#0f1a1e`, panel `#1b2128`, dark card `#262d36`, paper `#f5f3f4`, canvas `#e9e9e9`, brand red
-  `#ef334b` (button `#d91a3c`, red text on light `#c2143a`).
-- Shapes: rounded dark "sheets" on a grey canvas, a floating pill header, uppercase tracked labels.
-- Type: Geist (variable, self-hosted) with Instrument Serif italic for the accent word in headings. Devanagari uses
-  system fonts.
+- Colours: near-black `#040404` and `#05060f`, indigo `#202cad` and `#373d81`, iris `#6f7ae6`, lavender `#b4baf0`,
+  paper `#f5f5f8`, white. Red `#b3123a` is used only for form errors.
+- Layout: full-width bands. White sections sit on top of dark ones and overlap them by `--rs` with rounded corners
+  (the `main > .section` rules near the top of the stylesheet). Page heroes are always dark, with a drifting `.aurora`.
+- Type: Mona Sans (variable, about 122% width) for headings, Inter for text and numerals, both self-hosted.
+  Devanagari uses system fonts.
+- Heading gradient: runs left to right (`--g0` to `--g1`). `main.js` (`tint()`) gives each word its slice of it as
+  `--a` and `--b`; without JavaScript the heading carries the gradient itself.
+- Motifs: `.tri` (three dots), `.smear` (a word that dissolves in a diagonal blur: hero, footer, 404), `.round`
+  (circled arrow), `.bento` (services on dark), `.facts` and `.stat` (thin numerals with fading rules),
+  `.post-card--row` (article rows, first one highlighted until another is hovered).
 - One stylesheet: `src/assets/css/main.css`. Tokens are CSS custom properties at the top.
+
+### Logo
+
+A B built from a wall (the stem) and two arches, after the gateways of Bassein Fort turned on their side. Geometry is
+`MARK` in `build/lib/icons.mjs` (viewBox 57 x 100: `frame` and `core` paths); `build/tools/make-icons.py`,
+`src/static/favicon.svg` and `src/assets/img/logo.svg` repeat the same shapes. Frame white with a lavender core on
+dark, black with an indigo core on light.
 
 ## Motion and interaction (`src/assets/js/main.js`)
 
@@ -104,16 +119,20 @@ All vanilla JS. Everything respects `prefers-reduced-motion`, and the page is fu
   inner parallax (`data-parallax`, sets `--py`), zoom on card hover, and on the home page two rows of sector photos
   that drift in opposite directions with the scroll (`data-reel`). Without JavaScript or with reduced motion the
   photos are static and the reel scrolls sideways by hand.
-- Timeline and vertical-step fill lines, hero bars with pointer parallax, service marquee, night-sky motto section,
-  cursor spotlight on cards, magnetic buttons.
-- Header: switches light/dark theme over dark sections (`data-over`; the build sets the starting value), hides on
+- Timeline and vertical-step fill lines, drifting hero light, a hero word whose blurred end leans away from the
+  pointer (`data-drift="word"`), night-sky motto section, magnetic buttons.
+- Header: transparent at the top of a page (`is-top`), glass once scrolled, switches light/dark theme over dark sections (`data-over`; the build sets the starting value), hides on
   scroll down, mega menus, mobile menu, scroll progress bar.
 - Search palette: Ctrl/Cmd+K or `/`, reads `search-index.json`.
 - "Next statutory date" widgets read the calendar JSON embedded in the page (`#cal-data`).
 - Page scripts: `calendar.js` (filters, current month), `insights.js` (filters, table of contents, glossary filter),
   `tools.js` (GST and advance-tax calculators), `contact.js` (validation and delivery).
 
-## Partner photos
+## People section and partner photos
+
+The People section on the about page is **hidden for now** at the owner's request. `"showPeople": false` in
+`site.config.json` removes the section, the `Person` and `employee` schema, the People line in `llms.txt` and the
+portrait files from `dist/`. Set it to `true` and rebuild to bring everything back; the data and photo are untouched.
 
 `people[].photo` in `site.config.json` is a root-absolute path to a JPEG, for example
 `/assets/img/people/nitesh-jha-880.jpg`. If the name ends in `-880.jpg` and files `<name>-440.jpg`,
@@ -124,22 +143,22 @@ as JPEG (quality about 84) and WebP (about 82) into `src/assets/img/people/`, an
 
 ## Stock photographs
 
-50 CC0 photographs from Openverse (StockSnap, rawpixel and Flickr public-domain uploads) give the site its imagery.
+47 CC0 photographs from Openverse (StockSnap, rawpixel and Flickr public-domain uploads) give the site its imagery.
 They are illustrative only and never presented as the firm, its people, offices or clients.
 
-- Files: `src/assets/img/photos/<key>-{480,960}.{webp,jpg}`, cropped to 3:2, lightly desaturated (colour 0.86,
-  contrast 1.04), metadata stripped. About 50 kB (WebP) and 100 kB (JPEG) at 960 px.
+- Files: `src/assets/img/photos/<key>-{480,960}.{webp,jpg}`, cropped to 3:2, graded as an indigo duotone
+  (`build/tools/duotone.py`), metadata stripped. About 50 kB (WebP) and 100 kB (JPEG) at 960 px.
 - Registry: `content/photos.json`, keyed by `<key>`: `alt`, `width`, `height`, and the credit (`title`, `creator`,
   `source`, `url`, `license`). The disclaimer page lists every credit under "Photographs".
 - Keys follow the content: a service slug, a post slug, a client-group slug, `ind-*` for industries (the `photo`
-  field in `content/firm.mjs`), `page-*` for page heroes, `home-firm` and `home-band`.
+  field in `content/firm.mjs`), `page-*` for page heroes, `home-firm`.
 - Helper: `photo(key, { sizes, cls, alt, eager, wipe, parallax })` in `build/lib/templates.mjs` returns a
   `<span class="ph">` with a WebP/JPEG `<picture>`, so it can sit inside a card link. An unknown key renders nothing.
   Card and hero images pass `alt: ''` (decorative, the text beside them says the same); article covers keep the
   descriptive alt from the registry.
 - Where they appear: page heroes (`pageHero({ image })`, two columns, the service number over the photo), service,
   client-group, industry and article cards, article covers, client-group panels, the home intro, the two-row sector
-  reel on the home page, and behind the home call-to-action (`ctaBand({ image })`).
+  reel on the home page, and on hover in the home service cards.
 - Adding or swapping one: save a CC0 photo, crop it to 3:2, export the four files with the same grade, and add its
   entry to `content/photos.json` with alt text and credit.
 
@@ -151,9 +170,9 @@ those is configured.
 
 ## Testing
 
-- `npm test` — build plus static checks (links, anchors and `srcset` files included). Current result: 40 pages,
+- `npm test` — build plus static checks (links, anchors and `srcset` files included). Current result: 39 pages,
   0 errors, 0 warnings.
-- `tests/sweep.mjs` — loads every page at desktop and mobile size; reports console errors, failed requests,
+- `tests/sweep.mjs` — loads every page at desktop and mobile size, several at a time; reports console errors, failed requests,
   horizontal overflow and reveal elements that never appear.
 - `tests/interact.mjs` — 56 checks: menus, search, both calculators, calendar and article filters, table of contents,
   glossary, FAQ, contact form validation, mobile menu, reduced motion, no-JavaScript.

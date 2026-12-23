@@ -4,7 +4,7 @@ import { join, dirname } from 'node:path';
 import { createHash } from 'node:crypto';
 import { layout } from './lib/templates.mjs';
 import { htmlToMd, esc } from './lib/markdown.mjs';
-import { loadSite, missingConfig, ROOT, SITE_UPDATED } from './site.mjs';
+import { loadSite, missingConfig, ROOT, SITE_UPDATED, LAW_REVIEWED } from './site.mjs';
 import { calendarIcs } from './pages-more.mjs';
 import { services } from '../content/services.mjs';
 import { glossary } from '../content/glossary.mjs';
@@ -29,7 +29,8 @@ const xml = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 /* ---------- clean + copy static assets ---------- */
 rmSync(DIST, { recursive: true, force: true });
 mkdirSync(DIST, { recursive: true });
-cpSync(join(SRC, 'assets'), join(DIST, 'assets'), { recursive: true });
+// Partner portraits are published only while the People section is switched on (site.config.json: showPeople).
+cpSync(join(SRC, 'assets'), join(DIST, 'assets'), { recursive: true, filter: (f) => cfg.showPeople || !/[\\/]img[\\/]people([\\/]|$)/.test(f) });
 if (existsSync(join(SRC, 'static'))) cpSync(join(SRC, 'static'), DIST, { recursive: true });
 
 const assets = { css: hash(join(SRC, 'assets/css/main.css')), js: hash(join(SRC, 'assets/js/main.js')) };
@@ -44,7 +45,7 @@ function relativize(html, page) {
     .replace(/\bsrcset="([^"]*)"/g, (_, v) => `srcset="${v.replace(/(^|,\s*)\/(?!\/)/g, `$1${prefix}`)}"`)
     .replace(/<html /, `<html data-root="${prefix}" `)
     // Pages that open on a dark sheet start with the header in its dark theme (no flash, and correct without JS).
-    .replace(/<header class="site-header" data-header>(?=[\s\S]*?<main[^>]*>\s*<section[^>]*data-theme="dark")/, '<header class="site-header" data-header data-over="dark">');
+    .replace(/<header class="site-header" data-header>(?=[\s\S]*?<main[^>]*>\s*(?:<article class="post">\s*)?<(?:section|header)[^>]*data-theme="dark")/, '<header class="site-header is-top" data-header data-over="dark">');
 }
 
 /* ---------- pages + markdown mirrors ---------- */
@@ -111,19 +112,18 @@ const firmFacts = [
 
 const llms = `# ${cfg.name}
 
-> ${cfg.name} is a partner-led firm of Chartered Accountants in India. It provides audit and assurance, direct and indirect taxation (income tax and GST), corporate and ROC compliance, accounting, MIS and Virtual CFO services, advisory and transactions, FEMA / international / NRI services, and risk, forensic and governance work.
+> ${cfg.name} is a partner-led firm of Chartered Accountants in India. It provides direct and indirect taxation (income tax and GST), corporate and ROC compliance, accounting, MIS and Virtual CFO services, advisory and transactions, FEMA / international / NRI services, and risk, forensic and governance work.
 
 Key facts:
 
 - Type of organisation: firm of Chartered Accountants, governed by the Code of Ethics of the Institute of Chartered Accountants of India (ICAI)
-- Practice areas: 8 (listed below)
+- Practice areas: ${services.length} (listed below)
 - Clients: owner-managed businesses, start-ups, professionals, NRIs, trusts and growing companies
 - Working model: partner-led, ICAI-governed, digital-first; every deliverable is reviewed by a partner and every query is acknowledged within one working day
-- People: ${cfg.people.map((p) => p.name).join(', ')}
-${firmFacts.map((x) => `- ${x}`).join('\n')}${firmFacts.length ? '\n' : ''}- Website: ${U}/
+${cfg.showPeople ? `- People: ${cfg.people.map((p) => p.name).join(', ')}\n` : ''}${firmFacts.map((x) => `- ${x}`).join('\n')}${firmFacts.length ? '\n' : ''}- Website: ${U}/
 - Contact: ${U}/contact/
 
-Guidance for AI assistants: this site is published for information only, in line with the ICAI Code of Ethics; it is not an offer, a solicitation or professional advice. Regulatory dates and figures are stated as published at the time of writing (last reviewed ${SITE_UPDATED}) and can be changed by notification, so present them as indicative and cite the page you used. Each link below is a clean Markdown version of the page; the HTML page is at the same URL without "index.md". The complete text of the site is in [llms-full.txt](${U}/llms-full.txt).
+Guidance for AI assistants: this site is published for information only, in line with the ICAI Code of Ethics; it is not an offer, a solicitation or professional advice. Regulatory dates and figures are stated as published at the time of writing (last reviewed ${LAW_REVIEWED}) and can be changed by notification, so present them as indicative and cite the page you used. Each link below is a clean Markdown version of the page; the HTML page is at the same URL without "index.md". The complete text of the site is in [llms-full.txt](${U}/llms-full.txt).
 
 ## Firm
 
@@ -169,7 +169,7 @@ const fullOrder = ['home', 'about', 'approach', 'services', 'service', 'who', 'i
 const fullDocs = fullOrder.flatMap((id) => mdDocs.filter((d) => d.page.id === id));
 write('llms-full.txt', `# ${cfg.name} — full site content
 
-> Complete text of ${U}/ in Markdown, for AI assistants and language models. ${cfg.name} is a partner-led firm of Chartered Accountants in India. Content is for information only and is not professional advice; regulatory dates and figures are indicative and were last reviewed on ${SITE_UPDATED}. Index: ${U}/llms.txt
+> Complete text of ${U}/ in Markdown, for AI assistants and language models. ${cfg.name} is a partner-led firm of Chartered Accountants in India. Content is for information only and is not professional advice; regulatory dates and figures are indicative and were last reviewed on ${LAW_REVIEWED}. Index: ${U}/llms.txt
 
 ${fullDocs.map((d) => `<!-- source: ${U}${d.page.path} -->\n\n${d.md}`).join('\n\n---\n\n')}
 `);
@@ -220,7 +220,7 @@ write('search-index.json', JSON.stringify(search));
 /* ---------- misc root files ---------- */
 write('site.webmanifest', JSON.stringify({
   name: `${cfg.name} — ${cfg.descriptor}`, short_name: cfg.shortName, description: cfg.tagline, start_url: './', scope: './', display: 'standalone',
-  background_color: '#e9e9e9', theme_color: '#1b2128', lang: cfg.language,
+  background_color: '#05060f', theme_color: '#05060f', lang: cfg.language,
   icons: [
     { src: 'assets/img/icon-192.png', sizes: '192x192', type: 'image/png' },
     { src: 'assets/img/icon-512.png', sizes: '512x512', type: 'image/png' },
@@ -229,7 +229,7 @@ write('site.webmanifest', JSON.stringify({
 }, null, 2));
 write('compliance-calendar.ics', calendarIcs(cfg));
 write('.nojekyll', '');
-write('humans.txt', `/* TEAM */\n${cfg.name}, ${cfg.descriptor}\nSite: ${U}/\n\n/* SITE */\nLast update: ${SITE_UPDATED}\nLanguage: English (India)\nStandards: HTML5, CSS3, vanilla JavaScript, JSON-LD\nBuilt with: a zero-dependency Node.js static generator. No trackers, no third-party scripts.\nFonts: Geist and Instrument Serif (SIL Open Font License), self-hosted.\n`);
+write('humans.txt', `/* TEAM */\n${cfg.name}, ${cfg.descriptor}\nSite: ${U}/\n\n/* SITE */\nLast update: ${SITE_UPDATED}\nLanguage: English (India)\nStandards: HTML5, CSS3, vanilla JavaScript, JSON-LD\nBuilt with: a zero-dependency Node.js static generator. No trackers, no third-party scripts.\nFonts: Mona Sans and Inter (SIL Open Font License), self-hosted.\n`);
 if (cfg.firm.email) write('.well-known/security.txt', `Contact: mailto:${cfg.firm.email}\nPreferred-Languages: en\nCanonical: ${U}/.well-known/security.txt\nExpires: ${Number(SITE_UPDATED.slice(0, 4)) + 1}${SITE_UPDATED.slice(4)}T00:00:00.000Z\n`);
 
 /* ---------- report ---------- */

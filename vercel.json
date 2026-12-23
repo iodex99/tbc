@@ -5,6 +5,9 @@
   "buildCommand": "node build/build.mjs && node build/check.mjs",
   "outputDirectory": "dist",
   "trailingSlash": true,
+  "redirects": [
+    { "source": "/services/audit-assurance/:file*", "destination": "/services/", "permanent": true }
+  ],
   "headers": [
     {
       "source": "/(.*)",

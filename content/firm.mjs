@@ -1,11 +1,11 @@
 // Firm-level content drawn from the firm profile deck (reference/).
 
 export const vision = 'To be the chartered accountants our clients turn to first, for every number that matters and every decision built on it.';
-export const mission = 'To deliver audit, tax and advisory work with technical rigour, partner-level attention and on-time compliance, so that our clients stay compliant, informed and ready to grow.';
+export const mission = 'To deliver tax, compliance and advisory work with technical rigour, partner-level attention and on-time compliance, so that our clients stay compliant, informed and ready to grow.';
 export const groundedIn = 'Grounded in the profession’s first principles: integrity, objectivity, professional competence, confidentiality and professional behaviour.';
 
 export const pillars = [
-  { icon: 'audit', label: 'Partner-led' },
+  { icon: 'seal', label: 'Partner-led' },
   { icon: 'scale', label: 'ICAI-governed' },
   { icon: 'cloud', label: 'Digital-first' }
 ];
@@ -64,10 +64,10 @@ export const clientGroups = [
   },
   {
     slug: 'ngos-trusts-section-8', num: '03', icon: 'heart', title: 'NGOs, trusts & Section 8',
-    lede: 'Registrations, audits and donor reporting for organisations that answer to the public.',
-    points: ['Tax-exemption registrations and renewals', 'CSR-1 registration and CSR reporting', 'FCRA registration and annual returns', 'Trust audits, utilisation and donor reporting'],
+    lede: 'Registrations, accounts and donor reporting for organisations that answer to the public.',
+    points: ['Tax-exemption registrations and renewals', 'CSR-1 registration and CSR reporting', 'FCRA registration and annual returns', 'Utilisation statements and donor reporting'],
     detail: 'Non-profits carry more reporting than most businesses of their size: exemption conditions, application-of-income rules, CSR and FCRA returns and donor-specific utilisation statements. We keep the registrations alive and the reporting consistent across all of them.',
-    services: ['audit-assurance', 'direct-taxation', 'corporate-roc-compliance'],
+    services: ['direct-taxation', 'corporate-roc-compliance', 'accounting-mis-virtual-cfo'],
     post: null
   },
   {
@@ -90,7 +90,6 @@ export const industries = [
   { title: 'Education & coaching', photo: 'ind-education', text: 'Fee accounting, multi-branch MIS', more: 'Fee receivables and advance fees by batch, branch-wise MIS and the line between exempt education and taxable coaching.' },
   { title: 'Logistics & trading', photo: 'ind-logistics', text: 'E-way bills, working capital, credit control', more: 'E-way bill and e-invoice discipline, debtor ageing and credit limits, and working-capital data for bankers.' },
   { title: 'Media & creative', photo: 'ind-media', text: 'Royalties, withholding tax, cross-border fees', more: 'Royalty and licence income, withholding tax on payments to artists and non-residents, and Form 15CA/15CB for foreign fees.' },
-  { title: 'Banks, NBFCs & co-operatives', photo: 'ind-banking', text: 'Statutory, concurrent and branch audits', more: 'Branch and concurrent audits, income recognition and asset classification checks, and regulatory returns.' },
   { title: 'Professionals & consultants', photo: 'ind-professionals', text: 'Presumptive tax, advance tax, books', more: 'Choosing between presumptive and regular taxation, advance-tax instalments, GST on professional fees and simple, usable books.' },
   { title: 'Non-profits & institutions', photo: 'ngos-trusts-section-8', text: 'Exemptions, CSR and FCRA', more: 'Exemption registrations, application-of-income tracking, CSR utilisation certificates and FCRA returns.' }
 ];
@@ -106,8 +105,8 @@ export const processSteps = [
 export const processPromises = ['One point of contact', 'One shared calendar', 'One partner accountable'];
 
 export const engagementModels = [
-  { num: '01', title: 'Compliance retainer', bestFor: 'Businesses that want every filing handled, all year.', includes: ['Accounting and GST', 'TDS and payroll', 'Audit, ITR and ROC'] },
-  { num: '02', title: 'Project assignments', bestFor: 'Defined pieces of work with a clear end-point.', includes: ['Audits, certifications', 'Valuation, due diligence', 'Entity restructuring'] },
+  { num: '01', title: 'Compliance retainer', bestFor: 'Businesses that want every filing handled, all year.', includes: ['Accounting and GST', 'TDS and payroll', 'ITR and ROC filings'] },
+  { num: '02', title: 'Project assignments', bestFor: 'Defined pieces of work with a clear end-point.', includes: ['Incorporation, registrations', 'Valuation, due diligence', 'Entity restructuring'] },
   { num: '03', title: 'Virtual CFO', bestFor: 'Growing companies without a full-time finance head.', includes: ['Monthly MIS, board packs', 'Budgets and forecasts', 'Lender, investor reports'] },
   { num: '04', title: 'Advisory on call', bestFor: 'Owners who want advice before they decide.', includes: ['Tax-impact opinions', 'Deal structuring', 'Dispute strategy'] }
 ];
@@ -122,7 +121,7 @@ export const platforms = ['Income-tax e-filing & AIS', 'GST portal & e-invoice I
 export const platformsNote = 'Product names are trademarks of their respective owners.';
 
 export const commitments = [
-  { num: '01', icon: 'audit', title: 'Partner review', text: 'Every deliverable is reviewed by a partner before it leaves the firm.' },
+  { num: '01', icon: 'seal', title: 'Partner review', text: 'Every deliverable is reviewed by a partner before it leaves the firm.' },
   { num: '02', icon: 'clock', title: 'One working day', text: 'Every query acknowledged within one working day.' },
   { num: '03', icon: 'calendar', title: 'A shared calendar', text: 'A dated compliance calendar for your entities, with advance reminders.' },
   { num: '04', icon: 'pen', title: 'Written scope', text: 'An engagement letter that fixes scope, timelines and responsibilities.' },

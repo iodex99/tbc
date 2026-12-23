@@ -26,6 +26,8 @@ export CHROME_PATH="<path to chrome or chrome.exe>"
 npm run build
 node build/serve.mjs &                 # http://localhost:4173
 node tests/sweep.mjs                   # every page, desktop + mobile
+# or both sizes at once, about twice as fast:
+node tests/sweep.mjs http://localhost:4173 test-results none desktop & node tests/sweep.mjs http://localhost:4173 test-results none mobile & wait
 node tests/interact.mjs                # 56 interaction checks
 
 node build/serve.mjs 4174 tbc &        # the same site under /tbc/
@@ -33,11 +35,13 @@ node tests/sweep.mjs http://localhost:4174/tbc
 node tests/interact.mjs http://localhost:4174/tbc
 ```
 
-- `sweep.mjs [baseUrl] [screenshotDir] [names|all]` reports console errors, failed requests, horizontal overflow,
+- `sweep.mjs [baseUrl] [screenshotDir] [names|all|none] [desktop|mobile]` checks four pages at a time (`SWEEP_WORKERS`
+  changes that) and reports console errors, failed requests, horizontal overflow,
   reveal elements that never become visible and photos whose wipe reveal never ran. Pass page names (for example `home,contact`) or `all` as the third
   argument to save screenshots. The 404 page links to the base path of `siteUrl` (now `/`), so test at a root-level
   server; under a sub-path only the 404 page reports missing assets.
 - Both scripts also run against the live site: `node tests/sweep.mjs https://tbc-henna.vercel.app`.
+- Run `interact.mjs` by itself, not beside the sweep: several of its checks are timed and fail on a busy machine.
 - `interact.mjs [baseUrl] [screenshotDir]` covers the header menus, search palette, GST and advance-tax calculators,
   calendar and article filters, table of contents, glossary, FAQ, contact form validation, mobile menu, reduced
   motion and a no-JavaScript pass. Some checks depend on today's date (the current month is highlighted).

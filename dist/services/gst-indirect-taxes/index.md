@@ -2,7 +2,7 @@
 title: "GST & Indirect Taxes Services"
 description: "GST registration, GSTR-1 and GSTR-3B returns, GSTR-9/9C, ITC reconciliation with GSTR-2B, e-invoicing, refunds, notices and appeals after GST 2.0."
 url: https://tbc-henna.vercel.app/services/gst-indirect-taxes/
-updated: 2026-12-11
+updated: 2026-12-23
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 
@@ -10,7 +10,7 @@ publisher: The Bassein Consultancy, Chartered Accountants
 - [Services](https://tbc-henna.vercel.app/services/)
 - GST & Indirect Taxes
 
-Practice area 03 of 08
+Practice area 02 of 07
 
 # GST & Indirect Taxes
 
@@ -136,4 +136,4 @@ Related services
 
 [Next: Corporate & ROC Compliance](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)
 
-[02 Direct Taxation Returns, planning, TDS, assessments and appeals.](https://tbc-henna.vercel.app/services/direct-taxation/)[05 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)[04 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)
+[01 Direct Taxation Returns, planning, TDS, assessments and appeals.](https://tbc-henna.vercel.app/services/direct-taxation/)[04 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)[03 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)

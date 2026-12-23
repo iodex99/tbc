@@ -35,7 +35,21 @@
     walk(el);
     el.classList.add('is-split');
   }
-  $$('[data-split]').forEach(split);
+  const splits = $$('[data-split]');
+  splits.forEach(split);
+
+  /* The heading gradient runs in one sweep across the heading, so each word needs to know which part of it to show:
+     --a and --b are the word's left and right edge, as a percentage of the sweep (flat for the first third). */
+  function tint() {
+    const jobs = splits.map((el) => {
+      const box = el.getBoundingClientRect(), words = $$('.w', el).map((w) => [w.firstChild, w.getBoundingClientRect()]);
+      const left = Math.min(...words.map(([, r]) => r.left)), width = Math.max(box.width * 0.72, ...words.map(([, r]) => r.right - left));
+      return words.map(([i, r]) => [i, (r.left - left) / width, (r.right - left) / width]);
+    });
+    const at = (p) => (clamp((p - 0.34) / 0.66) * 100).toFixed(1);
+    jobs.forEach((words) => words.forEach(([i, a, b]) => { i.style.setProperty('--a', at(a)); i.style.setProperty('--b', at(b)); }));
+  }
+  tint();
 
   /* ---------- reveal on scroll ---------- */
   $$('[data-stagger]').forEach((group) => {
@@ -125,6 +139,7 @@
     if (progress) progress.style.transform = `scaleX(${clamp(y / max)})`;
 
     if (header) {
+      header.classList.toggle('is-top', y < 24);
       const probe = (header.offsetHeight || 72) / 2;
       let over = 'light';
       if (menuOpen) over = 'dark';
@@ -188,10 +203,10 @@
   const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(frame); } };
   addEventListener('scroll', onScroll, { passive: true });
   let rz;
-  addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { setupPin(); onScroll(); }, 150); });
+  addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { setupPin(); tint(); onScroll(); }, 150); });
   collectDark(); setupPin(); frame();
   addEventListener('load', () => { setupPin(); frame(); });
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { setupPin(); frame(); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { setupPin(); tint(); frame(); });
 
   if (toTop) toTop.addEventListener('click', () => scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' }));
 
@@ -213,15 +228,16 @@
         });
         el.addEventListener('pointerleave', () => { el.style.transform = ''; });
       });
-      const bars = $('[data-hero-bars]');
-      if (bars) {
-        const hero = bars.parentElement;
+      // the blurred end of the hero word leans away from the pointer
+      const word = $('[data-drift="word"]');
+      if (word) {
+        const hero = word.closest('section'), tail = $('.smear', word);
+        const lean = (x, y) => { tail.style.setProperty('--px', `${x}em`); tail.style.setProperty('--py', `${y}em`); };
         hero.addEventListener('pointermove', (e) => {
           const r = hero.getBoundingClientRect();
-          bars.style.setProperty('--px', `${((e.clientX - r.left) / r.width - 0.5) * -26}px`);
-          bars.style.setProperty('--py', `${((e.clientY - r.top) / r.height - 0.5) * -14}px`);
+          lean((((e.clientX - r.left) / r.width - 0.5) * -0.07).toFixed(3), (((e.clientY - r.top) / r.height - 0.5) * -0.05).toFixed(3));
         }, { passive: true });
-        hero.addEventListener('pointerleave', () => { bars.style.setProperty('--px', '0px'); bars.style.setProperty('--py', '0px'); });
+        hero.addEventListener('pointerleave', () => lean(0, 0));
       }
     }
   }
@@ -315,7 +331,7 @@
         }).filter(Boolean).sort((a, b) => b.score - a.score).slice(0, 12).map((r) => r.e);
       }
       active = 0;
-      if (!results.length) { list.innerHTML = `<p class="search__empty">Nothing found for “${esc(input.value.trim())}”. Try “GST”, “audit”, “NRI” or “advance tax”.</p>`; items = []; return; }
+      if (!results.length) { list.innerHTML = `<p class="search__empty">Nothing found for “${esc(input.value.trim())}”. Try “GST”, “payroll”, “NRI” or “advance tax”.</p>`; items = []; return; }
       list.innerHTML = (terms.length ? '' : '<p class="search__group">Suggestions</p>') + results.map((e, i) => `<a class="search__item${i === 0 ? ' is-active' : ''}" role="option" aria-selected="${i === 0}" href="${href(e.u)}"><span class="search__title">${mark(e.t, terms)}</span><span class="search__desc">${mark(e.d.slice(0, 140), terms)}</span><span class="search__kind">${esc(e.k)}</span></a>`).join('');
       items = $$('.search__item', list);
     }

@@ -9,8 +9,10 @@ import * as more from './pages-more.mjs';
 
 export const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
-// Date used as "last updated" for pages that do not carry their own. Bump when content changes.
-export const SITE_UPDATED = '2026-12-11';
+// Date used as "last updated" for pages that do not carry their own. Bump when site-wide content changes.
+export const SITE_UPDATED = '2026-12-23';
+// Date the regulatory dates, rates and figures were last reviewed. Quoted in llms.txt. Bump only after a real review.
+export const LAW_REVIEWED = '2026-12-11';
 
 // Display order for articles that share a publication date (first = most prominent).
 const POST_ORDER = [
@@ -95,7 +97,7 @@ export function missingConfig(cfg) {
   need(f.address.street, 'firm.address.street'); need(f.address.locality, 'firm.address.locality'); need(f.address.postalCode, 'firm.address.postalCode');
   need(f.city, 'firm.city'); need(f.icaiFrn, 'firm.icaiFrn'); need(f.established, 'firm.established');
   need(f.partners, 'firm.partners'); need(f.teamStrength, 'firm.teamStrength');
-  cfg.people.forEach((p, i) => { need(p.role, `people[${i}].role`); need(p.qualifications, `people[${i}].qualifications`); need(p.membershipNo, `people[${i}].membershipNo`); need(p.bio, `people[${i}].bio`); need(p.photo, `people[${i}].photo`); });
+  if (cfg.showPeople) cfg.people.forEach((p, i) => { need(p.role, `people[${i}].role`); need(p.qualifications, `people[${i}].qualifications`); need(p.membershipNo, `people[${i}].membershipNo`); need(p.bio, `people[${i}].bio`); need(p.photo, `people[${i}].photo`); });
   if (!cfg.formEndpoint && !f.email) out.push('formEndpoint (contact form is not connected)');
   return out;
 }

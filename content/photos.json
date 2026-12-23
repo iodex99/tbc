@@ -1,14 +1,4 @@
 {
- "audit-assurance": {
-  "alt": "A hand with a pen working down a ledger",
-  "width": 960,
-  "height": 640,
-  "title": "Signing contract",
-  "creator": null,
-  "source": "rawpixel",
-  "url": "https://www.rawpixel.com/image/5917619/signing-contract-free-public-domain-cc0-photo",
-  "license": "CC0 1.0"
- },
  "direct-taxation": {
   "alt": "A calculator, pencil and sticky note on a desk",
   "width": 960,
@@ -459,16 +449,6 @@
   "url": "https://stocksnap.io/photo/camera-flash-VD8VMOR1EZ",
   "license": "CC0 1.0"
  },
- "ind-banking": {
-  "alt": "A classical stone building on a city street",
-  "width": 960,
-  "height": 640,
-  "title": "Former Sevenoaks Savings Bank London Road Sevenoaks",
-  "creator": "JOHN K THORNE",
-  "source": "Flickr",
-  "url": "https://www.flickr.com/photos/89918055@N05/51298570899",
-  "license": "CC0 1.0"
- },
  "ind-professionals": {
   "alt": "A hand placing papers into a copier",
   "width": 960,
@@ -487,16 +467,6 @@
   "creator": "Burst",
   "source": "StockSnap",
   "url": "https://stocksnap.io/photo/tall-skyscraper-4Q1B85IO2H",
-  "license": "CC0 1.0"
- },
- "home-band": {
-  "alt": "A city at night with light trails on a highway",
-  "width": 960,
-  "height": 640,
-  "title": "Cityscape Skyline",
-  "creator": "Verne Ho",
-  "source": "StockSnap",
-  "url": "https://stocksnap.io/photo/cityscape-skyline-KDOIQSH4ZW",
   "license": "CC0 1.0"
  }
 }

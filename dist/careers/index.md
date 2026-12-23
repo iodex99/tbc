@@ -2,7 +2,7 @@
 title: "Careers & Articleship"
 description: "Careers at The Bassein Consultancy for Chartered Accountants, article assistants, semi-qualified professionals and accounts and payroll staff."
 url: https://tbc-henna.vercel.app/careers/
-updated: 2026-12-11
+updated: 2026-12-23
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 
@@ -13,7 +13,7 @@ Careers
 
 # Work where every file gets a second *review*
 
-We are a partner-led practice across eight areas of audit, tax and advisory. People who join us work close to partners and close to clients.
+We are a partner-led practice across seven areas of tax, compliance and advisory. People who join us work close to partners and close to clients.
 
 Who we look for
 
@@ -21,11 +21,11 @@ Who we look for
 
 ### Chartered Accountants
 
-Qualified professionals who want to own engagements across audit, direct tax, GST, corporate compliance or advisory, with a partner in the review.
+Qualified professionals who want to own engagements across direct tax, GST, corporate compliance or advisory, with a partner in the review.
 
 ### Articleship and semi-qualified
 
-Article assistants and semi-qualified professionals who want broad exposure: statutory and tax audits, return filing, GST reconciliations and MCA work.
+Article assistants and semi-qualified professionals who want broad exposure: return filing, GST reconciliations, book-keeping and MCA work.
 
 ### Accounts, payroll and support
 

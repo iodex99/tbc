@@ -2,7 +2,7 @@
 title: "Who We Serve: Start-ups, NRIs & NGOs"
 description: "Focused chartered accountancy support for start-ups and founders, NRIs and global Indians, NGOs, trusts and Section 8 companies, and families and HNIs."
 url: https://tbc-henna.vercel.app/who-we-serve/
-updated: 2026-12-11
+updated: 2026-12-23
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 
@@ -65,20 +65,20 @@ Relevant services
 
 ## NGOs, trusts & Section 8
 
-Registrations, audits and donor reporting for organisations that answer to the public.
+Registrations, accounts and donor reporting for organisations that answer to the public.
 
 Non-profits carry more reporting than most businesses of their size: exemption conditions, application-of-income rules, CSR and FCRA returns and donor-specific utilisation statements. We keep the registrations alive and the reporting consistent across all of them.
 
 - Tax-exemption registrations and renewals
 - CSR-1 registration and CSR reporting
 - FCRA registration and annual returns
-- Trust audits, utilisation and donor reporting
+- Utilisation statements and donor reporting
 
 Relevant services
 
-- [Audit & Assurance](https://tbc-henna.vercel.app/services/audit-assurance/)
 - [Direct Taxation](https://tbc-henna.vercel.app/services/direct-taxation/)
 - [Corporate & ROC Compliance](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)
+- [Accounting, MIS & Virtual CFO](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)
 
 04
 
@@ -105,7 +105,7 @@ Industries
 
 ## Sector knowledge that *shortens* every conversation
 
-[All twelve sectors](https://tbc-henna.vercel.app/industries/)
+[All eleven sectors](https://tbc-henna.vercel.app/industries/)
 
 - **Manufacturing & exports** Inventory, costing, export refunds
 - **Real estate & construction** Project accounting, GST on works contracts
@@ -116,6 +116,5 @@ Industries
 - **Education & coaching** Fee accounting, multi-branch MIS
 - **Logistics & trading** E-way bills, working capital, credit control
 - **Media & creative** Royalties, withholding tax, cross-border fees
-- **Banks, NBFCs & co-operatives** Statutory, concurrent and branch audits
 - **Professionals & consultants** Presumptive tax, advance tax, books
 - **Non-profits & institutions** Exemptions, CSR and FCRA

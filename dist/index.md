@@ -1,20 +1,19 @@
 ---
-title: "The Bassein Consultancy | Chartered Accountants: Audit, Tax, GST"
-description: "A partner-led firm of Chartered Accountants: audit and assurance, income tax, GST, corporate compliance, accounting, Virtual CFO, FEMA and advisory."
+title: "The Bassein Consultancy | Chartered Accountants: Tax & GST"
+description: "A partner-led firm of Chartered Accountants: income tax, GST, corporate compliance, accounting, Virtual CFO, FEMA and advisory."
 url: https://tbc-henna.vercel.app/
-updated: 2026-12-11
+updated: 2026-12-23
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 
 # The Bassein Consultancy — Chartered Accountants
 
-> Audit and assurance, direct and indirect tax, corporate compliance and advisory for owner-managed businesses, start-ups, NRIs, trusts and families.
+> Direct and indirect tax, corporate compliance, accounting and advisory for owner-managed businesses, start-ups, NRIs, trusts and families.
 
-The Bassein Consultancy is a firm of Chartered Accountants providing audit and assurance, direct and indirect taxation, corporate compliance, accounting and advisory services. Every engagement is partner-led and governed by the ICAI Code of Ethics: independent in judgement, confidential by default and planned around statutory deadlines. The firm works with owner-managed businesses, start-ups, professionals, NRIs, trusts and growing companies.
+The Bassein Consultancy is a firm of Chartered Accountants providing direct and indirect taxation, corporate compliance, accounting and advisory services. Every engagement is partner-led and governed by the ICAI Code of Ethics: independent in judgement, confidential by default and planned around statutory deadlines. The firm works with owner-managed businesses, start-ups, professionals, NRIs, trusts and growing companies.
 
-## Eight practice areas
+## Seven practice areas
 
-- [Audit & Assurance](https://tbc-henna.vercel.app/services/audit-assurance/): Statutory, tax, internal and specialised audits. For companies, LLPs, firms, co-operatives, banks and trusts.
 - [Direct Taxation](https://tbc-henna.vercel.app/services/direct-taxation/): Returns, planning, TDS, assessments and appeals. For individuals, HUFs, firms, LLPs, companies and trusts.
 - [GST & Indirect Taxes](https://tbc-henna.vercel.app/services/gst-indirect-taxes/): Returns, reconciliations, refunds and disputes. For manufacturers, traders, service providers and exporters.
 - [Corporate & ROC Compliance](https://tbc-henna.vercel.app/services/corporate-roc-compliance/): Incorporation, MCA filings and statutory records. For companies, LLPs, Section 8 entities and start-ups.
@@ -58,7 +57,7 @@ One point of contact · One shared calendar · One partner accountable
 
 - **Start-ups & founders:** Entity choice and incorporation; Start-up India recognition and tax-benefit eligibility; Cap tables, ESOPs and fund-raising compliance; Investor-ready books, MIS and due-diligence prep.
 - **NRIs & global Indians:** Residential status and treaty relief; Property sales, capital gains and lower-TDS certificates; Repatriation and NRE / NRO compliance; Returns, refunds and notices, handled remotely.
-- **NGOs, trusts & Section 8:** Tax-exemption registrations and renewals; CSR-1 registration and CSR reporting; FCRA registration and annual returns; Trust audits, utilisation and donor reporting.
+- **NGOs, trusts & Section 8:** Tax-exemption registrations and renewals; CSR-1 registration and CSR reporting; FCRA registration and annual returns; Utilisation statements and donor reporting.
 - **Families & HNIs:** Household tax planning across all income; Capital-gains and investment-income reporting; Succession, HUF and family-holding structures; Advance-tax tracking and notice management.
 
 ## What every client can expect

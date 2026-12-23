@@ -2,6 +2,31 @@
 
 Newest first. One entry per working session: what changed, and the test results at the end of it.
 
+## 2026-12-23 — Redesign, new logo, Audit & Assurance removed, People hidden
+
+**Changed**
+
+- New design across every page, following the "Orbit" landing page the owner chose: indigo light on near-black,
+  overlapping white sheets with large radii, wide gradient headings (Mona Sans), Inter for text, thin numerals.
+  `main.css` was rewritten; the old fonts are gone. See `docs/PROJECT.md`, "Design system".
+- New logo: a B made of a wall and two arches, after the gateways of Bassein Fort. Favicon, app icons, `logo.svg` and
+  all 35 social images were regenerated.
+- Photographs regraded as an indigo duotone (47 remain).
+- Audit & Assurance removed: seven practice areas, renumbered. The old URL redirects to `/services/`. What was kept
+  and why is in `docs/DECISIONS.md`.
+- People section on the about page hidden with `"showPeople": false`, including its schema and the portrait files.
+- `LAW_REVIEWED` split from `SITE_UPDATED`: no tax content was reviewed, so "last reviewed" stays 11 December 2026.
+- `tests/sweep.mjs` checks four pages at a time, waits for real frames instead of fixed delays, and can run one screen
+  size only.
+
+**Test results**
+
+- `npm test`: 39 pages, 38 sitemap URLs. 0 errors, 0 warnings.
+- `tests/sweep.mjs` locally: 39 pages at 1440 px and 390 px, no problems.
+- `tests/interact.mjs` locally: 56 passed, 0 failed when run alone. Run beside the sweep, single timing checks failed
+  because the machine was busy, so run it by itself.
+- Not deployed yet; the redirect can only be tested once it is live.
+
 ## 2026-12-16 — Stock photographs
 
 **Changed**

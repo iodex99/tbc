@@ -2,7 +2,7 @@
 title: "Direct Taxation Services"
 description: "Income-tax returns, year-round tax planning, advance tax, TDS/TCS compliance, faceless assessments, appeals and transition to the Income-tax Act, 2025."
 url: https://tbc-henna.vercel.app/services/direct-taxation/
-updated: 2026-12-11
+updated: 2026-12-23
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 
@@ -10,7 +10,7 @@ publisher: The Bassein Consultancy, Chartered Accountants
 - [Services](https://tbc-henna.vercel.app/services/)
 - Direct Taxation
 
-Practice area 02 of 08
+Practice area 01 of 07
 
 # Direct Taxation
 
@@ -136,4 +136,4 @@ Related services
 
 [Next: GST & Indirect Taxes](https://tbc-henna.vercel.app/services/gst-indirect-taxes/)
 
-[03 GST & Indirect Taxes Returns, reconciliations, refunds and disputes.](https://tbc-henna.vercel.app/services/gst-indirect-taxes/)[07 FEMA, International & NRI Cross-border investment, remittances and NRI tax.](https://tbc-henna.vercel.app/services/fema-international-nri/)[01 Audit & Assurance Statutory, tax, internal and specialised audits.](https://tbc-henna.vercel.app/services/audit-assurance/)
+[02 GST & Indirect Taxes Returns, reconciliations, refunds and disputes.](https://tbc-henna.vercel.app/services/gst-indirect-taxes/)[06 FEMA, International & NRI Cross-border investment, remittances and NRI tax.](https://tbc-henna.vercel.app/services/fema-international-nri/)[04 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)

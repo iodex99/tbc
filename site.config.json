@@ -3,7 +3,7 @@
   "name": "The Bassein Consultancy",
   "shortName": "TBC",
   "descriptor": "Chartered Accountants",
-  "tagline": "Audit and assurance, direct and indirect tax, corporate compliance and advisory for owner-managed businesses, start-ups, NRIs, trusts and families.",
+  "tagline": "Direct and indirect tax, corporate compliance, accounting and advisory for owner-managed businesses, start-ups, NRIs, trusts and families.",
   "language": "en-IN",
   "firm": {
     "established": null,
@@ -17,6 +17,7 @@
     "hours": null,
     "mapUrl": null
   },
+  "showPeople": false,
   "people": [
     {
       "name": "CA Nitesh Jha",

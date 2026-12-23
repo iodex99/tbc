@@ -1,7 +1,8 @@
-// Inline SVG icon set (24x24, stroke-based). Usage: icon('audit') or icon('audit', 'extra-class')
+// Inline SVG icon set (24x24, stroke-based). Usage: icon('seal') or icon('seal', 'extra-class')
 const P = {
   'arrow-right': '<path d="M5 12h14M13 6l6 6-6 6"/>',
   'arrow-up-right': '<path d="M7 17 17 7M8 7h9v9"/>',
+  'arrow-down-right': '<path d="M7 7l10 10M17 8v9H8"/>',
   'arrow-down': '<path d="M12 5v14M6 13l6 6 6-6"/>',
   'chevron-down': '<path d="m6 9 6 6 6-6"/>',
   search: '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',
@@ -9,7 +10,7 @@ const P = {
   close: '<path d="M6 6l12 12M18 6 6 18"/>',
   check: '<path d="m5 12.5 4.5 4.5L19 7.5"/>',
   plus: '<path d="M12 5v14M5 12h14"/>',
-  audit: '<path d="M12 2.8 14.4 5l3.2-.3.7 3.1 2.7 1.7-1.3 2.9 1.3 2.9-2.7 1.7-.7 3.1-3.2-.3-2.4 2.2-2.4-2.2-3.2.3-.7-3.1L3 15.3l1.3-2.9L3 9.5l2.7-1.7.7-3.1 3.2.3L12 2.8z"/><path d="m8.8 12.4 2.2 2.2 4.2-4.4"/>',
+  seal: '<path d="M12 2.8 14.4 5l3.2-.3.7 3.1 2.7 1.7-1.3 2.9 1.3 2.9-2.7 1.7-.7 3.1-3.2-.3-2.4 2.2-2.4-2.2-3.2.3-.7-3.1L3 15.3l1.3-2.9L3 9.5l2.7-1.7.7-3.1 3.2.3L12 2.8z"/><path d="m8.8 12.4 2.2 2.2 4.2-4.4"/>',
   tax: '<path d="M7 3h10a1 1 0 0 1 1 1v17l-3-2-3 2-3-2-3 2V4a1 1 0 0 1 1-1z"/><path d="M9 8h6M9 12h6"/>',
   gst: '<path d="M4 8h14M14 4l4 4-4 4M20 16H6M10 12l-4 4 4 4"/>',
   corporate: '<path d="M4 21V5a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v16M14 9h5a1 1 0 0 1 1 1v11M3 21h18M8 8h2M8 12h2M8 16h2"/>',
@@ -54,9 +55,15 @@ export function icon(name, cls = '') {
   return `<svg class="icon${cls ? ' ' + cls : ''}" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${body}</svg>`;
 }
 
-// Brand mark: two stacked "D" forms that read as a B.
-export function mark({ top = 'currentColor', bottom = '#ef334b', cls = '' } = {}) {
-  return `<svg class="mark${cls ? ' ' + cls : ''}" viewBox="0 0 58 112" aria-hidden="true" focusable="false"><path fill="${top}" d="M0 0h16a25 25 0 0 1 0 50H0z"/><path fill="${bottom}" d="M0 56h30a28 28 0 0 1 0 56H0z"/></svg>`;
+// Brand mark: a wall and two arches (the gateways of Bassein Fort, turned on their side) that read as a B.
+// The same geometry is used by build/og.mjs, build/tools/make-icons.py, favicon.svg and logo.svg.
+export const MARK = {
+  box: '0 0 57 100',
+  frame: 'M0 0h12v100H0zM17 0h8a23 23 0 0 1 0 46h-8v-9h8a14 14 0 0 0 0-28h-8zM17 48h14a26 26 0 0 1 0 52H17v-9h14a17 17 0 0 0 0-34H17z',
+  core: 'M17 14h8a9 9 0 0 1 0 18h-8zM17 62h14a12 12 0 0 1 0 24H17z'
+};
+export function mark({ frame = 'currentColor', core = 'var(--mark-core, #8d98f0)', cls = '' } = {}) {
+  return `<svg class="mark${cls ? ' ' + cls : ''}" viewBox="${MARK.box}" aria-hidden="true" focusable="false"><path fill="${frame}" d="${MARK.frame}"/><path fill="${core}" d="${MARK.core}"/></svg>`;
 }
 
 export const iconNames = Object.keys(P);

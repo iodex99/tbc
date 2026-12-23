@@ -1,6 +1,6 @@
 // Page renderers: calendar, tracker, insights, tools, FAQ, glossary, careers, contact, legal, sitemap, 404.
-import { esc, icon, eyebrow, btn, linkArrow, sectionHead, pageHero, serviceCard, postCard, faqList, ctaBand, faqSchema, fmtDate, RESOURCES, photo, PHOTOS } from './lib/templates.mjs';
-import { services } from '../content/services.mjs';
+import { esc, icon, eyebrow, btn, linkArrow, sectionHead, pageHero, postCard, postRow, smear, faqList, ctaBand, faqSchema, fmtDate, RESOURCES, photo, PHOTOS } from './lib/templates.mjs';
+import { services, countWord } from '../content/services.mjs';
 import * as F from '../content/firm.mjs';
 import * as CAL from '../content/calendar.mjs';
 import { glossary } from '../content/glossary.mjs';
@@ -33,7 +33,7 @@ ${pageHero({ eyebrow: 'Compliance calendar', title: 'Your statutory year at a <e
             ${CAL.monthly.map((m) => `<li data-cat="${m.cat}"><b>${m.day}<sup>${ord(m.day)}</sup></b><span><strong>${m.label}</strong><small>${m.note}</small></span></li>`).join('')}
           </ul>
         </div>
-        <a class="btn btn--ink btn--block" href="/compliance-calendar.ics" download>${icon('download')}<span>Add to my calendar (.ics)</span></a>
+        <a class="btn btn--primary btn--block" href="/compliance-calendar.ics" download>${icon('download')}<span>Add to my calendar (.ics)</span></a>
       </div>
     </div>
 
@@ -119,7 +119,7 @@ const trackerActions = {
 
 export function tracker({ cfg, posts }) {
   const body = `
-${pageHero({ eyebrow: 'Regulatory tracker', title: 'India’s compliance rulebook has been <em>rewritten</em> since 2025', lede: 'GST 2.0, four Labour Codes, data-protection rules, a new Income-tax Act and a new filing calendar, all within twenty months. Here is each change, with what to do about it.', crumbs: [{ label: 'Regulatory tracker' }], dark: true, image: 'page-tracker' })}
+${pageHero({ eyebrow: 'Regulatory tracker', title: 'India’s compliance rulebook has been <em>rewritten</em> since 2025', lede: 'GST 2.0, four Labour Codes, data-protection rules, a new Income-tax Act and a new filing calendar, all within twenty months. Here is each change, with what to do about it.', crumbs: [{ label: 'Regulatory tracker' }], image: 'page-tracker' })}
 
 <section class="section">
   <div class="wrap narrow-wide">
@@ -152,7 +152,7 @@ ${pageHero({ eyebrow: 'Regulatory tracker', title: 'India’s compliance ruleboo
     <div class="strip strip--dark strip--why" data-reveal>
       <p class="strip__title">Why it matters</p>
       <p class="strip__text">${F.statsWhy}</p>
-      <p class="strip__punch"><span class="dot" aria-hidden="true"></span>${F.statsPunch}</p>
+      <p class="strip__punch"><span class="tri" aria-hidden="true"></span>${F.statsPunch}</p>
     </div>
   </div>
 </section>
@@ -191,8 +191,8 @@ ${pageHero({ eyebrow: 'Insights', title: 'Plain-language guides to what <em>chan
       </div>
       <label class="filterbar__search">${icon('search')}<span class="sr-only">Filter articles</span><input type="search" placeholder="Filter articles" data-post-search></label>
     </div>
-    <div class="grid cols-3 posts" data-posts>
-      ${posts.map(postCard).join('')}
+    <div class="posts posts--rows" data-posts>
+      ${posts.map(postRow).join('')}
     </div>
     <p class="empty" data-posts-empty hidden>No articles match. Try a different word, or <button type="button" class="linklike" data-posts-reset>clear the filter</button>.</p>
     <p class="fine feed-note">${icon('rss')}<span>Subscribe by <a href="/feed.xml">RSS</a> or <a href="/feed.json">JSON Feed</a>.</span></p>
@@ -213,7 +213,8 @@ export function postPage(p, { cfg, posts }) {
   const related = posts.filter((x) => x.slug !== p.slug).map((x) => ({ x, score: x.tags.filter((t) => p.tags.includes(t)).length + (x.category === p.category ? 1 : 0) })).sort((a, b) => b.score - a.score).slice(0, 3).map((r) => r.x);
   const body = `
 <article class="post">
-  <header class="page-hero post__hero">
+  <header class="page-hero sheet sheet--dark post__hero" data-theme="dark">
+    <div class="aurora" aria-hidden="true"></div>
     <div class="wrap narrow-wide">
       <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/insights/">Insights</a></li><li aria-current="page">${esc(p.category)}</li></ol></nav>
       <p class="post__meta"><span class="chip chip--sm">${esc(p.category)}</span><time datetime="${p.date}">${fmtDate(p.date)}</time><span>${p.readingTime} min read</span></p>
@@ -222,13 +223,14 @@ export function postPage(p, { cfg, posts }) {
       <p class="post__by" data-reveal>By <a href="/about/">The Bassein Consultancy</a>, Chartered Accountants</p>
     </div>
   </header>
+  <div class="post__body">
   ${PHOTOS[p.slug] ? `<!--md:skip--><div class="wrap narrow-wide"><figure class="post__cover">${photo(p.slug, { sizes: '(max-width: 1180px) 100vw, 1100px', eager: true, wipe: true, parallax: true })}</figure></div><!--/md:skip-->` : ''}
   <div class="wrap narrow-wide post__grid">
     <!--md:skip-->
     <aside class="toc" aria-label="On this page">
       <p class="eyebrow">On this page</p>
       <ol data-toc>${p.toc.map((t) => `<li><a href="#${t.id}">${t.text}</a></li>`).join('')}</ol>
-      <button class="btn btn--line btn--sm" type="button" data-copy-link>${icon('link')}<span>Copy link</span></button>
+      <button class="btn btn--ghost btn--sm" type="button" data-copy-link>${icon('link')}<span>Copy link</span></button>
     </aside>
     <!--/md:skip-->
     <div class="prose" data-prose>
@@ -238,6 +240,7 @@ export function postPage(p, { cfg, posts }) {
         <p>This article is general information as of ${fmtDate(p.updated)}, not professional advice. Tax and regulatory positions depend on facts and change by notification. Verify against the latest law before acting, or <a href="/contact/">speak to us</a>.</p>
       </aside>
     </div>
+  </div>
   </div>
 </article>
 
@@ -307,12 +310,12 @@ ${pageHero({ eyebrow: 'Tools', title: 'Small tools for <em>everyday</em> numbers
         ${icon(t.icon, 'card__icon card__icon--lg')}
         <span class="card__title">${t.title}</span>
         <span class="card__text">${t.text}</span>
-        <span class="card__go" aria-hidden="true">${icon('arrow-up-right')}</span>
+        <span class="card__go" aria-hidden="true">${icon('arrow-right')}</span>
       </a>`).join('')}
     </div>
     <div class="grid cols-2 more-res" data-stagger>
-      <a class="card card--link spot" href="/glossary/" data-reveal>${icon('book', 'card__icon')}<span class="card__title">Glossary</span><span class="card__text">Forty-odd compliance terms, from AIS to Virtual CFO, in plain words.</span><span class="card__go" aria-hidden="true">${icon('arrow-up-right')}</span></a>
-      <a class="card card--link spot" href="/regulatory-tracker/" data-reveal>${icon('flag', 'card__icon')}<span class="card__title">Regulatory tracker</span><span class="card__text">The six dates that rewrote India’s compliance rulebook, with what to do about each.</span><span class="card__go" aria-hidden="true">${icon('arrow-up-right')}</span></a>
+      <a class="card card--link spot" href="/glossary/" data-reveal>${icon('book', 'card__icon')}<span class="card__title">Glossary</span><span class="card__text">Forty-odd compliance terms, from AIS to Virtual CFO, in plain words.</span><span class="card__go" aria-hidden="true">${icon('arrow-right')}</span></a>
+      <a class="card card--link spot" href="/regulatory-tracker/" data-reveal>${icon('flag', 'card__icon')}<span class="card__title">Regulatory tracker</span><span class="card__text">The six dates that rewrote India’s compliance rulebook, with what to do about each.</span><span class="card__go" aria-hidden="true">${icon('arrow-right')}</span></a>
     </div>
   </div>
 </section>
@@ -364,7 +367,7 @@ ${pageHero({ eyebrow: 'Tool', title: 'GST <em>calculator</em>', lede: 'Add GST t
         <div data-row="igst" hidden><dt>IGST <span data-o="full">18%</span></dt><dd data-o="igst">₹1,800.00</dd></div>
         <div class="result__total"><dt>Invoice total</dt><dd data-o="gross">₹11,800.00</dd></div>
       </dl>
-      <button class="btn btn--line btn--sm" type="button" data-copy-result>${icon('file')}<span>Copy result</span></button>
+      <button class="btn btn--ghost btn--sm" type="button" data-copy-result>${icon('file')}<span>Copy result</span></button>
     </div>
   </div>
 </section>
@@ -463,7 +466,7 @@ export function glossaryPage({ cfg }) {
   const sorted = [...glossary].sort((a, b) => a.term.localeCompare(b.term, 'en', { sensitivity: 'base' }));
   const letters = [...new Set(sorted.map((g) => g.term[0].toUpperCase()))];
   const body = `
-${pageHero({ eyebrow: 'Glossary', title: 'Compliance terms, in <em>plain</em> words', lede: `${sorted.length} terms that appear in returns, notices and audit reports, each defined in a sentence or two.`, crumbs: [{ label: 'Glossary' }], image: 'page-glossary' })}
+${pageHero({ eyebrow: 'Glossary', title: 'Compliance terms, in <em>plain</em> words', lede: `${sorted.length} terms that appear in returns, notices and company filings, each defined in a sentence or two.`, crumbs: [{ label: 'Glossary' }], image: 'page-glossary' })}
 <section class="section section--flush-top">
   <div class="wrap narrow-wide">
     <div class="gloss-bar" data-reveal>
@@ -494,13 +497,13 @@ ${ctaBand()}`;
 /* ---------- careers ---------- */
 export function careers() {
   const body = `
-${pageHero({ eyebrow: 'Careers', title: 'Work where every file gets a second <em>review</em>', lede: 'We are a partner-led practice across eight areas of audit, tax and advisory. People who join us work close to partners and close to clients.', crumbs: [{ label: 'Careers' }], dark: true, image: 'page-careers' })}
+${pageHero({ eyebrow: 'Careers', title: 'Work where every file gets a second <em>review</em>', lede: `We are a partner-led practice across ${countWord(services.length)} areas of tax, compliance and advisory. People who join us work close to partners and close to clients.`, crumbs: [{ label: 'Careers' }], image: 'page-careers' })}
 <section class="section">
   <div class="wrap">
     ${sectionHead({ eyebrow: 'Who we look for', title: 'Three ways to <em>join</em>' })}
     <div class="grid cols-3" data-stagger>
-      <article class="card spot" data-reveal>${icon('audit', 'card__icon card__icon--lg')}<h3 class="card__title">Chartered Accountants</h3><p class="card__text">Qualified professionals who want to own engagements across audit, direct tax, GST, corporate compliance or advisory, with a partner in the review.</p></article>
-      <article class="card spot" data-reveal>${icon('book', 'card__icon card__icon--lg')}<h3 class="card__title">Articleship and semi-qualified</h3><p class="card__text">Article assistants and semi-qualified professionals who want broad exposure: statutory and tax audits, return filing, GST reconciliations and MCA work.</p></article>
+      <article class="card spot" data-reveal>${icon('seal', 'card__icon card__icon--lg')}<h3 class="card__title">Chartered Accountants</h3><p class="card__text">Qualified professionals who want to own engagements across direct tax, GST, corporate compliance or advisory, with a partner in the review.</p></article>
+      <article class="card spot" data-reveal>${icon('book', 'card__icon card__icon--lg')}<h3 class="card__title">Articleship and semi-qualified</h3><p class="card__text">Article assistants and semi-qualified professionals who want broad exposure: return filing, GST reconciliations, book-keeping and MCA work.</p></article>
       <article class="card spot" data-reveal>${icon('users', 'card__icon card__icon--lg')}<h3 class="card__title">Accounts, payroll and support</h3><p class="card__text">Accountants and payroll executives who are comfortable on Tally Prime, Zoho Books or QuickBooks and who care about closing on time.</p></article>
     </div>
   </div>
@@ -534,7 +537,7 @@ export function contact({ cfg }) {
   ].filter(Boolean);
   const connected = Boolean(cfg.formEndpoint || f.email);
   const body = `
-${pageHero({ eyebrow: 'Contact', title: 'We would be glad to understand your <em>business</em>', lede: 'Tell us about your entities, your current filings and what is on your mind. Every query is acknowledged within one working day.', crumbs: [{ label: 'Contact' }], dark: true, image: 'page-contact' })}
+${pageHero({ eyebrow: 'Contact', title: 'We would be glad to understand your <em>business</em>', lede: 'Tell us about your entities, your current filings and what is on your mind. Every query is acknowledged within one working day.', crumbs: [{ label: 'Contact' }], image: 'page-contact' })}
 <section class="section">
   <div class="wrap contact">
     <div class="contact__side">
@@ -565,7 +568,7 @@ ${pageHero({ eyebrow: 'Contact', title: 'We would be glad to understand your <em
       <p class="hp" aria-hidden="true"><label>Leave this field empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
       <label class="check"><input type="checkbox" name="consent" required><span>I agree to the firm using these details to respond to my enquiry, as described in the <a href="/privacy/">privacy notice</a>.</span></label>
       <div class="form__foot">
-        <button class="btn btn--red" type="submit" data-magnetic><span>Send enquiry</span>${icon('arrow-right')}</button>
+        <button class="btn btn--primary" type="submit" data-magnetic><span>Send enquiry</span>${icon('arrow-right')}</button>
         <p class="form__status" data-form-status role="status" aria-live="polite"></p>
       </div>
       ${connected ? '' : '<p class="fine form__pre">This form is not yet connected to the firm’s inbox. It will be switched on when the contact details are published.</p>'}
@@ -654,16 +657,17 @@ ${pageHero({ eyebrow: 'Sitemap', title: 'Everything on this <em>site</em>', crum
 export function notFound() {
   const body = `
 <section class="page-hero sheet sheet--dark nf" data-theme="dark">
+  <div class="aurora" aria-hidden="true"></div>
   <div class="wrap">
     ${eyebrow('Error 404')}
     <h1 class="h1" data-split>This page does not <em>reconcile.</em></h1>
     <p class="lede" data-reveal>The address may have changed, or the page may never have existed. These will get you back on the books.</p>
     <div class="cta__actions" data-reveal>
-      ${btn('Go to the home page', '/', 'red')}
+      ${btn('Go to the home page', '/', 'primary')}
       ${btn('Browse services', '/services/', 'ghost', '')}
       ${btn('Read insights', '/insights/', 'ghost', '')}
     </div>
-    <!--md:skip--><p class="nf__num" aria-hidden="true">404</p><!--/md:skip-->
+    <!--md:skip--><p class="nf__num" aria-hidden="true">${smear('404')}</p><!--/md:skip-->
   </div>
 </section>`;
   return { id: '404', path: '/404.html', file: '404.html', title: 'Page Not Found', description: 'This page could not be found. Use the links here to reach services, insights, the compliance calendar or the contact page.', crumbs: [], body, noindex: true, is404: true, og: 'default' };

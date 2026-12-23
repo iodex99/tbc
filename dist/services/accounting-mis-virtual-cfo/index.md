@@ -2,7 +2,7 @@
 title: "Accounting, MIS & Virtual CFO Services"
 description: "Bookkeeping on Tally Prime, Zoho Books and QuickBooks, monthly closing, MIS dashboards, payroll with PF and ESI, budgets, cash-flow forecasts and Virtual CFO."
 url: https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/
-updated: 2026-12-11
+updated: 2026-12-23
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 
@@ -10,7 +10,7 @@ publisher: The Bassein Consultancy, Chartered Accountants
 - [Services](https://tbc-henna.vercel.app/services/)
 - Accounting, MIS & Virtual CFO
 
-Practice area 05 of 08
+Practice area 04 of 07
 
 # Accounting, MIS & Virtual CFO
 
@@ -136,4 +136,4 @@ Related services
 
 [Next: Advisory & Transactions](https://tbc-henna.vercel.app/services/advisory-transactions/)
 
-[03 GST & Indirect Taxes Returns, reconciliations, refunds and disputes.](https://tbc-henna.vercel.app/services/gst-indirect-taxes/)[06 Advisory & Transactions Valuation, due diligence, funding and restructuring.](https://tbc-henna.vercel.app/services/advisory-transactions/)[08 Risk, Forensic & Governance Controls, investigations, ESG and new-law readiness.](https://tbc-henna.vercel.app/services/risk-forensic-governance/)
+[02 GST & Indirect Taxes Returns, reconciliations, refunds and disputes.](https://tbc-henna.vercel.app/services/gst-indirect-taxes/)[05 Advisory & Transactions Valuation, due diligence, funding and restructuring.](https://tbc-henna.vercel.app/services/advisory-transactions/)[07 Risk, Forensic & Governance Controls, investigations, ESG and new-law readiness.](https://tbc-henna.vercel.app/services/risk-forensic-governance/)

@@ -5,7 +5,7 @@ Why things are the way they are. Add an entry when a choice is made that a later
 ## No framework, no dependencies
 
 The site is content pages with light interaction. A Node script and plain CSS and JS build in under a second, have
-nothing to update or audit, and produce small pages (one 81 kB stylesheet, 19 kB main script, no third-party
+nothing to update or audit, and produce small pages (one 100 kB stylesheet, 21 kB main script, no third-party
 requests). Fonts are self-hosted.
 
 ## `dist/` is committed
@@ -72,9 +72,10 @@ and fails if the committed `dist/` differs.
 
 ## Page dates move one page at a time
 
-`SITE_UPDATED` is also the "last reviewed" date that `llms.txt` gives for regulatory figures. A change to one page
-that is not a review of the tax content (such as adding the partner photo) sets `updated` on that page object
-instead, so the site does not claim a fresh review that did not happen.
+`SITE_UPDATED` drives `lastmod`. The "last reviewed" date that `llms.txt` gives for regulatory figures is a separate
+constant, `LAW_REVIEWED`, since 23 December 2026: the redesign touched every page but nobody reviewed the tax content.
+Move `LAW_REVIEWED` only after a real review. A change to one page (such as adding the partner photo) sets `updated` on that page object
+instead.
 
 ## Hosted on Vercel; deploys are manual
 
@@ -91,3 +92,23 @@ objects, places and work (ledgers, warehouses, offices, tools) rather than posed
 stock face next to the firm's name would imply a person who does not work there. Public figures and politicians were
 excluded. The images carry no `ImageObject` schema and are not used as social images: they illustrate, they are not
 the firm. Applying them did not move `SITE_UPDATED` or page dates, because no content was reviewed.
+
+## Redesign after "Orbit": the style, not the assets
+
+The owner asked for the aesthetic and colour scheme of the Orbit landing page (23 December 2026). Palette, layout
+rhythm, type character and motifs follow it closely; its name, logo, illustrations and copy belong to its designer and
+are not used. The word in the hero and footer is "Bassein", in our own type treatment. Mona Sans was chosen because the
+Open Font License allows self-hosting in a public repository; Clash Display, a closer match, does not allow that.
+
+## Audit & Assurance removed
+
+The owner asked for the service to go completely (23 December 2026). Removed: the service, its page, photo, social image
+and links; audits in the tagline, mission, client groups, engagement models and FAQs; and the "Banks, NBFCs &
+co-operatives" sector, which described only audit work. `vercel.json` redirects the old URL to `/services/`. Kept,
+because they are law or another service: tax-audit and statutory-audit due dates, thresholds and glossary terms, GST
+department audits under notices, and "Risk-based internal audit" in Risk, Forensic & Governance (a separate deck item).
+
+## People section hidden by a flag
+
+Hidden "for the time being", so it is a flag (`showPeople`) and not a deletion. Nothing about the partner is published
+while it is off.

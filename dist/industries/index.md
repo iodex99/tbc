@@ -1,8 +1,8 @@
 ---
-title: "Industries We Work With: 12 Sectors"
-description: "Chartered accountancy for twelve sectors, including manufacturing, real estate, start-ups, healthcare, retail and D2C, hospitality, logistics, banks and non-profits."
+title: "Industries We Work With: 11 Sectors"
+description: "Chartered accountancy for eleven sectors, including manufacturing, real estate, start-ups, healthcare, retail and D2C, hospitality, logistics and non-profits."
 url: https://tbc-henna.vercel.app/industries/
-updated: 2026-12-11
+updated: 2026-12-23
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 
@@ -13,7 +13,7 @@ Industries
 
 # Sector knowledge that *shortens* every conversation
 
-Twelve sectors where we already know the accounting questions, the GST positions and the reports your lenders and regulators expect.
+Eleven sectors where we already know the accounting questions, the GST positions and the reports your lenders and regulators expect.
 
 01
 
@@ -89,21 +89,13 @@ Royalty and licence income, withholding tax on payments to artists and non-resid
 
 10
 
-## Banks, NBFCs & co-operatives
-
-Statutory, concurrent and branch audits
-
-Branch and concurrent audits, income recognition and asset classification checks, and regulatory returns.
-
-11
-
 ## Professionals & consultants
 
 Presumptive tax, advance tax, books
 
 Choosing between presumptive and regular taxation, advance-tax instalments, GST on professional fees and simple, usable books.
 
-12
+11
 
 ## Non-profits & institutions
 
@@ -113,8 +105,8 @@ Exemption registrations, application-of-income tracking, CSR utilisation certifi
 
 Services
 
-## The same eight practice areas, applied to your *sector*
+## The same seven practice areas, applied to your *sector*
 
 [All services](https://tbc-henna.vercel.app/services/)
 
-[01 Audit & Assurance Statutory, tax, internal and specialised audits.](https://tbc-henna.vercel.app/services/audit-assurance/)[02 Direct Taxation Returns, planning, TDS, assessments and appeals.](https://tbc-henna.vercel.app/services/direct-taxation/)[03 GST & Indirect Taxes Returns, reconciliations, refunds and disputes.](https://tbc-henna.vercel.app/services/gst-indirect-taxes/)[04 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)[05 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)[06 Advisory & Transactions Valuation, due diligence, funding and restructuring.](https://tbc-henna.vercel.app/services/advisory-transactions/)[07 FEMA, International & NRI Cross-border investment, remittances and NRI tax.](https://tbc-henna.vercel.app/services/fema-international-nri/)[08 Risk, Forensic & Governance Controls, investigations, ESG and new-law readiness.](https://tbc-henna.vercel.app/services/risk-forensic-governance/)
+[01 Direct Taxation Income-tax work now runs on a new statute, a new filing calendar and a data-matched, faceless system. We handle the return, the plan behind it and the notice that may follow. Explore more](https://tbc-henna.vercel.app/services/direct-taxation/) [02 GST & Indirect Taxes Returns, reconciliations, refunds and disputes.](https://tbc-henna.vercel.app/services/gst-indirect-taxes/)[03 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)[04 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)[05 Advisory & Transactions Valuation, due diligence, funding and restructuring.](https://tbc-henna.vercel.app/services/advisory-transactions/)[06 FEMA, International & NRI Cross-border investment, remittances and NRI tax.](https://tbc-henna.vercel.app/services/fema-international-nri/)[07 Risk, Forensic & Governance Controls, investigations, ESG and new-law readiness.](https://tbc-henna.vercel.app/services/risk-forensic-governance/)

@@ -3,8 +3,8 @@ The Bassein Consultancy, Chartered Accountants
 Site: https://tbc-henna.vercel.app/
 
 /* SITE */
-Last update: 2026-12-11
+Last update: 2026-12-23
 Language: English (India)
 Standards: HTML5, CSS3, vanilla JavaScript, JSON-LD
 Built with: a zero-dependency Node.js static generator. No trackers, no third-party scripts.
-Fonts: Geist and Instrument Serif (SIL Open Font License), self-hosted.
+Fonts: Mona Sans and Inter (SIL Open Font License), self-hosted.

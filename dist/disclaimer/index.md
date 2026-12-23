@@ -2,7 +2,7 @@
 title: "Disclaimer"
 description: "Website disclaimer of The Bassein Consultancy: information only, in line with the ICAI Code of Ethics; not an offer, solicitation or professional advice."
 url: https://tbc-henna.vercel.app/disclaimer/
-updated: 2026-12-11
+updated: 2026-12-23
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 
@@ -43,7 +43,6 @@ The content of this website belongs to The Bassein Consultancy, except the photo
 
 Photographs on this website are stock images released under the Creative Commons CC0 1.0 public-domain dedication. They are illustrative only: they do not show the firm, its people, its offices or its clients. Credit is given below although the licence does not require it.
 
-- [Signing contract](https://www.rawpixel.com/image/5917619/signing-contract-free-public-domain-cc0-photo) (rawpixel, CC0 1.0)
 - [Calculator Numbers](https://stocksnap.io/photo/calculator-numbers-JY874BSKKC), Martin Vorel (StockSnap, CC0 1.0)
 - [Products being kept boxes warehouse](https://www.rawpixel.com/image/5904462/photo-image-public-domain-office-free) (rawpixel, CC0 1.0)
 - [Glass Building](https://stocksnap.io/photo/glass-building-CRXV0EN5I8), FOCA Stock (StockSnap, CC0 1.0)
@@ -89,7 +88,5 @@ Photographs on this website are stock images released under the Creative Commons
 - [Open Books](https://stocksnap.io/photo/open-books-HECYA5SP1L), Matt Bango (StockSnap, CC0 1.0)
 - [stack shipping containers forming colorful](https://www.rawpixel.com/image/3343103/free-photo-image-container-cc0-colorful) (rawpixel, CC0 1.0)
 - [Camera Flash](https://stocksnap.io/photo/camera-flash-VD8VMOR1EZ), Skitter Photo (StockSnap, CC0 1.0)
-- [Former Sevenoaks Savings Bank London Road Sevenoaks](https://www.flickr.com/photos/89918055@N05/51298570899), JOHN K THORNE (Flickr, CC0 1.0)
 - [Free office documents printer image](https://www.rawpixel.com/image/5916865/image-public-domain-person-marketing) (rawpixel, CC0 1.0)
 - [Tall Skyscraper](https://stocksnap.io/photo/tall-skyscraper-4Q1B85IO2H), Burst (StockSnap, CC0 1.0)
-- [Cityscape Skyline](https://stocksnap.io/photo/cityscape-skyline-KDOIQSH4ZW), Verne Ho (StockSnap, CC0 1.0)

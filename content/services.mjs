@@ -1,60 +1,9 @@
-// The eight practice areas. `scope` lists come straight from the firm profile deck;
+// The practice areas. The count shown on the site follows this list. `scope` lists come straight from the firm profile deck;
 // everything else is supporting explanation. Keep claims factual (ICAI Code of Ethics).
 export const services = [
   {
-    slug: 'audit-assurance',
-    num: '01',
-    icon: 'audit',
-    title: 'Audit & Assurance',
-    short: 'Statutory, tax, internal and specialised audits.',
-    forWhom: 'For companies, LLPs, firms, co-operatives, banks and trusts',
-    metaDescription: 'Statutory audits with CARO reporting, tax audits, internal and concurrent audits, bank branch audits, IFC testing and Ind AS advice from The Bassein Consultancy.',
-    lede: 'An audit opinion is only as good as the evidence behind it. Ours are planned around risk, tested against source documents and signed by a partner who has read the file.',
-    intro: [
-      'Audit is where the firm’s first principles are most visible: independence in judgement, professional scepticism and conclusions that follow the evidence. We audit companies, LLPs, partnership firms, co-operative societies, bank branches and trusts, and we report in the form each statute requires.',
-      'Every audit starts with an understanding of how your business earns, spends and records. From that we build a risk-based plan, agree a document list and timetable, and keep one point of contact through fieldwork, review and sign-off.'
-    ],
-    scope: [
-      'Statutory audits under the Companies Act, 2013, with CARO reporting',
-      'Tax audits and audit-report filing',
-      'Internal, concurrent and management audits',
-      'Bank branch, stock and receivables audits',
-      'Limited reviews and certifications for lenders and regulators',
-      'Internal financial controls (IFC) testing',
-      'Ind AS / AS implementation and accounting-policy advice'
-    ],
-    approach: [
-      { title: 'Plan around risk', text: 'We map revenue streams, related parties, estimates and system controls first, then decide where testing needs to go deep and where analytical review is enough.' },
-      { title: 'Ask once', text: 'A single, dated requirements list is shared before fieldwork. Documents come through access-controlled folders, so nothing is requested twice or lost in email.' },
-      { title: 'Second review on every file', text: 'Working papers are reviewed by a senior before they reach the partner. Open points are tracked in one list until each is closed or reported.' },
-      { title: 'Report in plain language', text: 'Alongside the statutory report you receive a management letter: what we found, why it matters and what we suggest, ranked by priority.' }
-    ],
-    deliverables: [
-      'Audit report in the statutory format, with CARO annexure where applicable',
-      'Tax-audit report uploaded within the due date',
-      'Management letter with control observations and recommendations',
-      'Certificates for lenders, regulators and tenders, issued with UDIN',
-      'A closing meeting with the people charged with governance'
-    ],
-    triggers: [
-      'You have incorporated a company and need to appoint a first auditor',
-      'Your turnover is approaching the tax-audit threshold',
-      'A lender has asked for a stock audit, limited review or certificate',
-      'The board wants an independent look at controls before a funding round',
-      'You are moving to Ind AS or changing a significant accounting policy'
-    ],
-    faqs: [
-      { q: 'Which entities need a statutory audit?', a: 'Every company registered under the Companies Act, 2013 must have its financial statements audited each year, whatever its turnover. An LLP needs an audit once its turnover exceeds ₹40 lakh or its contribution exceeds ₹25 lakh. Trusts, societies and co-operatives are audited under the laws that govern them.' },
-      { q: 'How is a tax audit different from a statutory audit?', a: 'A statutory audit gives shareholders an opinion on whether the financial statements show a true and fair view. A tax audit is required by income-tax law once turnover or receipts cross the prescribed limits, and it reports tax-relevant particulars in a prescribed form. Many businesses need both, and the two are planned together.' },
-      { q: 'What is CARO?', a: 'The Companies (Auditor’s Report) Order, 2020 requires the auditor of specified companies to report on additional matters such as property records, inventory, loans, statutory dues, defaults and fraud. It is issued as an annexure to the main audit report.' },
-      { q: 'Can our auditor also keep our books?', a: 'No. The Companies Act restricts a statutory auditor from providing accounting and book-keeping services to the company it audits. Where we act as statutory auditors, the books are kept by the client or by another firm; where we keep the books, the audit is done by someone else.' }
-    ],
-    related: ['direct-taxation', 'risk-forensic-governance', 'accounting-mis-virtual-cfo'],
-    tags: ['audit', 'compliance']
-  },
-  {
     slug: 'direct-taxation',
-    num: '02',
+    num: '01',
     icon: 'tax',
     title: 'Direct Taxation',
     short: 'Returns, planning, TDS, assessments and appeals.',
@@ -100,12 +49,12 @@ export const services = [
       { q: 'What is a faceless assessment?', a: 'An assessment conducted entirely online, without the taxpayer meeting the assessing officer. Notices are issued and replies are filed through the e-proceedings section of the income-tax portal, and cases are allocated to assessment units electronically.' },
       { q: 'We have received a notice. What should we do first?', a: 'Note the section it is issued under and the due date, download the full notice from the portal, and do not reply in a hurry. Most notices arise from a mismatch between the return and third-party data, so the first step is a reconciliation. A reasoned reply with evidence, filed on time, resolves a large share of them.' }
     ],
-    related: ['gst-indirect-taxes', 'fema-international-nri', 'audit-assurance'],
+    related: ['gst-indirect-taxes', 'fema-international-nri', 'accounting-mis-virtual-cfo'],
     tags: ['income-tax', 'tds']
   },
   {
     slug: 'gst-indirect-taxes',
-    num: '03',
+    num: '02',
     icon: 'gst',
     title: 'GST & Indirect Taxes',
     short: 'Returns, reconciliations, refunds and disputes.',
@@ -156,7 +105,7 @@ export const services = [
   },
   {
     slug: 'corporate-roc-compliance',
-    num: '04',
+    num: '03',
     icon: 'corporate',
     title: 'Corporate & ROC Compliance',
     short: 'Incorporation, MCA filings and statutory records.',
@@ -207,7 +156,7 @@ export const services = [
   },
   {
     slug: 'accounting-mis-virtual-cfo',
-    num: '05',
+    num: '04',
     icon: 'chart',
     title: 'Accounting, MIS & Virtual CFO',
     short: 'Books, payroll, dashboards and CFO support.',
@@ -258,7 +207,7 @@ export const services = [
   },
   {
     slug: 'advisory-transactions',
-    num: '06',
+    num: '05',
     icon: 'briefcase',
     title: 'Advisory & Transactions',
     short: 'Valuation, due diligence, funding and restructuring.',
@@ -309,7 +258,7 @@ export const services = [
   },
   {
     slug: 'fema-international-nri',
-    num: '07',
+    num: '06',
     icon: 'globe',
     title: 'FEMA, International & NRI',
     short: 'Cross-border investment, remittances and NRI tax.',
@@ -360,7 +309,7 @@ export const services = [
   },
   {
     slug: 'risk-forensic-governance',
-    num: '08',
+    num: '07',
     icon: 'shield',
     title: 'Risk, Forensic & Governance',
     short: 'Controls, investigations, ESG and new-law readiness.',
@@ -406,9 +355,13 @@ export const services = [
       { q: 'Why does the DPDP Act concern the finance team?', a: 'Finance and HR hold large volumes of personal data: payroll records, bank details, identity documents, vendor and customer KYC. The Digital Personal Data Protection Act and its rules require notice, a lawful basis, security safeguards, retention limits and breach reporting for such data. All obligations and penalties apply from 13 May 2027.' },
       { q: 'What is BRSR?', a: 'Business Responsibility and Sustainability Reporting is SEBI’s ESG disclosure framework, mandatory for the largest listed companies by market capitalisation. Its value-chain disclosures increasingly reach unlisted suppliers and customers of those companies.' }
     ],
-    related: ['audit-assurance', 'accounting-mis-virtual-cfo', 'corporate-roc-compliance'],
+    related: ['accounting-mis-virtual-cfo', 'corporate-roc-compliance', 'advisory-transactions'],
     tags: ['risk', 'labour-codes', 'dpdp']
   }
 ];
 
 export const serviceBySlug = Object.fromEntries(services.map((s) => [s.slug, s]));
+
+const WORDS = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve'];
+// countWord(7) -> "seven"; countWord(7, true) -> "Seven". Keeps counts in the copy in step with the content.
+export const countWord = (n, cap = false) => { const w = WORDS[n] || String(n); return cap ? w[0].toUpperCase() + w.slice(1) : w; };

@@ -2,7 +2,7 @@
 title: "Our Approach & Engagement Models"
 description: "How The Bassein Consultancy works: a six-step engagement rhythm, four engagement models, a digital-first working model and six commitments to every client."
 url: https://tbc-henna.vercel.app/approach/
-updated: 2026-12-11
+updated: 2026-12-23
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 
@@ -41,7 +41,7 @@ Typically includes
 
 - Accounting and GST
 - TDS and payroll
-- Audit, ITR and ROC
+- ITR and ROC filings
 
 02
 
@@ -53,7 +53,7 @@ Defined pieces of work with a clear end-point.
 
 Typically includes
 
-- Audits, certifications
+- Incorporation, registrations
 - Valuation, due diligence
 - Entity restructuring
 

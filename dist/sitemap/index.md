@@ -2,7 +2,7 @@
 title: "Sitemap"
 description: "A list of every page on the website of The Bassein Consultancy, Chartered Accountants: services, insights, tools, calendar and firm information."
 url: https://tbc-henna.vercel.app/sitemap/
-updated: 2026-12-11
+updated: 2026-12-23
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 
@@ -26,7 +26,6 @@ Sitemap
 ## Services
 
 - [All services](https://tbc-henna.vercel.app/services/)
-- [Audit & Assurance](https://tbc-henna.vercel.app/services/audit-assurance/)
 - [Direct Taxation](https://tbc-henna.vercel.app/services/direct-taxation/)
 - [GST & Indirect Taxes](https://tbc-henna.vercel.app/services/gst-indirect-taxes/)
 - [Corporate & ROC Compliance](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)

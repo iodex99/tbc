@@ -2,7 +2,7 @@
 title: "Risk, Forensic & Governance Services"
 description: "Risk-based internal audit, SOPs and delegation of authority, fraud investigation, Labour Codes transition, DPDP Act readiness, ESG and BRSR reporting support."
 url: https://tbc-henna.vercel.app/services/risk-forensic-governance/
-updated: 2026-12-11
+updated: 2026-12-23
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 
@@ -10,7 +10,7 @@ publisher: The Bassein Consultancy, Chartered Accountants
 - [Services](https://tbc-henna.vercel.app/services/)
 - Risk, Forensic & Governance
 
-Practice area 08 of 08
+Practice area 07 of 07
 
 # Risk, Forensic & Governance
 
@@ -126,6 +126,6 @@ Related services
 
 ## Often engaged *together*
 
-[Next: Audit & Assurance](https://tbc-henna.vercel.app/services/audit-assurance/)
+[Next: Direct Taxation](https://tbc-henna.vercel.app/services/direct-taxation/)
 
-[01 Audit & Assurance Statutory, tax, internal and specialised audits.](https://tbc-henna.vercel.app/services/audit-assurance/)[05 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)[04 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)
+[04 Accounting, MIS & Virtual CFO Books, payroll, dashboards and CFO support.](https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/)[03 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)[05 Advisory & Transactions Valuation, due diligence, funding and restructuring.](https://tbc-henna.vercel.app/services/advisory-transactions/)

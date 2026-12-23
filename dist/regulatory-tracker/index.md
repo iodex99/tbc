@@ -2,7 +2,7 @@
 title: "India Compliance Changes 2025–2027"
 description: "A dated tracker of India’s major compliance changes: GST 2.0, the four Labour Codes, DPDP rules, the Income-tax Act, 2025 and the new 31 August ITR due date."
 url: https://tbc-henna.vercel.app/regulatory-tracker/
-updated: 2026-12-11
+updated: 2026-12-23
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 

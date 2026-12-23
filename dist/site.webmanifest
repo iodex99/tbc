@@ -1,12 +1,12 @@
 {
   "name": "The Bassein Consultancy — Chartered Accountants",
   "short_name": "TBC",
-  "description": "Audit and assurance, direct and indirect tax, corporate compliance and advisory for owner-managed businesses, start-ups, NRIs, trusts and families.",
+  "description": "Direct and indirect tax, corporate compliance, accounting and advisory for owner-managed businesses, start-ups, NRIs, trusts and families.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#e9e9e9",
-  "theme_color": "#1b2128",
+  "background_color": "#05060f",
+  "theme_color": "#05060f",
   "lang": "en-IN",
   "icons": [
     {

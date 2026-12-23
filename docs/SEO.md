@@ -24,7 +24,7 @@ What is in place, where it is generated, and what to do after launch.
 | `DefinedTermSet` | glossary |
 | `Dataset` | compliance calendar |
 | `WebApplication` | the two calculators |
-| `Person` | about page, with `image` (the partner portrait); grows as `people` is filled in |
+| `Person` | about page, only while `showPeople` is `true` in `site.config.json` (currently off) |
 
 Address, phone, founding date and `sameAs` are added to the firm entity automatically once they exist in
 `site.config.json`.
@@ -33,7 +33,7 @@ Address, phone, founding date and `sameAs` are added to the firm entity automati
 
 | File | Purpose |
 | --- | --- |
-| `sitemap.xml` | 39 indexable URLs with `lastmod` and image entries |
+| `sitemap.xml` | 38 indexable URLs with `lastmod` and image entries |
 | `robots.txt` | Allows all; lists AI crawlers by name; `Content-Signal`; links the sitemap |
 | `llms.txt` | Short, structured summary of the firm with links to the Markdown version of every page |
 | `llms-full.txt` | The whole site as one Markdown file (about 156 kB) |
@@ -44,7 +44,7 @@ Address, phone, founding date and `sameAs` are added to the firm entity automati
 | `site.webmanifest`, `humans.txt`, `.nojekyll` | Install metadata, credits, GitHub Pages switch |
 
 `llms.txt` tells assistants that the content is information only, that dates are indicative and when the site was
-last reviewed, so that citations are framed correctly.
+last reviewed (`LAW_REVIEWED`), so that citations are framed correctly.
 
 ## Checks
 
@@ -68,4 +68,5 @@ feeds, manifest, and Markdown mirrors free of HTML.
 1. Set the final `siteUrl`, rebuild, deploy.
 2. Verify in Google Search Console and Bing Webmaster Tools; submit `sitemap.xml`.
 3. Test a service page and an article in Google's Rich Results Test.
-4. Bump `SITE_UPDATED` in `build/site.mjs` whenever content changes, and keep article dates honest.
+4. Bump `SITE_UPDATED` in `build/site.mjs` whenever content changes and `LAW_REVIEWED` only after the tax content is
+   reviewed, and keep article dates honest.

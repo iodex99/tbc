@@ -2,7 +2,7 @@
 title: "FEMA, International & NRI Services"
 description: "FDI reporting (FC-GPR, FC-TRS, FLA), ODI compliance, foreign-remittance certification, NRI returns, property sales, repatriation, DTAA relief and transfer pricing."
 url: https://tbc-henna.vercel.app/services/fema-international-nri/
-updated: 2026-12-11
+updated: 2026-12-23
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 
@@ -10,7 +10,7 @@ publisher: The Bassein Consultancy, Chartered Accountants
 - [Services](https://tbc-henna.vercel.app/services/)
 - FEMA, International & NRI
 
-Practice area 07 of 08
+Practice area 06 of 07
 
 # FEMA, International & NRI
 
@@ -120,4 +120,4 @@ Related services
 
 [Next: Risk, Forensic & Governance](https://tbc-henna.vercel.app/services/risk-forensic-governance/)
 
-[02 Direct Taxation Returns, planning, TDS, assessments and appeals.](https://tbc-henna.vercel.app/services/direct-taxation/)[06 Advisory & Transactions Valuation, due diligence, funding and restructuring.](https://tbc-henna.vercel.app/services/advisory-transactions/)[04 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)
+[01 Direct Taxation Returns, planning, TDS, assessments and appeals.](https://tbc-henna.vercel.app/services/direct-taxation/)[05 Advisory & Transactions Valuation, due diligence, funding and restructuring.](https://tbc-henna.vercel.app/services/advisory-transactions/)[03 Corporate & ROC Compliance Incorporation, MCA filings and statutory records.](https://tbc-henna.vercel.app/services/corporate-roc-compliance/)

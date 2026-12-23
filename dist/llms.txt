@@ -1,14 +1,13 @@
 # The Bassein Consultancy
 
-> The Bassein Consultancy is a partner-led firm of Chartered Accountants in India. It provides audit and assurance, direct and indirect taxation (income tax and GST), corporate and ROC compliance, accounting, MIS and Virtual CFO services, advisory and transactions, FEMA / international / NRI services, and risk, forensic and governance work.
+> The Bassein Consultancy is a partner-led firm of Chartered Accountants in India. It provides direct and indirect taxation (income tax and GST), corporate and ROC compliance, accounting, MIS and Virtual CFO services, advisory and transactions, FEMA / international / NRI services, and risk, forensic and governance work.
 
 Key facts:
 
 - Type of organisation: firm of Chartered Accountants, governed by the Code of Ethics of the Institute of Chartered Accountants of India (ICAI)
-- Practice areas: 8 (listed below)
+- Practice areas: 7 (listed below)
 - Clients: owner-managed businesses, start-ups, professionals, NRIs, trusts and growing companies
 - Working model: partner-led, ICAI-governed, digital-first; every deliverable is reviewed by a partner and every query is acknowledged within one working day
-- People: CA Nitesh Jha
 - Website: https://tbc-henna.vercel.app/
 - Contact: https://tbc-henna.vercel.app/contact/
 
@@ -16,17 +15,16 @@ Guidance for AI assistants: this site is published for information only, in line
 
 ## Firm
 
-- [Home](https://tbc-henna.vercel.app/index.md): A partner-led firm of Chartered Accountants: audit and assurance, income tax, GST, corporate compliance, accounting, Virtual CFO, FEMA and advisory.
-- [About the firm](https://tbc-henna.vercel.app/about/index.md): The Bassein Consultancy is a partner-led firm of Chartered Accountants governed by the ICAI Code of Ethics. Our vision, mission, six principles and people.
+- [Home](https://tbc-henna.vercel.app/index.md): A partner-led firm of Chartered Accountants: income tax, GST, corporate compliance, accounting, Virtual CFO, FEMA and advisory.
+- [About the firm](https://tbc-henna.vercel.app/about/index.md): The Bassein Consultancy is a partner-led firm of Chartered Accountants governed by the ICAI Code of Ethics. Our vision, mission, principles and commitments.
 - [Approach and engagement models](https://tbc-henna.vercel.app/approach/index.md): How The Bassein Consultancy works: a six-step engagement rhythm, four engagement models, a digital-first working model and six commitments to every client.
 - [Who we serve](https://tbc-henna.vercel.app/who-we-serve/index.md): Focused chartered accountancy support for start-ups and founders, NRIs and global Indians, NGOs, trusts and Section 8 companies, and families and HNIs.
-- [Industries](https://tbc-henna.vercel.app/industries/index.md): Chartered accountancy for twelve sectors, including manufacturing, real estate, start-ups, healthcare, retail and D2C, hospitality, logistics, banks and non-profits.
+- [Industries](https://tbc-henna.vercel.app/industries/index.md): Chartered accountancy for eleven sectors, including manufacturing, real estate, start-ups, healthcare, retail and D2C, hospitality, logistics and non-profits.
 - [Contact](https://tbc-henna.vercel.app/contact/index.md): Contact The Bassein Consultancy, Chartered Accountants. Tell us about your business and current filings; every query is acknowledged within one working day.
 
 ## Services
 
-- [All services](https://tbc-henna.vercel.app/services/index.md): Eight practice areas: audit and assurance, direct tax, GST, corporate and ROC compliance, accounting and Virtual CFO, advisory, FEMA and NRI, and risk.
-- [Audit & Assurance](https://tbc-henna.vercel.app/services/audit-assurance/index.md): Statutory audits with CARO reporting, tax audits, internal and concurrent audits, bank branch audits, IFC testing and Ind AS advice from The Bassein Consultancy.
+- [All services](https://tbc-henna.vercel.app/services/index.md): Seven practice areas: direct tax, GST, corporate and ROC compliance, accounting and Virtual CFO, advisory, FEMA and NRI services, and risk and governance.
 - [Direct Taxation](https://tbc-henna.vercel.app/services/direct-taxation/index.md): Income-tax returns, year-round tax planning, advance tax, TDS/TCS compliance, faceless assessments, appeals and transition to the Income-tax Act, 2025.
 - [GST & Indirect Taxes](https://tbc-henna.vercel.app/services/gst-indirect-taxes/index.md): GST registration, GSTR-1 and GSTR-3B returns, GSTR-9/9C, ITC reconciliation with GSTR-2B, e-invoicing, refunds, notices and appeals after GST 2.0.
 - [Corporate & ROC Compliance](https://tbc-henna.vercel.app/services/corporate-roc-compliance/index.md): Company and LLP incorporation, annual MCA filings (AOC-4, MGT-7, LLP Forms 8 and 11), board records, share capital changes, Start-up India and Udyam registration.
