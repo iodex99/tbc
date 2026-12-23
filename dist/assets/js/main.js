@@ -15,20 +15,22 @@
 
   /* ---------- split headlines into masked words ---------- */
   function split(el) {
-    let wi = 0;
+    let wi = 0, last = null; // last: the word just made, until a space or a line break follows it
     const walk = (node) => {
       [...node.childNodes].forEach((n) => {
         if (n.nodeType === 3) {
           const frag = document.createDocumentFragment();
           n.textContent.split(/(\s+)/).forEach((part) => {
             if (!part) return;
-            if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(' ')); return; }
+            if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(' ')); last = null; return; }
+            if (last) { last.textContent += part; return; } // "<em>changed</em>, and": the comma stays with its word
             const w = document.createElement('span'); w.className = 'w';
             const i = document.createElement('span'); i.className = 'w__i'; i.style.setProperty('--wi', wi++); i.textContent = part;
-            w.appendChild(i); frag.appendChild(w);
+            w.appendChild(i); frag.appendChild(w); last = i;
           });
           n.replaceWith(frag);
-        } else if (n.nodeType === 1) walk(n);
+        } else if (n.nodeName === 'BR') last = null;
+        else if (n.nodeType === 1) walk(n);
       });
     };
     el.setAttribute('aria-label', el.textContent.trim());

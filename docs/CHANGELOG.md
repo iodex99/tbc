@@ -2,6 +2,21 @@
 
 Newest first. One entry per working session: what changed, and the test results at the end of it.
 
+## 2026-12-23 — Stray comma in the Insights title
+
+**Fixed**
+
+- The Insights title could start its last line with a comma. The headline splitter (`split` in `main.js`) made the
+  punctuation after a highlighted word a word of its own; it now stays with the word before it, in every heading.
+- `tests/overlap.mjs` also reports punctuation cut off from its word.
+
+**Test results**
+
+- `npm test`: 39 pages, 0 errors, 0 warnings.
+- `tests/sweep.mjs` locally: 39 pages at both sizes, no problems. `tests/interact.mjs`: 56 passed, 0 failed.
+- `tests/overlap.mjs` locally: 39 pages at 14 widths, nothing found.
+- Not deployed yet.
+
 ## 2026-12-23 — Overlapping heading fixed, pictures no longer served from an old cache
 
 **Fixed**

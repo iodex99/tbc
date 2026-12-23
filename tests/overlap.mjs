@@ -1,4 +1,5 @@
-// Find text printed on top of other text, on every page, at a range of window widths.
+// Find text printed on top of other text, on every page, at a range of window widths. Also finds punctuation that the
+// headline splitter in main.js has cut off from its word (it could then start a line on its own).
 // Usage: node tests/overlap.mjs [baseUrl] [widths, e.g. 390,1440]   (env as in tests/README.md)
 // Runs with reduced motion, so everything is in its resting place. Exits 1 if anything overlaps.
 import { createRequire } from 'node:module';
@@ -50,6 +51,7 @@ const findOverlaps = () => {
   }
   items.sort((a, b) => a.t - b.t);
   const out = new Set();
+  for (const w of document.querySelectorAll('.w')) if (/^[,.;:!?)\]’”]/.test(w.textContent)) out.add(`punctuation cut off from its word: "${w.textContent}" in "${w.closest('.is-split')?.getAttribute('aria-label')}"`);
   for (let i = 0; i < items.length; i++) for (let j = i + 1; j < items.length && items[j].t < items[i].b; j++) {
     const a = items[i], b = items[j];
     if (a.block === b.block) continue;
