@@ -39,7 +39,7 @@ src/assets, src/static ── copied ──────────────�
 - `build/lib/icons.mjs` — inline SVG icons and the brand mark.
 - `build/check.mjs` — static QA over `dist/`. Fails the build on errors.
 - `build/og.mjs` — renders the 1200×630 social images into `src/assets/img/og/` (needs Chromium; see below).
-- `build/tools/make-icons.py` — regenerates favicon and app icons (Pillow). `build/tools/grade.py` — the photo grade.
+- `build/tools/make-logo.py` — draws the logo, favicon and app icons (Pillow). `build/tools/grade.py` — the photo grade.
 
 A page object looks like `{ id, path, title, seoTitle?, description, crumbs, body, og, schemaType?, schema?, scripts?,
 md?, noindex? }`. `layout()` wraps it with head tags, header and footer.
@@ -117,10 +117,15 @@ borrowed; its name, artwork, copy and logo are not.
 
 ### Logo
 
-A B built from a wall (the stem) and two arches, after the gateways of Bassein Fort turned on their side. Geometry is
-`MARK` in `build/lib/icons.mjs` (viewBox 57 x 100: `frame` and `core` paths); `build/tools/make-icons.py`,
-`src/static/favicon.svg` and `src/assets/img/logo.svg` repeat the same shapes. Frame white with a lavender core on
-dark, black with an indigo core on light.
+A solid B. Three threads enter on the left and leave through the waist of the letter as one line, the same idea as the
+home hero: many papers, one accountable partner. The part above the line is white and the part below lavender on dark;
+black and indigo on light.
+
+- `build/tools/make-logo.py` holds the measurements and writes everything: `build/lib/mark.json` (used by `mark()` in
+  `build/lib/icons.mjs` and by `build/og.mjs`), `logo.svg` and `logo-white.svg`, the favicon and the app icons. Change
+  the logo there, never in the output files, then run `node build/og.mjs --force` for the social images.
+- The favicon has one thread instead of three, because three blur at 16 px.
+- The strands between the threads glide in on load and on hover (`.mark__strand`), not with reduced motion.
 
 ## Motion and interaction (`src/assets/js/main.js`)
 
@@ -203,5 +208,5 @@ those is configured.
 # social images (needs playwright-core and Chromium)
 PLAYWRIGHT_CORE=<path to node_modules/playwright-core> CHROME_PATH=<path to chrome> node build/og.mjs [--only name] [--force]
 # favicons and app icons (needs Pillow)
-python build/tools/make-icons.py
+python build/tools/make-logo.py
 ```

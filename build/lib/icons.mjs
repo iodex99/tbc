@@ -1,3 +1,5 @@
+import { readFileSync } from 'node:fs';
+
 // Inline SVG icon set (24x24, stroke-based). Usage: icon('seal') or icon('seal', 'extra-class')
 const P = {
   'arrow-right': '<path d="M5 12h14M13 6l6 6-6 6"/>',
@@ -55,15 +57,11 @@ export function icon(name, cls = '') {
   return `<svg class="icon${cls ? ' ' + cls : ''}" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${body}</svg>`;
 }
 
-// Brand mark: a wall and two arches (the gateways of Bassein Fort, turned on their side) that read as a B.
-// The same geometry is used by build/og.mjs, build/tools/make-icons.py, favicon.svg and logo.svg.
-export const MARK = {
-  box: '0 0 57 100',
-  frame: 'M0 0h12v100H0zM17 0h8a23 23 0 0 1 0 46h-8v-9h8a14 14 0 0 0 0-28h-8zM17 48h14a26 26 0 0 1 0 52H17v-9h14a17 17 0 0 0 0-34H17z',
-  core: 'M17 14h8a9 9 0 0 1 0 18h-8zM17 62h14a12 12 0 0 1 0 24H17z'
-};
-export function mark({ frame = 'currentColor', core = 'var(--mark-core, #8d98f0)', cls = '' } = {}) {
-  return `<svg class="mark${cls ? ' ' + cls : ''}" viewBox="${MARK.box}" aria-hidden="true" focusable="false"><path fill="${frame}" d="${MARK.frame}"/><path fill="${core}" d="${MARK.core}"/></svg>`;
+// Brand mark: a solid B; three threads enter on the left and leave as one line. The shapes come from
+// build/tools/make-logo.py, which also writes logo.svg, the favicon and the app icons. Change them there.
+export const MARK = JSON.parse(readFileSync(new URL('./mark.json', import.meta.url), 'utf8'));
+export function mark({ ink = 'currentColor', core = 'var(--mark-core, #8d98f0)', cls = '' } = {}) {
+  return `<svg class="mark${cls ? ' ' + cls : ''}" viewBox="${MARK.box}" aria-hidden="true" focusable="false"><path fill="${ink}" d="${MARK.top}"/>${MARK.strands.map((d) => `<path class="mark__strand" fill="${ink}" d="${d}"/>`).join('')}<path class="mark__base" fill="${core}" d="${MARK.base}"/></svg>`;
 }
 
 export const iconNames = Object.keys(P);

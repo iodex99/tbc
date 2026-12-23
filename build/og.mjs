@@ -5,7 +5,7 @@ import { readFileSync, mkdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { loadSite, ROOT } from './site.mjs';
-import { MARK } from './lib/icons.mjs';
+import { mark } from './lib/icons.mjs';
 
 const pwPath = process.env.PLAYWRIGHT_CORE;
 const { chromium } = await import(pwPath ? pathToFileURL(join(pwPath, 'index.mjs')).href : 'playwright-core');
@@ -46,8 +46,8 @@ h1 em{font-style:normal}
 .bot{display:flex;justify-content:space-between;align-items:center;font-size:17px;letter-spacing:.015em;text-transform:uppercase;padding-top:22px;border-top:1px solid rgba(220,224,255,.28)}
 .bot span:last-child{text-transform:none;letter-spacing:-.01em;color:#d3d7f4}
 </style></head><body>
-<div class="ghost"><svg viewBox="${MARK.box}"><path fill="#fff" d="${MARK.frame}"/><path fill="#fff" d="${MARK.core}"/></svg></div>
-<div class="top"><svg viewBox="${MARK.box}"><path fill="#fff" d="${MARK.frame}"/><path fill="#b4baf0" d="${MARK.core}"/></svg><div class="name">The Bassein<br>Consultancy</div></div>
+<div class="ghost">${mark({ ink: '#fff', core: '#fff' })}</div>
+<div class="top">${mark({ ink: '#fff', core: '#b4baf0' })}<div class="name">The Bassein<br>Consultancy</div></div>
 <div class="mid"><p class="k">${kicker}</p><h1>${title}</h1></div>
 <div class="bot"><span>Chartered Accountants</span><span>Partner-led · ICAI-governed · Digital-first</span></div>
 </body></html>`;

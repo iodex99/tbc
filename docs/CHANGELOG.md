@@ -2,6 +2,23 @@
 
 Newest first. One entry per working session: what changed, and the test results at the end of it.
 
+## 2026-12-23 — New logo
+
+**Changed**
+
+- New logo: a solid B with three threads running into one line through its waist. It replaces the wall and arches in
+  the header, footer, favicon, app icons and all 35 social images. `logo-white.svg` added for dark backgrounds.
+- One script draws every logo file from one set of measurements: `build/tools/make-logo.py` (replaces
+  `make-icons.py`).
+- The strands of the logo glide in on load and on hover; still with reduced motion.
+
+**Test results**
+
+- `npm test`: 39 pages, 0 errors, 0 warnings.
+- `tests/sweep.mjs` locally: 39 pages at 1440 px and 390 px, no problems.
+- `tests/interact.mjs` locally: 56 passed, 0 failed.
+- Not deployed yet.
+
 ## 2026-12-23 — New home hero, photographs in natural colour
 
 **Changed**

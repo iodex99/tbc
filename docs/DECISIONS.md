@@ -84,6 +84,13 @@ with security and content-type headers set in `vercel.json`. Deploys run only wh
 the GitHub repository is not connected, so a push does not publish. The earlier GitHub Pages workflow was removed:
 two hosts serving the same pages would compete in search.
 
+## Logo: threads through a B
+
+The owner asked for a complete rethink (23 December 2026). The first redesign, a wall and two arches, was a stack of
+outlines that blurred when small, and its story no longer matched the home page. Sixteen sketches were compared at
+real sizes. Two half-discs were ruled out as too close to the logo in the pitch deck, and a tick was never drawn
+because the ICAI's own CA logo uses one. The chosen mark repeats the hero's idea and stays legible at 16 px.
+
 ## Home hero: threads into one beam
 
 The owner liked the second pass except the hero, an arcade of gateways (23 December 2026). It was replaced by loose
@@ -116,7 +123,7 @@ Open Font License allows self-hosting in a public repository; Clash Display, a c
 
 The owner found the first version of the redesign too plain. The live scenes are three small hand-written
 WebGL scenes in `gl.js` (about 11 kB, no dependency); a 3D library would add several hundred kB for the same picture. The arch is the
-one shape everything repeats, because it is the logo. Illustrations show process or real statutory figures, never
+shape that frames photographs and sections; it is no longer the logo. Illustrations show process or real statutory figures, never
 invented firm data.
 
 ## Audit & Assurance removed
