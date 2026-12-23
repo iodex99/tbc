@@ -4,6 +4,7 @@ import { readFileSync } from 'node:fs';
 import { icon, mark } from './icons.mjs';
 import { esc } from './markdown.mjs';
 import { services, countWord } from '../../content/services.mjs';
+import { art } from './art.mjs';
 
 export { esc, icon, mark };
 
@@ -79,12 +80,12 @@ export function pageHero({ eyebrow: eb, title, lede = '', crumbs = [], extra = '
       ${lede ? `<p class="lede page-hero__lede" data-reveal>${lede}</p>` : ''}
       ${extra}`;
   return `<section class="page-hero sheet sheet--dark${image ? ' page-hero--img' : ''}" data-theme="dark">
-    <div class="aurora" aria-hidden="true"></div>
+    <div class="aurora" aria-hidden="true"><canvas data-gl="silk"></canvas></div>
     <div class="wrap">
       ${breadcrumbs(crumbs)}
       ${image ? `<div class="page-hero__cols">
         <div class="page-hero__main">${main}</div>
-        <!--md:skip--><div class="page-hero__media">${photo(image, { sizes: '(max-width: 900px) 100vw, 42vw', alt: '', eager: true, wipe: true, parallax: true })}${num ? `<p class="page-hero__num" aria-hidden="true">${num}</p>` : ''}</div><!--/md:skip-->
+        <!--md:skip--><div class="page-hero__media"><span class="arcs" aria-hidden="true"><i></i><i></i><i></i></span>${photo(image, { sizes: '(max-width: 900px) 100vw, 42vw', alt: '', eager: true, wipe: true, parallax: true })}${num ? `<p class="page-hero__num" aria-hidden="true">${num}</p>` : ''}</div><!--/md:skip-->
       </div>` : main}
     </div>
   </section>`;
@@ -100,27 +101,32 @@ export function serviceCard(s) {
   </a>`;
 }
 
-/* All practice areas on a dark section: the first is a large gradient card, the rest are small white ones that
-   show their photograph on hover. The grid is drawn for one large and six small cards. */
+/* All practice areas on a dark section: the first is a large gradient card, the rest are small ones, each
+   with its own moving illustration (art.mjs). The grid is drawn for one large and six small cards. */
 export function serviceBento() {
   const [first, ...rest] = services;
   return `<div class="bento" data-stagger>
-    <a class="bento__card bento__card--lead" href="/services/${first.slug}/" data-reveal>
+    <a class="bento__card bento__card--lead spot" href="/services/${first.slug}/" data-reveal>
       <span class="bento__num">${first.num}</span>
-      <span class="tri" aria-hidden="true"></span>
+      ${art(first.slug)}
       <span class="bento__title">${esc(first.title)}</span>
       <span class="bento__text">${esc(first.lede)}</span>
       <span class="bento__foot"><span class="caps-link">Explore more</span><span class="round" aria-hidden="true">${icon('arrow-right')}</span></span>
     </a>
-    ${rest.map((s) => `<a class="bento__card" href="/services/${s.slug}/" data-reveal>
-      ${photo(s.slug, { cls: 'bento__ph', alt: '', sizes: '(max-width: 680px) 100vw, 22vw' })}
+    ${rest.map((s) => `<a class="bento__card spot" href="/services/${s.slug}/" data-reveal>
       <span class="bento__num">${s.num}</span>
-      <span class="tri" aria-hidden="true"></span>
+      ${art(s.slug)}
       <span class="bento__title">${esc(s.title)}</span>
       <span class="bento__text">${esc(s.short)}</span>
       <span class="round" aria-hidden="true">${icon('arrow-right')}</span>
     </a>`).join('')}
   </div>`;
+}
+
+/* A ribbon of service names that slides with the scroll. */
+export function ribbon() {
+  const row = services.map((s) => `<span>${esc(s.title)}</span><i class="tri"></i>`).join('');
+  return `<!--md:skip--><div class="ribbon" aria-hidden="true" data-ribbon><div class="ribbon__track">${row}${row}${row}</div></div><!--/md:skip-->`;
 }
 
 export function postCard(p) {
@@ -164,6 +170,7 @@ export function faqList(faqs) {
 export function ctaBand({ title = 'Let us understand your business, and how we can <em>help.</em>', text = 'Tell us about your entities, your current filings and what is on your mind. A partner will respond.', label = 'Start a conversation', href = '/contact/' } = {}) {
   return `<!--md:skip--><section class="cta sheet sheet--dark" data-theme="dark">
     <div class="cta__orb" aria-hidden="true"></div>
+    <div class="cta__arches" aria-hidden="true">${[0, 1, 2, 3, 4, 5].map((n) => `<i style="--n:${n}"></i>`).join('')}</div>
     <div class="wrap cta__inner">
       ${eyebrow('Talk to us')}
       <h2 class="h1 cta__title" data-split>${title}</h2>
@@ -420,6 +427,7 @@ ${body}
 </main>
 ${footer(cfg)}
 <script src="/assets/js/main.js?v=${assets.js}" defer></script>
+<script src="/assets/js/gl.js?v=${assets.gl}" defer></script>
 ${(page.scripts || []).map((s) => `<script src="/assets/js/${s}.js?v=${assets[s] || assets.js}" defer></script>`).join('\n')}
 </body>
 </html>

@@ -100,6 +100,13 @@ rhythm, type character and motifs follow it closely; its name, logo, illustratio
 are not used. The word in the hero and footer is "Bassein", in our own type treatment. Mona Sans was chosen because the
 Open Font License allows self-hosting in a public repository; Clash Display, a closer match, does not allow that.
 
+## Hand-written shaders instead of a 3D library
+
+The owner found the first version of the redesign too plain. The 3D scenes are three small fragment shaders in
+`gl.js` (about 11 kB, no dependency); a 3D library would add several hundred kB for the same picture. The arch is the
+one shape everything repeats, because it is the logo. Illustrations show process or real statutory figures, never
+invented firm data.
+
 ## Audit & Assurance removed
 
 The owner asked for the service to go completely (23 December 2026). Removed: the service, its page, photo, social image

@@ -100,6 +100,21 @@ borrowed; its name, artwork, copy and logo are not.
   `.post-card--row` (article rows, first one highlighted until another is hovered).
 - One stylesheet: `src/assets/css/main.css`. Tokens are CSS custom properties at the top.
 
+### Set pieces (second pass, 23 December 2026)
+
+- **Live backgrounds**, `src/assets/js/gl.js`: `<canvas data-gl="arcade|silk|planet">`, one WebGL fragment shader each,
+  no library. `arcade` (home hero) walks through endless gateways, the arches of the logo, over a wet floor; it follows
+  the pointer and the scroll. `silk` is behind inner page heroes, article headers, the 404 page and the national
+  figures; its folds are seeded by the page path. `planet` is under the motto (a noise pattern, not a map). Drawing
+  stops off screen, resolution drops on slow machines and then settles to a still, reduced motion gets one still
+  frame, and the CSS gradient shows if WebGL is missing.
+- **Opening arch** (`.gate`, home): a photograph in an arch grows to the full screen while pinned; `--g` runs 0 to 1.
+- **Service illustrations**, `build/lib/art.mjs`: one animated inline SVG per practice area, used by `serviceBento()`.
+  The Direct Taxation one shows the real advance-tax instalments (15, 45, 75, 100 per cent).
+- `ribbon()` (service names sliding with the scroll), `.mosaic` (principles, commitments), `stepArches()` (one more arch
+  at every process step), `.arcs` (light rippling from the arched hero photograph), `.peek` (photograph following the
+  pointer on the services list), cards that tilt and catch the pointer light (`.spot`).
+
 ### Logo
 
 A B built from a wall (the stem) and two arches, after the gateways of Bassein Fort turned on their side. Geometry is
@@ -158,7 +173,7 @@ They are illustrative only and never presented as the firm, its people, offices 
   descriptive alt from the registry.
 - Where they appear: page heroes (`pageHero({ image })`, two columns, the service number over the photo), service,
   client-group, industry and article cards, article covers, client-group panels, the home intro, the two-row sector
-  reel on the home page, and on hover in the home service cards.
+  reel on the home page, the opening arch on the home page, and beside the pointer on the services list.
 - Adding or swapping one: save a CC0 photo, crop it to 3:2, export the four files with the same grade, and add its
   entry to `content/photos.json` with alt text and credit.
 

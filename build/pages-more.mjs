@@ -214,7 +214,7 @@ export function postPage(p, { cfg, posts }) {
   const body = `
 <article class="post">
   <header class="page-hero sheet sheet--dark post__hero" data-theme="dark">
-    <div class="aurora" aria-hidden="true"></div>
+    <div class="aurora" aria-hidden="true"><canvas data-gl="silk"></canvas></div>
     <div class="wrap narrow-wide">
       <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/insights/">Insights</a></li><li aria-current="page">${esc(p.category)}</li></ol></nav>
       <p class="post__meta"><span class="chip chip--sm">${esc(p.category)}</span><time datetime="${p.date}">${fmtDate(p.date)}</time><span>${p.readingTime} min read</span></p>
@@ -657,7 +657,7 @@ ${pageHero({ eyebrow: 'Sitemap', title: 'Everything on this <em>site</em>', crum
 export function notFound() {
   const body = `
 <section class="page-hero sheet sheet--dark nf" data-theme="dark">
-  <div class="aurora" aria-hidden="true"></div>
+  <div class="aurora" aria-hidden="true"><canvas data-gl="silk"></canvas></div>
   <div class="wrap">
     ${eyebrow('Error 404')}
     <h1 class="h1" data-split>This page does not <em>reconcile.</em></h1>

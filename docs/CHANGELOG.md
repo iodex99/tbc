@@ -2,6 +2,25 @@
 
 Newest first. One entry per working session: what changed, and the test results at the end of it.
 
+## 2026-12-23 — Second design pass: live 3D, illustrations, bigger scroll moments
+
+**Changed**
+
+- Home hero is a live 3D arcade of gateways; inner page heroes, article headers, the 404 page and the national figures
+  have live silk light; a planet at night sits under the motto. All in the new `src/assets/js/gl.js`.
+- New on the home page: an arch-shaped photograph that opens to the full screen, an animated illustration on every
+  service card, a ribbon of service names, an arch that builds up over the six steps, glowing gateways behind the
+  call to action.
+- Principles and commitments became a mosaic; hero and client-group photographs stand in arches; cards tilt towards
+  the pointer; a photograph follows the pointer on the services list; headings are larger.
+
+**Test results**
+
+- `npm test`: 39 pages, 0 errors, 0 warnings.
+- `tests/sweep.mjs` locally: 39 pages at 1440 px and 390 px, no problems.
+- `tests/interact.mjs` locally: 56 passed, 0 failed (reduced motion and no-JavaScript included).
+- Home page on integrated graphics (Intel UHD): 54 frames a second idle, 48 while scrolling. Not measured on a phone.
+
 ## 2026-12-23 — Redesign, new logo, Audit & Assurance removed, People hidden
 
 **Changed**
@@ -25,7 +44,8 @@ Newest first. One entry per working session: what changed, and the test results 
 - `tests/sweep.mjs` locally: 39 pages at 1440 px and 390 px, no problems.
 - `tests/interact.mjs` locally: 56 passed, 0 failed when run alone. Run beside the sweep, single timing checks failed
   because the machine was busy, so run it by itself.
-- Not deployed yet; the redirect can only be tested once it is live.
+- Deployed to https://tbc-henna.vercel.app; `tests/sweep.mjs` against the live site: 39 pages at both sizes, no problems.
+  The old Audit & Assurance address redirects to `/services/`.
 
 ## 2026-12-16 — Stock photographs
 

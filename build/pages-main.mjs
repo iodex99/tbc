@@ -1,5 +1,5 @@
 // Page renderers: home, about, services, who we serve, industries, approach.
-import { esc, icon, eyebrow, btn, linkArrow, sectionHead, pageHero, serviceCard, serviceBento, postCard, postRow, smear, faqList, ctaBand, faqSchema, photo } from './lib/templates.mjs';
+import { esc, icon, eyebrow, btn, linkArrow, sectionHead, pageHero, serviceCard, serviceBento, ribbon, postCard, postRow, smear, faqList, ctaBand, faqSchema, photo } from './lib/templates.mjs';
 import { services, countWord } from '../content/services.mjs';
 import * as F from '../content/firm.mjs';
 import * as CAL from '../content/calendar.mjs';
@@ -24,7 +24,7 @@ function partnerPhoto(p) {
 export const calData = () => `<script type="application/json" id="cal-data">${JSON.stringify({ monthly: CAL.monthly, months: CAL.months, categories: CAL.categories }).replace(/</g, '\\u003c')}</script>`;
 
 export function principlesGrid() {
-  return `<div class="grid cols-3" data-stagger>
+  return `<div class="grid mosaic" data-stagger>
     ${F.principles.map((p) => `<article class="card spot" data-reveal>
       <span class="card__top"><span class="card__num">${p.num}</span>${icon(p.icon, 'card__icon')}</span>
       <h3 class="card__title">${p.title}</h3>
@@ -34,7 +34,7 @@ export function principlesGrid() {
 }
 
 export function commitmentsGrid() {
-  return `<div class="grid cols-3" data-stagger>
+  return `<div class="grid mosaic" data-stagger>
     ${F.commitments.map((p) => `<article class="card spot" data-reveal>
       <span class="card__top"><span class="card__num">${p.num}</span>${icon(p.icon, 'card__icon')}</span>
       <h3 class="card__title">${p.title}</h3>
@@ -47,13 +47,14 @@ export function mottoSection() {
   const m = F.motto;
   return `<section class="motto sheet sheet--dark" data-theme="dark" aria-labelledby="motto-title">
     <div class="motto__sky" data-sky aria-hidden="true"></div>
+    <canvas class="motto__planet" data-gl="planet" aria-hidden="true"></canvas>
     <div class="wrap motto__inner">
       <p class="eyebrow eyebrow--center eyebrow--spaced" id="motto-title">The profession’s watchword</p>
       <p class="motto__deva" lang="sa" data-reveal="scale">${m.devanagari}</p>
       <p class="motto__translit" lang="sa-Latn" data-reveal>${m.transliteration}</p>
       <blockquote class="motto__quote" data-split>“${m.translation}”</blockquote>
       <p class="motto__note" data-reveal>${m.note}</p>
-      <span class="motto__dot" aria-hidden="true"></span>
+      
     </div>
   </section>`;
 }
@@ -101,11 +102,14 @@ export function modelsGrid() {
 
 const ticks = (items) => `<ul class="ticks">${items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>`;
 
+// six nested arches, one more of them built at every step
+const stepArches = (n) => `<!--md:skip--><svg class="step__arches" viewBox="0 0 220 150" fill="none" stroke="currentColor" aria-hidden="true" focusable="false">${[1, 2, 3, 4, 5, 6].map((k) => { const x = k * 17; return `<path class="${k <= n ? 'on' : ''}" stroke-width="${k <= n ? 9 : 1}" d="M${110 - x} 148V${112}a${x} ${x} 0 0 1 ${2 * x} 0V148"/>`; }).join('')}</svg><!--/md:skip-->`;
+
 /* ---------- home ---------- */
 export function home({ cfg, posts }) {
   const body = `
 <section class="hero sheet sheet--dark" data-theme="dark">
-  <div class="aurora aurora--hero" aria-hidden="true" data-drift></div>
+  <div class="aurora aurora--hero" aria-hidden="true"><canvas data-gl="arcade"></canvas></div>
   <div class="wrap hero__inner">
     <div class="hero__lead">
       <h1 class="hero__title" data-split="load">Partner-led, from the first meeting to the final <em>sign-off.</em></h1>
@@ -147,9 +151,17 @@ export function home({ cfg, posts }) {
         <li class="fact" data-reveal><span class="fact__n" data-count="${F.industries.length}">${F.industries.length}</span><span class="fact__l">Sectors we know well</span><span class="tri" aria-hidden="true"></span></li>
       </ul>
     </div>
-    ${photo('home-firm', { cls: 'intro__ph', alt: '', sizes: '100vw', wipe: true, parallax: true })}
   </div>
 </section>
+
+<!--md:skip--><div class="gate" data-gate>
+  <div class="gate__stage">
+    <div class="gate__arcs" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <div class="gate__window" aria-hidden="true">${photo('home-firm', { alt: '', sizes: '100vw' })}</div>
+    <p class="gate__words">${F.pillars.map((p) => `<span>${p.label}</span>`).join(' ')}</p>
+  </div>
+  <span class="gate__probe" data-theme="dark" aria-hidden="true"></span>
+</div><!--/md:skip-->
 
 <section class="section sheet sheet--dark" data-theme="dark" id="services">
   <div class="wrap">
@@ -159,6 +171,7 @@ export function home({ cfg, posts }) {
     </div>
     ${serviceBento()}
   </div>
+  ${ribbon()}
 </section>
 
 <section class="section" id="context">
@@ -173,10 +186,15 @@ export function home({ cfg, posts }) {
   </div>
 </section>
 
-<section class="section section--flush-top">
-  <div class="wrap">
+<section class="section section--flush-top scale">
+  <div class="scale__panel sheet sheet--dark" data-theme="dark">
+    <div class="aurora" aria-hidden="true"><canvas data-gl="silk" data-seed="scale"></canvas></div>
+    <div class="wrap">
     ${sectionHead({ eyebrow: 'Scale', title: 'Compliance now runs at <em>national</em> scale' })}
     ${statsBlock()}
+    </div>
+  </div>
+  <div class="wrap">
     <div class="strip strip--dark strip--why" data-reveal>
       <p class="strip__title">Why it matters</p>
       <p class="strip__text">${F.statsWhy}</p>
@@ -195,6 +213,7 @@ export function home({ cfg, posts }) {
       <ol class="process__track" data-pin-track>
         ${F.processSteps.map((s) => `<li class="step" data-step data-n="0${s.num}">
           <span class="step__num">${s.num}</span>
+          ${stepArches(s.num)}
           <h3 class="step__title">${s.title}</h3>
           <p class="step__text">${s.text}</p>
         </li>`).join('')}
@@ -463,7 +482,7 @@ ${pageHero({ eyebrow: 'Services', title: `${countWord(services.length, true)} pr
   <div class="wrap">
     <ol class="svc-list">
       ${services.map((s) => `<li class="svc-row" data-reveal>
-        <a class="svc-row__link spot" href="/services/${s.slug}/">
+        <a class="svc-row__link" href="/services/${s.slug}/" data-peek="/assets/img/photos/${s.slug}-480.webp">
           <span class="svc-row__num">${s.num}</span>
           <span class="svc-row__main">
             <span class="svc-row__title"><span>${esc(s.title)}</span></span>

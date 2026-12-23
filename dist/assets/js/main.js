@@ -129,6 +129,11 @@
   const collectDark = () => { darkEls = $$('[data-theme="dark"]').filter((el) => !el.closest('[data-header]') && !el.closest('dialog')); };
   let lastY = scrollY, ticking = false, menuOpen = false;
 
+  // the arch-shaped window that opens to the full screen; --g runs 0 -> 1 while the stage is pinned
+  const gate = $('[data-gate]');
+  if (gate && !reduced) gate.classList.add('is-live');
+  const ribbons = reduced ? [] : $$('[data-ribbon]').map((el) => ({ el, track: el.firstElementChild }));
+
   // photographs: inner parallax, and two rows of sector photos that drift in opposite directions
   const parallax = reduced ? [] : $$('[data-parallax]');
   const reels = reduced ? [] : $$('[data-reel]').map((el) => { el.classList.add('is-driven'); return { el, rows: $$('[data-reel-track]', el) }; });
@@ -198,6 +203,15 @@
         row.style.transform = `translate3d(${x.toFixed(1)}px,0,0)`;
       });
     });
+    if (gate && !reduced) {
+      const r = gate.getBoundingClientRect();
+      if (r.bottom > 0 && r.top < vh) gate.style.setProperty('--g', clamp(-r.top / Math.max(1, r.height - vh)).toFixed(4));
+    }
+    ribbons.forEach(({ el, track }) => {
+      const r = el.getBoundingClientRect();
+      if (r.bottom < -200 || r.top > vh + 200) return;
+      track.style.transform = `translate3d(${(-track.offsetWidth / 3 * clamp((vh - r.top) / (vh + r.height), 0, 1) - 40).toFixed(1)}px,0,0)`;
+    });
     lastY = y;
   }
   const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(frame); } };
@@ -218,9 +232,41 @@
       const r = t.getBoundingClientRect();
       t.style.setProperty('--mx', `${e.clientX - r.left}px`);
       t.style.setProperty('--my', `${e.clientY - r.top}px`);
+      if (!reduced) {
+        t.style.setProperty('--ry', `${(((e.clientX - r.left) / r.width - 0.5) * 7).toFixed(2)}deg`);
+        t.style.setProperty('--rx', `${(((e.clientY - r.top) / r.height - 0.5) * -7).toFixed(2)}deg`);
+      }
+    }, { passive: true });
+    document.addEventListener('pointerout', (e) => {
+      const t = e.target.closest && e.target.closest('.spot');
+      if (t && !t.contains(e.relatedTarget)) { t.style.removeProperty('--rx'); t.style.removeProperty('--ry'); }
     }, { passive: true });
 
     if (!reduced) {
+      // a photograph follows the pointer over the list of services
+      const rows = $$('[data-peek]');
+      if (rows.length) {
+        const peek = document.createElement('div'); peek.className = 'peek'; peek.setAttribute('aria-hidden', 'true');
+        const imgs = rows.map((a) => { const i = new Image(); i.alt = ''; i.src = a.dataset.peek.replace(/^\//, root); peek.appendChild(i); return i; });
+        document.body.appendChild(peek);
+        let x = 0, y = 0, tx = 0, ty = 0, on = false;
+        // it rides in the free space right of the scope column, leaning a little towards the pointer
+        const aim = (e) => { const r = rows[0].getBoundingClientRect(); tx = r.right - 202 + (e.clientX - innerWidth / 2) * 0.012; ty = e.clientY; };
+        const step = () => {
+          x += (tx - x) * 0.14; y += (ty - y) * 0.14;
+          peek.style.transform = `translate3d(${x.toFixed(1)}px,${y.toFixed(1)}px,0) rotate(${clamp((tx - x) * 0.05, -9, 9).toFixed(2)}deg)`;
+          if (on || Math.abs(tx - x) + Math.abs(ty - y) > 0.5) requestAnimationFrame(step); else x = tx;
+        };
+        rows.forEach((a, k) => {
+          a.addEventListener('pointerenter', (e) => {
+            if (!on) { aim(e); x = tx; y = ty; on = true; requestAnimationFrame(step); }
+            peek.classList.add('is-on'); imgs.forEach((i, n) => i.classList.toggle('is-on', n === k));
+          });
+          a.addEventListener('pointermove', aim, { passive: true });
+          a.addEventListener('pointerleave', () => { on = false; peek.classList.remove('is-on'); });
+        });
+      }
+
       $$('[data-magnetic]').forEach((el) => {
         el.addEventListener('pointermove', (e) => {
           const r = el.getBoundingClientRect();
