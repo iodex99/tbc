@@ -631,7 +631,7 @@ export function disclaimer() {
 <h2>Copyright</h2>
 <p>The content of this website belongs to The Bassein Consultancy, except the photographs listed below. It may be quoted with attribution and a link to the source page.</p>
 <h2 id="photo-credits">Photographs</h2>
-<p>Photographs on this website are stock images released under the Creative Commons CC0 1.0 public-domain dedication. They are illustrative only: they do not show the firm, its people, its offices or its clients. Credit is given below although the licence does not require it.</p>
+<p>Photographs on this website are stock images in the public domain or released under the Creative Commons CC0 1.0 public-domain dedication. They are illustrative only: they do not show the firm, its people, its offices or its clients. Credit is given below although neither requires it.</p>
 <ul class="credits">
 ${Object.values(Object.fromEntries(Object.values(PHOTOS).map((c) => [c.url, c]))).map((c) => `  <li><a href="${esc(c.url)}" rel="nofollow">${esc(c.title)}</a>${c.creator ? `, ${esc(c.creator)}` : ''} (${esc(c.source)}, ${esc(c.license)})</li>`).join('\n')}
 </ul>`);

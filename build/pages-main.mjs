@@ -109,7 +109,7 @@ const stepArches = (n) => `<!--md:skip--><svg class="step__arches" viewBox="0 0 
 export function home({ cfg, posts }) {
   const body = `
 <section class="hero sheet sheet--dark" data-theme="dark">
-  <div class="aurora aurora--hero" aria-hidden="true"><canvas data-gl="arcade"></canvas></div>
+  <div class="aurora aurora--hero" aria-hidden="true"><canvas data-gl="threads"></canvas></div>
   <div class="wrap hero__inner">
     <div class="hero__lead">
       <h1 class="hero__title" data-split="load">Partner-led, from the first meeting to the final <em>sign-off.</em></h1>

@@ -1,5 +1,7 @@
 /* The Bassein Consultancy — live backgrounds, drawn on the GPU. No dependencies.
-   <canvas data-gl="arcade|silk|planet"> inside a positioned box. Each is one fragment shader on one triangle.
+   <canvas data-gl="threads|silk|planet"> inside a positioned box. silk and planet are one fragment shader on one triangle;
+   threads is a sheaf of thin ribbons shaped in the vertex shader, which soften their own edges: the browser's
+   antialiasing looks the same and takes five times as long on integrated graphics.
    The CSS gradient underneath stays visible when WebGL is missing; reduced motion gets a single still frame;
    nothing is drawn while the canvas is off screen, and the resolution drops by itself on slow machines. */
 (() => {
@@ -10,65 +12,12 @@
   const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
 
   const HEAD = `precision highp float;
-uniform vec2 R; uniform float T; uniform vec2 M; uniform float S; uniform vec2 V; uniform float D;
+uniform vec2 R; uniform float T; uniform vec2 M; uniform float D;
 const vec3 L = vec3(.80, .84, 1.); const vec3 I = vec3(.125, .19, .80); const vec3 N0 = vec3(.018, .022, .06);
 float hash(vec2 p) { p = fract(p * vec2(123.34, 456.21)); p += dot(p, p + 45.32); return fract(p.x * p.y); }
 `;
 
   const SCENES = {
-    /* A walk through an endless arcade of gateways: the arches of the logo, lit from the far end, on a wet floor.
-       Every arch is solved exactly (front face, then the inside of the vault), so there is no ray marching. */
-    arcade: `
-const float r = 1.; const float H = 1.15; const float W = .36; const float GAP = 1.7; const float DEP = .46;
-float hole(vec2 p) { p.y = abs(p.y); return p.y < H ? abs(p.x) - r : length(vec2(p.x, p.y - H)) - r; }
-void main() {
-  vec2 uv = (gl_FragCoord.xy - V * R) / min(R.y, R.x * 1.25);
-  float roll = M.x * .025; uv = mat2(cos(roll), -sin(roll), sin(roll), cos(roll)) * uv;
-  vec3 ro = vec3(M.x * .34, 1.02 + M.y * .16, 0.);
-  vec3 rd = vec3(uv.x - M.x * .05, uv.y - M.y * .03, 1.02);
-  float go = T * .26 + S * 5.;
-  float fl = 0.;
-  if (rd.y < 0.) {                                   // the floor mirrors the arcade; ripples bend the mirror image
-    float tf = ro.y / -rd.y, fz = tf * rd.z + go, fx = ro.x + rd.x * tf;
-    float rip = sin(fz * 6. + sin(fx * 3. + T * .5) * 1.2 + T * .8) * .6 + sin(fx * 7. - fz * 3.4 - T * .8) * .4;
-    fl = 1. - exp(-tf * .55);
-    float amt = .012 * exp(-tf * .11);
-    rd.x += rip * amt; rd.y += rip * amt * .5;
-  }
-  float far = length(uv * vec2(1.25, 1.) - vec2(0., .02));
-  vec3 glow = L * 1.5 * exp(-far * 15.) + vec3(.42, .5, 1.) * .8 * exp(-far * 5.5) + I * .85 * exp(-far * 1.9);
-  vec3 col = glow; float low = 0.; float off = mod(go, GAP);
-  for (int k = 0; k < 20; k++) {
-    float z0 = float(k) * GAP - off, z1 = z0 + DEP;
-    if (z1 <= .02) continue;
-    float a = max(z0, .02) / rd.z, b = z1 / rd.z;
-    vec2 p0 = ro.xy + rd.xy * a, p1 = ro.xy + rd.xy * b;
-    float d0 = hole(p0), fog = exp(-z0 * .085);
-    float wave = pow(.5 + .5 * sin((z0 + go) * .55 + T * 1.1), 10.);   // light travelling towards the visitor
-    if (d0 > W) { col = N0 + glow * .3; low = step(p0.y, 0.); break; }
-    if (d0 > 0. && z0 > .02) {
-      vec3 c = N0 * 1.3 + I * (.1 + .95 * exp(-d0 * 8.)) + L * (.5 + wave * 1.1) * exp(-d0 * 70.) + I * .7 * exp(-(W - d0) * 60.);
-      c *= .75 + .25 * smoothstep(0., 2., abs(p0.y));
-      col = mix(glow + I * .12, c, fog); low = step(p0.y, 0.); break;
-    }
-    float d1 = hole(p1);
-    if (d1 > 0.) {
-      float s = clamp(-d0 / max(d1 - d0, 1e-4), 0., 1.);
-      vec3 c = mix(I * .26, I * 1.25 + L * .1, s) + L * (.28 + wave * .8) * pow(s, 9.) + vec3(.3, .38, 1.) * wave * .5;
-      float course = smoothstep(.0, .05, abs(fract(atan(p1.x, abs(p1.y) - H) * 4.) - .5)); c *= .84 + .16 * course;
-      col = mix(glow + I * .12, c, fog); low = step(mix(p0.y, p1.y, s), 0.); break;
-    }
-    if (k == 19) low = step(p1.y, 0.);
-  }
-  col *= mix(1., mix(.2, .62, fl), low);
-  vec2 g = uv * 26. + vec2(T * .12, -T * .2), id = floor(g); float h = hash(id);   // dust in the light
-  float mote = smoothstep(.09, .0, length(fract(g) - .5 - .3 * vec2(sin(T * .4 + h * 40.), cos(T * .3 + h * 70.)))) * step(.93, h);
-  col += L * mote * (.25 + .6 * exp(-far * 2.6)) * (.5 + .5 * sin(T + h * 90.));
-  col = 1. - exp(-col * 1.35);
-  col += (hash(gl_FragCoord.xy + fract(T)) - .5) * .022;
-  gl_FragColor = vec4(col, 1.);
-}`,
-
     /* Folded light, like silk. D changes the folds, so each page has its own. */
     silk: `
 void main() {
@@ -117,32 +66,78 @@ void main() {
 }`
   };
 
+  /* Loose threads of light that untangle into one straight beam. Each vertex carries its place along the thread (u),
+     the thread's place in the sheaf (s), a random number (h) and its side of the ribbon (e). G draws the threads on when the page opens. */
+  const THREADS_VS = `precision highp float;
+attribute vec4 p; uniform vec2 R; uniform float T; uniform vec2 M; uniform float S; uniform float G; uniform float W; uniform float D; varying vec4 C; varying float E;
+float calm;
+vec3 place(float u, float s, float h) {
+  float t = T * .16;
+  calm = smoothstep(.12, .8, u + S * .5);                 // 0 tangled, 1 in order; scrolling helps it along
+  float th = u * 5.2 + t * 1.7 + sin(u * 3.1 - t * 1.3) * 1.25;
+  float wide = mix(.6, .085, pow(calm, .8)) * mix(.8, 1., W);
+  float z = s * sin(th);
+  float y = s * wide * cos(th);
+  float loose = (1. - calm) * (1. - calm);
+  y += loose * (.17 * sin(u * 8. + h * 44. + t * (2. + 3. * h)) + .1 * sin(u * 19. + h * 97. - t * 3.));
+  float mid = mix(mix(.62, -.17, smoothstep(0., .62, u)), mix(.5, -.13, smoothstep(0., .6, u)) + .09 * sin(u * 4.6 + t * 1.6) * (1. - calm), W);
+  vec2 q = vec2(mix(-1.18, 1.18, u) + z * .07 * (1. - calm) + loose * .06 * sin(h * 60. + t * 2.), mid + y);
+  q /= 1. + z * .16;
+  vec2 d = (q - M) * vec2(R.x / R.y, 1.); float near = exp(-dot(d, d) * 7.);   // the pointer parts them
+  q.y += near * .13 * (s * .7 + .5 * d.y / (abs(d.y) + .16)) * (1. - calm * .5);
+  return vec3(q, z);
+}
+void main() {
+  float u = p.x, s = p.y, h = p.z;
+  vec2 on = place(u + .004, s, h).xy; vec3 at = place(u, s, h); vec2 q = at.xy; float z = at.z;
+  vec2 along = normalize((on - q) * R + vec2(1e-5, 0.));
+  float drawn = smoothstep(0., .12, G * 1.25 - u - h * .12);
+  float run = fract(u * .8 - T * (.05 + .07 * h) + h * 7.), spark = pow(run, 26.) * step(.45, fract(h * 13.7));
+  float front = .5 + .5 * z;
+  vec3 c = mix(vec3(.16, .23, .95), vec3(.55, .62, 1.), front); c = mix(c, vec3(.93, .95, 1.), calm * .55 + front * front * .25);
+  float a = (.12 + .38 * front * front) * (1. - calm * .62) + spark * (.8 - calm * .3);
+  a *= smoothstep(0., .1, u) * drawn * mix(.6, 1., W) * mix(.25, 1., smoothstep(.98, .7, q.y)) * D;
+  C = vec4(c * a, a * .5); E = p.w; gl_Position = vec4(q + vec2(-along.y, along.x) * p.w * 2.6 / R, 0., 1.);
+}`;
+  const THREADS_FS = 'precision mediump float; varying vec4 C; varying float E; void main() { gl_FragColor = C * (1. - abs(E)); }';
+
   const pointer = { x: 0, y: 0 };
   if (matchMedia('(hover: hover) and (pointer: fine)').matches) addEventListener('pointermove', (e) => {
-    pointer.x = e.clientX / innerWidth * 2 - 1; pointer.y = 1 - e.clientY / innerHeight * 2;
+    pointer.seen = true; pointer.x = e.clientX / innerWidth * 2 - 1; pointer.y = 1 - e.clientY / innerHeight * 2;
   }, { passive: true });
 
   canvases.forEach((cv) => {
-    const name = cv.dataset.gl, src = SCENES[name];
-    if (!src) return;
-    const gl = cv.getContext('webgl', { alpha: name === 'planet', antialias: false, depth: false, stencil: false, powerPreference: 'low-power' });
+    const name = cv.dataset.gl, src = SCENES[name], lines = name === 'threads';
+    if (!src && !lines) return;
+    const gl = cv.getContext('webgl', { alpha: name !== 'silk', antialias: false, depth: false, stencil: false, powerPreference: 'low-power' });
     if (!gl) return;
     const shader = (type, code) => { const s = gl.createShader(type); gl.shaderSource(s, code); gl.compileShader(s); return s; };
     const prog = gl.createProgram();
-    const fs = shader(gl.FRAGMENT_SHADER, HEAD + src);
-    gl.attachShader(prog, shader(gl.VERTEX_SHADER, 'attribute vec2 p; void main() { gl_Position = vec4(p, 0., 1.); }'));
+    const fs = shader(gl.FRAGMENT_SHADER, lines ? THREADS_FS : HEAD + src);
+    const vs = shader(gl.VERTEX_SHADER, lines ? THREADS_VS : 'attribute vec2 p; void main() { gl_Position = vec4(p, 0., 1.); }'); gl.attachShader(prog, vs);
     gl.attachShader(prog, fs); gl.linkProgram(prog);
-    if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) { if (!gl.isContextLost()) console.warn(`gl.js ${name}: ${gl.getShaderInfoLog(fs)}`); return; }
+    if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) { if (!gl.isContextLost()) console.warn(`gl.js ${name}: ${gl.getShaderInfoLog(vs)}${gl.getShaderInfoLog(fs)}${gl.getProgramInfoLog(prog)}`); return; }
     gl.useProgram(prog);
     gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
-    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
-    gl.enableVertexAttribArray(0); gl.bindAttribLocation(prog, 0, 'p'); gl.vertexAttribPointer(gl.getAttribLocation(prog, 'p'), 2, gl.FLOAT, false, 0, 0);
-    const U = {}; ['R', 'T', 'M', 'S', 'V', 'D'].forEach((n) => { U[n] = gl.getUniformLocation(prog, n); });
+    let data = new Float32Array([-1, -1, 3, -1, -1, 3]), count = 3, each = 3;
+    if (lines) {
+      const many = cv.clientWidth > 900 ? 170 : 90, steps = cv.clientWidth > 900 ? 120 : 80;
+      // one long strip; the first and last corner of each thread are doubled to hop to the next
+      each = steps * 2 + 4; count = many * each; data = new Float32Array(count * 4); let o = 0, rnd = 7;
+      for (let i = 0; i < many; i++) {
+        rnd = (rnd * 16807) % 2147483647; const h = rnd / 2147483647, s = ((i * 61) % many) / (many - 1) * 2 - 1;   // shuffled, so fewer threads still fill the sheaf
+        for (let k = -1; k < each - 1; k++) { const v = clamp(k, 0, each - 3); data[o++] = (v >> 1) / steps; data[o++] = s; data[o++] = h; data[o++] = v & 1 ? 1 : -1; }
+      }
+      gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE); gl.clearColor(0, 0, 0, 0);
+    }
+    gl.bufferData(gl.ARRAY_BUFFER, data, gl.STATIC_DRAW);
+    gl.enableVertexAttribArray(0); gl.bindAttribLocation(prog, 0, 'p'); gl.vertexAttribPointer(gl.getAttribLocation(prog, 'p'), lines ? 4 : 2, gl.FLOAT, false, 0, 0);
+    const U = {}; ['R', 'T', 'M', 'S', 'D', 'G', 'W'].forEach((n) => { U[n] = gl.getUniformLocation(prog, n); });
     let seed = 0; for (const ch of location.pathname + (cv.dataset.seed || '')) seed = (seed * 31 + ch.charCodeAt(0)) % 997;
 
     const BASE = name === 'silk' ? 0.6 : 1;            // silk is soft, so it can be drawn small
-    let quality = 1, on = false, raf = 0, clock = 4 + (seed % 60), last = 0, slow = 0, n = 0, still = reduced;
-    const m = { x: 0, y: 0 };
+    let quality = 1, on = false, raf = 0, clock = 4 + (seed % 60), last = 0, slow = 0, n = 0, grown = 0, share = 1, still = reduced;
+    const m = { x: 0, y: lines ? 4 : 0 };   // the threads start with the pointer far away
     const size = () => {
       const k = Math.min(devicePixelRatio || 1, 1.5) * BASE * quality, w = Math.max(2, Math.round(cv.clientWidth * k)), h = Math.max(2, Math.round(cv.clientHeight * k));
       if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h; gl.viewport(0, 0, w, h); }
@@ -151,23 +146,24 @@ void main() {
       size();
       const box = cv.getBoundingClientRect(), wide = box.width > 900;
       gl.uniform2f(U.R, cv.width, cv.height); gl.uniform1f(U.T, clock); gl.uniform2f(U.M, m.x, m.y);
-      gl.uniform1f(U.S, clamp(-box.top / Math.max(1, box.height), 0, 1)); gl.uniform1f(U.D, seed / 997);
-      gl.uniform2f(U.V, wide ? 0.3 : 0.5, wide ? 0.56 : 0.45);
-      gl.drawArrays(gl.TRIANGLES, 0, 3);
+      gl.uniform1f(U.S, clamp(-box.top / Math.max(1, box.height), 0, 1)); gl.uniform1f(U.D, lines ? 1 / Math.sqrt(share) : seed / 997);
+      if (lines) { gl.uniform1f(U.G, still ? 1 : clamp(grown / 2.6, 0, 1)); gl.uniform1f(U.W, wide ? 1 : 0); gl.clear(gl.COLOR_BUFFER_BIT); }
+      gl.drawArrays(lines ? gl.TRIANGLE_STRIP : gl.TRIANGLES, 0, lines ? Math.round(count / each * share) * each : count);
       if (!cv.classList.contains('is-live')) cv.classList.add('is-live');
     };
     const loop = (t) => {
       raf = 0; if (!on) return;
       const dt = last ? t - last : 16; last = t;
-      clock += Math.min(dt, 60) / 1000;
-      m.x += (pointer.x - m.x) * 0.045; m.y += (pointer.y - m.y) * 0.045;
+      clock += Math.min(dt, 60) / 1000; grown += Math.min(dt, 60) / 1000;
+      m.x += (pointer.x - m.x) * 0.045; if (!lines || pointer.seen) m.y += (pointer.y - m.y) * 0.045;
       draw();
-      // average the frame time over 24 frames; step the resolution down while it is slow, then settle for a still
+      // average the frame time over 24 frames (12 for the hero, which loads first); step the resolution down while it is slow, then settle for a still
       if (dt < 400) { slow += dt; n++; }
-      if (n === 24) {
+      if (n === (lines ? 12 : 24)) {
         const avg = slow / n; slow = n = 0;
-        if (avg > 26 && quality > 0.4) quality = Math.max(0.4, quality * 0.72);
-        else if (avg > 70) { still = true; return; }
+        if (lines && avg > 22 && share > 0.5) { share -= 0.2; quality = Math.max(0.6, quality * 0.84); }   // fewer threads and fewer pixels together
+        else if (avg > 26 && quality > (lines ? 0.6 : 0.4)) quality = Math.max(lines ? 0.6 : 0.4, quality * 0.72);
+        else if (avg > 70) { still = true; draw(); return; }
       }
       raf = requestAnimationFrame(loop);
     };

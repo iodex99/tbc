@@ -39,7 +39,7 @@ src/assets, src/static ── copied ──────────────�
 - `build/lib/icons.mjs` — inline SVG icons and the brand mark.
 - `build/check.mjs` — static QA over `dist/`. Fails the build on errors.
 - `build/og.mjs` — renders the 1200×630 social images into `src/assets/img/og/` (needs Chromium; see below).
-- `build/tools/make-icons.py` — regenerates favicon and app icons (Pillow). `build/tools/duotone.py` — the photo grade.
+- `build/tools/make-icons.py` — regenerates favicon and app icons (Pillow). `build/tools/grade.py` — the photo grade.
 
 A page object looks like `{ id, path, title, seoTitle?, description, crumbs, body, og, schemaType?, schema?, scripts?,
 md?, noindex? }`. `layout()` wraps it with head tags, header and footer.
@@ -102,9 +102,9 @@ borrowed; its name, artwork, copy and logo are not.
 
 ### Set pieces (second pass, 23 December 2026)
 
-- **Live backgrounds**, `src/assets/js/gl.js`: `<canvas data-gl="arcade|silk|planet">`, one WebGL fragment shader each,
-  no library. `arcade` (home hero) walks through endless gateways, the arches of the logo, over a wet floor; it follows
-  the pointer and the scroll. `silk` is behind inner page heroes, article headers, the 404 page and the national
+- **Live backgrounds**, `src/assets/js/gl.js`: `<canvas data-gl="threads|silk|planet">`, plain WebGL, no library.
+  `threads` (home hero) is a sheaf of 170 fine light lines (90 on phones), loose and tangled on the left, drawn into
+  one calm beam on the right; sparks run along them, the pointer parts them, scrolling combs them out. `silk` is behind inner page heroes, article headers, the 404 page and the national
   figures; its folds are seeded by the page path. `planet` is under the motto (a noise pattern, not a map). Drawing
   stops off screen, resolution drops on slow machines and then settles to a still, reduced motion gets one still
   frame, and the CSS gradient shows if WebGL is missing.
@@ -158,13 +158,15 @@ as JPEG (quality about 84) and WebP (about 82) into `src/assets/img/people/`, an
 
 ## Stock photographs
 
-47 CC0 photographs from Openverse (StockSnap, rawpixel and Flickr public-domain uploads) give the site its imagery.
+47 photographs from Openverse, CC0 apart from one public-domain US government picture (StockSnap, rawpixel and Flickr public-domain uploads) give the site its imagery.
 They are illustrative only and never presented as the firm, its people, offices or clients.
 
-- Files: `src/assets/img/photos/<key>-{480,960}.{webp,jpg}`, cropped to 3:2, graded as an indigo duotone
-  (`build/tools/duotone.py`), metadata stripped. About 50 kB (WebP) and 100 kB (JPEG) at 960 px.
+- Files: `src/assets/img/photos/<key>-{480,960}.{webp,jpg}`, cropped to 3:2, in natural colour with one gentle
+  grade (`build/tools/grade.py`: casts partly neutralised, loud colours calmed), metadata stripped. About 50 kB (WebP) and 100 kB (JPEG) at 960 px.
 - Registry: `content/photos.json`, keyed by `<key>`: `alt`, `width`, `height`, and the credit (`title`, `creator`,
-  `source`, `url`, `license`). The disclaimer page lists every credit under "Photographs".
+  `source`, `url`, `license`). Optional: `large` (an extra width, used by `home-firm`, which fills the screen), `focus`
+  (CSS `object-position`, for pictures whose subject is off centre) and `calm` (a softer grade, for text on top).
+- Photographs with `data-wipe` (page heroes, covers, client-group panels) arrive in black and white and turn to colour. The disclaimer page lists every credit under "Photographs".
 - Keys follow the content: a service slug, a post slug, a client-group slug, `ind-*` for industries (the `photo`
   field in `content/firm.mjs`), `page-*` for page heroes, `home-firm`.
 - Helper: `photo(key, { sizes, cls, alt, eager, wipe, parallax })` in `build/lib/templates.mjs` returns a
@@ -174,8 +176,10 @@ They are illustrative only and never presented as the firm, its people, offices 
 - Where they appear: page heroes (`pageHero({ image })`, two columns, the service number over the photo), service,
   client-group, industry and article cards, article covers, client-group panels, the home intro, the two-row sector
   reel on the home page, the opening arch on the home page, and beside the pointer on the services list.
-- Adding or swapping one: save a CC0 photo, crop it to 3:2, export the four files with the same grade, and add its
-  entry to `content/photos.json` with alt text and credit.
+- Adding or swapping one: save a CC0 photo as `<key>.img` in a folder outside the repository, add its entry to
+  `content/photos.json` with alt text and credit, then run
+  `python build/tools/grade.py content/photos.json <folder> src/assets/img/photos <key>`. Start from the untouched
+  original, never from a file already in the site.
 
 ## Contact form
 

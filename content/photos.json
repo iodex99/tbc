@@ -1,13 +1,14 @@
 {
  "direct-taxation": {
-  "alt": "A calculator, pencil and sticky note on a desk",
+  "alt": "A calculator on a dark desk, in shallow focus",
   "width": 960,
   "height": 640,
   "title": "Calculator Numbers",
-  "creator": "Martin Vorel",
+  "creator": "Negative Space",
   "source": "StockSnap",
-  "url": "https://stocksnap.io/photo/calculator-numbers-JY874BSKKC",
-  "license": "CC0 1.0"
+  "url": "https://stocksnap.io/photo/calculator-numbers-QXPCJWO3RW",
+  "license": "CC0 1.0",
+  "focus": "84% 50%"
  },
  "gst-indirect-taxes": {
   "alt": "Aisle of a warehouse stacked with boxes",
@@ -160,13 +161,13 @@
   "license": "CC0 1.0"
  },
  "start-up-compliance-checklist-incorporation-to-funding": {
-  "alt": "A whiteboard covered in sticky notes",
+  "alt": "A small team working around a table with laptops and notes",
   "width": 960,
   "height": 640,
-  "title": "Whiteboard Post-Itnotes",
+  "title": "Team Meeting",
   "creator": "Startup Stock Photos",
   "source": "StockSnap",
-  "url": "https://stocksnap.io/photo/whiteboard-post-itnotes-YR89OQFMT1",
+  "url": "https://stocksnap.io/photo/team-meeting-69TMH4ITIE",
   "license": "CC0 1.0"
  },
  "gstr-9-9c-year-end-reconciliation-checklist": {
@@ -230,13 +231,13 @@
   "license": "CC0 1.0"
  },
  "page-services": {
-  "alt": "A tidy desk with a laptop and a plant",
+  "alt": "An empty boardroom with a long table and tall windows",
   "width": 960,
   "height": 640,
-  "title": "minimalist-desk-workspace-laptop-plant-3072x1729",
-  "creator": "WizGeneratorImages",
-  "source": "Flickr",
-  "url": "https://www.flickr.com/photos/204859441@N03/55463487511",
+  "title": "Table Chairs",
+  "creator": "Benjamin Child",
+  "source": "StockSnap",
+  "url": "https://stocksnap.io/photo/table-chairs-7OPWOSQFXS",
   "license": "CC0 1.0"
  },
  "page-insights": {
@@ -260,14 +261,15 @@
   "license": "CC0 1.0"
  },
  "page-tracker": {
-  "alt": "Three hourglasses with coloured sand",
+  "alt": "An alarm clock on a table",
   "width": 960,
   "height": 640,
-  "title": "Time hourglass",
-  "creator": null,
-  "source": "rawpixel",
-  "url": "https://www.rawpixel.com/image/6022795/time-hourglass-free-public-domain-cc0-photo",
-  "license": "CC0 1.0"
+  "title": "Clock Time",
+  "creator": "Negative Space",
+  "source": "StockSnap",
+  "url": "https://stocksnap.io/photo/clock-time-72R81VRMM0",
+  "license": "CC0 1.0",
+  "focus": "100% 50%"
  },
  "page-tools": {
   "alt": "Pens and a calculator on an orange folder",
@@ -297,7 +299,8 @@
   "creator": "Negative Space",
   "source": "StockSnap",
   "url": "https://stocksnap.io/photo/red-telephone-3FVC73VWBH",
-  "license": "CC0 1.0"
+  "license": "CC0 1.0",
+  "focus": "0% 50%"
  },
  "page-faq": {
   "alt": "An open notebook on a desk",
@@ -340,14 +343,14 @@
   "license": "CC0 1.0"
  },
  "ngos-trusts-section-8": {
-  "alt": "Donated supplies laid out on a table",
+  "alt": "Hands holding a seedling with its roots and soil",
   "width": 960,
   "height": 640,
-  "title": "AMISOM Donates Foodstuff to Women Groups in Kismayo - 1",
-  "creator": "AMISOM Public Information",
+  "title": "20120515-OC-LSC-0764",
+  "creator": "USDAgov",
   "source": "Flickr",
-  "url": "https://www.flickr.com/photos/61765479@N08/51288632101",
-  "license": "CC0 1.0"
+  "url": "https://www.flickr.com/photos/41284017@N08/7258241366",
+  "license": "Public domain"
  },
  "families-hnis": {
   "alt": "A living room with armchairs and a plant",
@@ -400,13 +403,13 @@
   "license": "CC0 1.0"
  },
  "ind-retail": {
-  "alt": "Clothes on display in a boutique",
+  "alt": "Clothes on rails in a shop",
   "width": 960,
   "height": 640,
-  "title": "Boutique",
-  "creator": "sarahstierch",
-  "source": "Flickr",
-  "url": "https://www.flickr.com/photos/7633518@N08/55281949179",
+  "title": "Free public domain CC0 photo",
+  "creator": null,
+  "source": "rawpixel",
+  "url": "https://www.rawpixel.com/image/5943001/free-public-domain-cc0-photo",
   "license": "CC0 1.0"
  },
  "ind-hospitality": {
@@ -460,13 +463,15 @@
   "license": "CC0 1.0"
  },
  "home-firm": {
-  "alt": "A glass tower rising into fog",
+  "alt": "A tower seen from below through green leaves",
   "width": 960,
   "height": 640,
-  "title": "Tall Skyscraper",
-  "creator": "Burst",
+  "large": 1600,
+  "title": "Modern Building",
+  "creator": "The Building Envelope",
   "source": "StockSnap",
-  "url": "https://stocksnap.io/photo/tall-skyscraper-4Q1B85IO2H",
-  "license": "CC0 1.0"
+  "url": "https://stocksnap.io/photo/modern-building-9HV31ATTJD",
+  "license": "CC0 1.0",
+  "calm": true
  }
 }

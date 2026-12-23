@@ -84,10 +84,22 @@ with security and content-type headers set in `vercel.json`. Deploys run only wh
 the GitHub repository is not connected, so a push does not publish. The earlier GitHub Pages workflow was removed:
 two hosts serving the same pages would compete in search.
 
+## Home hero: threads into one beam
+
+The owner liked the second pass except the hero, an arcade of gateways (23 December 2026). It was replaced by loose
+threads of light that gather into a single line: what the firm does with a client's papers, without a literal picture.
+The arcade scene was deleted, not kept as an option.
+
+## Photographs in natural colour
+
+The owner found the indigo duotone ugly (23 December 2026). Photographs now keep their real colours with one gentle
+grade, and the indigo stays in the backgrounds and type. Do not tint photographs again. Seven weak pictures were
+replaced at the same time.
+
 ## Stock photographs: CC0, illustrative, no people posed as the firm
 
-The owner asked for free stock images "wherever possible" (16 December 2026). Only CC0 photographs are used, so there
-is no licence condition to track; they are credited on the disclaimer page anyway. Pictures were chosen to show
+The owner asked for free stock images "wherever possible" (16 December 2026). Only CC0 or public-domain photographs are
+used (one is a US Department of Agriculture picture), so there is no licence condition to track; they are credited on the disclaimer page anyway. Pictures were chosen to show
 objects, places and work (ledgers, warehouses, offices, tools) rather than posed staff or handshakes, because a
 stock face next to the firm's name would imply a person who does not work there. Public figures and politicians were
 excluded. The images carry no `ImageObject` schema and are not used as social images: they illustrate, they are not
@@ -102,8 +114,8 @@ Open Font License allows self-hosting in a public repository; Clash Display, a c
 
 ## Hand-written shaders instead of a 3D library
 
-The owner found the first version of the redesign too plain. The 3D scenes are three small fragment shaders in
-`gl.js` (about 11 kB, no dependency); a 3D library would add several hundred kB for the same picture. The arch is the
+The owner found the first version of the redesign too plain. The live scenes are three small hand-written
+WebGL scenes in `gl.js` (about 11 kB, no dependency); a 3D library would add several hundred kB for the same picture. The arch is the
 one shape everything repeats, because it is the logo. Illustrations show process or real statutory figures, never
 invented firm data.
 

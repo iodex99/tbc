@@ -2,6 +2,29 @@
 
 Newest first. One entry per working session: what changed, and the test results at the end of it.
 
+## 2026-12-23 — New home hero, photographs in natural colour
+
+**Changed**
+
+- Home hero: the arcade of gateways is gone. In its place, loose threads of light gather into one straight beam; they
+  part around the pointer and comb out as the page scrolls (`threads` in `src/assets/js/gl.js`).
+- Photographs: the indigo duotone is gone. All 47 were regraded in natural colour from the originals
+  (`build/tools/grade.py` replaces `duotone.py`). Seven were replaced: direct taxation, NGOs and trusts, retail, the
+  start-up checklist, the regulatory tracker, the services page and the full-screen building on the home page.
+- Page-hero, cover and client-group photographs arrive in black and white and turn to colour. With reduced motion, no
+  JavaScript, or a script that fails to load they are in colour from the start or within a few seconds.
+- The full-screen building photograph has a 1600 px version and darkens only while the words are over it.
+- `content/photos.json` accepts `large`, `focus` and `calm`; credits mention the one public-domain picture.
+
+**Test results**
+
+- `npm test`: 39 pages, 0 errors, 0 warnings.
+- `tests/sweep.mjs` locally: 39 pages at 1440 px and 390 px, no problems.
+- `tests/interact.mjs` locally: 56 passed, 0 failed. Earlier runs failed on timing while the machine was out of memory.
+- Drawing the hero takes about 3 ms a frame on integrated graphics (the arcade took about 4). The first version, with
+  the browser's antialiasing, took 12, so the threads are ribbons that soften their own edges. Frames per second were
+  not measured reliably: the machine was too busy. Not measured on a phone.
+
 ## 2026-12-23 — Second design pass: live 3D, illustrations, bigger scroll moments
 
 **Changed**

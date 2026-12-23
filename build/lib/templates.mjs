@@ -27,15 +27,15 @@ export const RESOURCES = [
 ];
 
 /* ---------- photographs ----------
-   Stock photographs (CC0) live in src/assets/img/photos/<key>-{480,960}.{webp,jpg}; content/photos.json holds
+   Stock photographs (CC0 or public domain) live in src/assets/img/photos/<key>-{480,960}.{webp,jpg}; content/photos.json holds
    alt text and credits. photo() returns a <span> so it is valid inside a card link. */
 export const PHOTOS = JSON.parse(readFileSync(new URL('../../content/photos.json', import.meta.url), 'utf8'));
 export function photo(key, { sizes = '(max-width: 680px) 100vw, (max-width: 1100px) 50vw, 33vw', cls = '', alt, eager = false, wipe = false, parallax = false } = {}) {
   const p = PHOTOS[key];
   if (!p) return '';
   const b = `/assets/img/photos/${key}`;
-  const set = (ext) => `${b}-480.${ext} 480w, ${b}-960.${ext} 960w`;
-  return `<span class="ph${cls ? ' ' + cls : ''}"${wipe ? ' data-wipe' : ''}${parallax ? ' data-parallax' : ''}${alt === '' ? ' aria-hidden="true"' : ''}><picture><source type="image/webp" srcset="${set('webp')}" sizes="${sizes}"><img src="${b}-960.jpg" srcset="${set('jpg')}" sizes="${sizes}" alt="${esc(alt === undefined ? p.alt : alt)}" width="${p.width}" height="${p.height}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async"></picture></span>`;
+  const set = (ext) => `${b}-480.${ext} 480w, ${b}-960.${ext} 960w${p.large ? `, ${b}-${p.large}.${ext} ${p.large}w` : ''}`;
+  return `<span class="ph${cls ? ' ' + cls : ''}"${wipe ? ' data-wipe' : ''}${parallax ? ' data-parallax' : ''}${alt === '' ? ' aria-hidden="true"' : ''}><picture><source type="image/webp" srcset="${set('webp')}" sizes="${sizes}"><img src="${b}-960.jpg" srcset="${set('jpg')}" sizes="${sizes}" alt="${esc(alt === undefined ? p.alt : alt)}" width="${p.width}" height="${p.height}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'}${p.focus ? ` style="object-position:${p.focus}"` : ''} decoding="async"></picture></span>`;
 }
 
 const fmtDate = (iso) => new Date(iso + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
