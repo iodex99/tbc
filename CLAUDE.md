@@ -20,7 +20,8 @@ vercel deploy --prod            # deploy to https://tbc-henna.vercel.app (builds
 
 Deploy only when the owner asks. Commit and push first, so the live site always matches `main`.
 
-Browser tests (need playwright-core and a Chromium; see `tests/README.md`): `tests/sweep.mjs`, `tests/interact.mjs`.
+Browser tests (need playwright-core and a Chromium; see `tests/README.md`): `tests/sweep.mjs`, `tests/interact.mjs`,
+`tests/overlap.mjs`.
 
 ## Rules for every change
 

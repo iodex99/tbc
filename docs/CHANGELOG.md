@@ -2,6 +2,30 @@
 
 Newest first. One entry per working session: what changed, and the test results at the end of it.
 
+## 2026-12-23 — Overlapping heading fixed, pictures no longer served from an old cache
+
+**Fixed**
+
+- Section headings with a link on the right (`.split-head`): on the service pages the "Next: …" link was printed over
+  the heading at some window widths. The link now has its own column and wraps instead.
+- Photographs still looked blue to anyone who had visited before: the natural-colour files had replaced the tinted ones
+  under the same names, and browsers keep `/assets/` for a week. Every picture address now carries a fingerprint of the
+  file (`?v=…`, added in `build/build.mjs`), so a replaced picture always loads fresh.
+- The placeholder behind a loading photograph is a neutral grey; it was bluish.
+
+**Added**
+
+- `tests/overlap.mjs`: finds text printed over other text on every page at 14 window widths.
+- `build/check.mjs` fails if a picture address has no fingerprint.
+
+**Test results**
+
+- `npm test`: 39 pages, 0 errors, 0 warnings.
+- `tests/overlap.mjs` locally: 39 pages at 14 widths, no overlapping text.
+- `tests/sweep.mjs` locally: 39 pages at 1440 px and 390 px, no problems.
+- `tests/interact.mjs` locally: 56 passed, 0 failed.
+- Not deployed yet.
+
 ## 2026-12-23 — New logo
 
 **Changed**

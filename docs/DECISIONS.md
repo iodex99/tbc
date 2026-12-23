@@ -103,6 +103,9 @@ The owner found the indigo duotone ugly (23 December 2026). Photographs now keep
 grade, and the indigo stays in the backgrounds and type. Do not tint photographs again. Seven weak pictures were
 replaced at the same time.
 
+Returning visitors kept seeing the tinted files, because browsers cache `/assets/` for a week and the names had not
+changed. Picture addresses therefore carry a content fingerprint, like the CSS and scripts. The one-week cache stays.
+
 ## Stock photographs: CC0, illustrative, no people posed as the firm
 
 The owner asked for free stock images "wherever possible" (16 December 2026). Only CC0 or public-domain photographs are

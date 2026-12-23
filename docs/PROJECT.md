@@ -171,6 +171,8 @@ They are illustrative only and never presented as the firm, its people, offices 
 - Registry: `content/photos.json`, keyed by `<key>`: `alt`, `width`, `height`, and the credit (`title`, `creator`,
   `source`, `url`, `license`). Optional: `large` (an extra width, used by `home-firm`, which fills the screen), `focus`
   (CSS `object-position`, for pictures whose subject is off centre) and `calm` (a softer grade, for text on top).
+- The build adds a content fingerprint (`?v=…`) to every picture address, so a picture replaced under the same name is
+  never shown from an old browser cache. Write plain `/assets/img/…` paths in templates.
 - Photographs with `data-wipe` (page heroes, covers, client-group panels) arrive in black and white and turn to colour. The disclaimer page lists every credit under "Photographs".
 - Keys follow the content: a service slug, a post slug, a client-group slug, `ind-*` for industries (the `photo`
   field in `content/firm.mjs`), `page-*` for page heroes, `home-firm`.
@@ -198,9 +200,10 @@ those is configured.
   0 errors, 0 warnings.
 - `tests/sweep.mjs` — loads every page at desktop and mobile size, several at a time; reports console errors, failed requests,
   horizontal overflow and reveal elements that never appear.
+- `tests/overlap.mjs` — text printed over other text, on every page at 14 window widths (340 to 2560 px).
 - `tests/interact.mjs` — 56 checks: menus, search, both calculators, calendar and article filters, table of contents,
   glossary, FAQ, contact form validation, mobile menu, reduced motion, no-JavaScript.
-- Both were run at the site root and under `/tbc/`; see `docs/CHANGELOG.md` for the last results.
+- `sweep.mjs` and `interact.mjs` were run at the site root and under `/tbc/`; see `docs/CHANGELOG.md` for the last results.
 
 ## Regenerating images
 

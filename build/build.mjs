@@ -36,6 +36,16 @@ if (existsSync(join(SRC, 'static'))) cpSync(join(SRC, 'static'), DIST, { recursi
 const assets = { css: hash(join(SRC, 'assets/css/main.css')), js: hash(join(SRC, 'assets/js/main.js')) };
 for (const f of readdirSync(join(SRC, 'assets/js'))) assets[f.replace(/\.js$/, '')] = hash(join(SRC, 'assets/js', f));
 
+/* ---------- pictures: a fingerprint of the file in its address ----------
+   Browsers keep files under /assets/ for a week (vercel.json). Without this, a picture replaced under the same name
+   goes on showing the old version to anyone who has visited before. Absolute addresses (social images) stay plain. */
+const stamps = new Map();
+const stamp = (path) => {
+  if (!stamps.has(path)) stamps.set(path, existsSync(join(SRC, path)) ? `${path}?v=${hash(join(SRC, path))}` : path);
+  return stamps.get(path);
+};
+const stampImages = (html) => html.replace(/(?<=["\s])\/assets\/img\/[\w./-]+\.(?:webp|jpe?g|png|svg|avif)(?=["\s])/g, stamp);
+
 /* ---------- link rewriting: root-absolute -> relative, so any base path works ---------- */
 function relativize(html, page) {
   const depth = page.path.split('/').filter(Boolean).length - (page.file ? 1 : 0);
@@ -54,7 +64,7 @@ const warnings = [];
 const mdDocs = [];
 for (const page of pages) {
   if (page.og && !existsSync(join(ogDir, `${page.og}.jpg`))) { warnings.push(`missing OG image "${page.og}.jpg" for ${page.path} (run: node build/og.mjs)`); page.og = 'default'; }
-  const html = relativize(layout({ cfg, page, body: page.body, assets }), page);
+  const html = relativize(stampImages(layout({ cfg, page, body: page.body, assets })), page);
   write(page.file || join(page.path, 'index.html'), html);
 
   if (page.is404) continue;
@@ -222,9 +232,9 @@ write('site.webmanifest', JSON.stringify({
   name: `${cfg.name} — ${cfg.descriptor}`, short_name: cfg.shortName, description: cfg.tagline, start_url: './', scope: './', display: 'standalone',
   background_color: '#05060f', theme_color: '#05060f', lang: cfg.language,
   icons: [
-    { src: 'assets/img/icon-192.png', sizes: '192x192', type: 'image/png' },
-    { src: 'assets/img/icon-512.png', sizes: '512x512', type: 'image/png' },
-    { src: 'assets/img/icon-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' }
+    { src: stamp('assets/img/icon-192.png'), sizes: '192x192', type: 'image/png' },
+    { src: stamp('assets/img/icon-512.png'), sizes: '512x512', type: 'image/png' },
+    { src: stamp('assets/img/icon-maskable-512.png'), sizes: '512x512', type: 'image/png', purpose: 'maskable' }
   ]
 }, null, 2));
 write('compliance-calendar.ics', calendarIcs(cfg));

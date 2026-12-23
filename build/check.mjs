@@ -97,13 +97,15 @@ for (const f of htmlFiles) {
     if (!existsSync(target)) { err(name, `broken link: ${raw}`); continue; }
     if (hash && target.endsWith('.html') && !idsOf.get(target)?.has(decodeURIComponent(hash))) err(name, `broken anchor: ${raw}`);
   }
+  // ---- every picture address carries its fingerprint, so a replaced picture is never served from an old cache ----
+  for (const m of html.matchAll(/["\s]((?:\.{0,2}\/)*assets\/img\/[\w./-]+\.(?:webp|jpe?g|png|svg|avif))(?=["\s])/g)) err(name, `picture address without ?v= fingerprint: ${m[1]}`);
   // ---- responsive image candidates ----
   if (!is404) for (const m of html.matchAll(/\ssrcset="([^"]*)"/g)) {
     for (const cand of m[1].split(',')) {
       const url = cand.trim().split(/\s+/)[0];
       if (!url || /^(https?:|data:)/.test(url)) continue;
       links++;
-      if (!existsSync(resolve(dirname(f), url))) err(name, `srcset file not found: ${url}`);
+      if (!existsSync(resolve(dirname(f), url.split('?')[0]))) err(name, `srcset file not found: ${url}`);
     }
   }
 }
