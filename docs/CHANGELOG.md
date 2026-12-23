@@ -15,7 +15,8 @@ Newest first. One entry per working session: what changed, and the test results 
 - `npm test`: 39 pages, 0 errors, 0 warnings.
 - `tests/sweep.mjs` locally: 39 pages at both sizes, no problems. `tests/interact.mjs`: 56 passed, 0 failed.
 - `tests/overlap.mjs` locally: 39 pages at 14 widths, nothing found.
-- Not deployed yet.
+- Deployed to https://tbc-henna.vercel.app; live: `tests/sweep.mjs` 39 pages at both sizes, no problems (run one size
+  at a time; both at once timed out on the laptop), and `tests/overlap.mjs` at 390, 1440 and 1508 px, nothing found.
 
 ## 2026-12-23 — Overlapping heading fixed, pictures no longer served from an old cache
 
