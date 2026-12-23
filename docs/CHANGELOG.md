@@ -24,6 +24,7 @@ Newest first. One entry per working session: what changed, and the test results 
 - Drawing the hero takes about 3 ms a frame on integrated graphics (the arcade took about 4). The first version, with
   the browser's antialiasing, took 12, so the threads are ribbons that soften their own edges. Frames per second were
   not measured reliably: the machine was too busy. Not measured on a phone.
+- Deployed to https://tbc-henna.vercel.app; `tests/sweep.mjs` against the live site: 39 pages at both sizes, no problems.
 
 ## 2026-12-23 — Second design pass: live 3D, illustrations, bigger scroll moments
 
