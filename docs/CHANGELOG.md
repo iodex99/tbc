@@ -24,7 +24,8 @@ Newest first. One entry per working session: what changed, and the test results 
 - `tests/overlap.mjs` locally: 39 pages at 14 widths, no overlapping text.
 - `tests/sweep.mjs` locally: 39 pages at 1440 px and 390 px, no problems.
 - `tests/interact.mjs` locally: 56 passed, 0 failed.
-- Not deployed yet.
+- Deployed to https://tbc-henna.vercel.app; live: `tests/sweep.mjs` 39 pages at both sizes, no problems, and
+  `tests/overlap.mjs` at 390, 1440 and 1508 px, no overlapping text.
 
 ## 2026-12-23 — New logo
 
@@ -41,7 +42,7 @@ Newest first. One entry per working session: what changed, and the test results 
 - `npm test`: 39 pages, 0 errors, 0 warnings.
 - `tests/sweep.mjs` locally: 39 pages at 1440 px and 390 px, no problems.
 - `tests/interact.mjs` locally: 56 passed, 0 failed.
-- Not deployed yet.
+- Deployed together with the entry above.
 
 ## 2026-12-23 — New home hero, photographs in natural colour
 
