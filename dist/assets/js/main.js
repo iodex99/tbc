@@ -136,7 +136,7 @@
   if (gate && !reduced) gate.classList.add('is-live');
   const ribbons = reduced ? [] : $$('[data-ribbon]').map((el) => ({ el, track: el.firstElementChild }));
 
-  // photographs: inner parallax, and two rows of sector photos that drift in opposite directions
+  // pictures: inner parallax, and two rows of sector pictures that drift in opposite directions
   const parallax = reduced ? [] : $$('[data-parallax]');
   const reels = reduced ? [] : $$('[data-reel]').map((el) => { el.classList.add('is-driven'); return { el, rows: $$('[data-reel-track]', el) }; });
 
@@ -245,7 +245,7 @@
     }, { passive: true });
 
     if (!reduced) {
-      // a photograph follows the pointer over the list of services
+      // a picture follows the pointer over the list of services
       const rows = $$('[data-peek]');
       if (rows.length) {
         const peek = document.createElement('div'); peek.className = 'peek'; peek.setAttribute('aria-hidden', 'true');

@@ -58,7 +58,7 @@ the two verification fields above.
 
 ## 4. Nice to have
 
-- Office photographs. The site uses CC0 stock photographs (see `docs/PROJECT.md`, "Stock photographs"). Photos of
+- Office photographs. The site uses 3D illustrations (see `docs/PROJECT.md`, "Pictures"). Photos of
   the firm's own office or team, if the owner supplies them, would replace the page-hero images on the about,
   careers and contact pages (they are only illustrative now).
 - A Google Business Profile once the address is public, with the same name, address and phone as the site.

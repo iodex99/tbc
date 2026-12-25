@@ -1,5 +1,5 @@
 // Page renderers: calendar, tracker, insights, tools, FAQ, glossary, careers, contact, legal, sitemap, 404.
-import { esc, icon, eyebrow, btn, linkArrow, sectionHead, pageHero, postCard, postRow, smear, faqList, ctaBand, faqSchema, fmtDate, RESOURCES, photo, PHOTOS } from './lib/templates.mjs';
+import { esc, icon, eyebrow, btn, linkArrow, sectionHead, pageHero, postCard, postRow, smear, faqList, ctaBand, faqSchema, fmtDate, RESOURCES, scene, SCENES } from './lib/templates.mjs';
 import { services, countWord } from '../content/services.mjs';
 import * as F from '../content/firm.mjs';
 import * as CAL from '../content/calendar.mjs';
@@ -195,7 +195,6 @@ ${pageHero({ eyebrow: 'Insights', title: 'Plain-language guides to what <em>chan
       ${posts.map(postRow).join('')}
     </div>
     <p class="empty" data-posts-empty hidden>No articles match. Try a different word, or <button type="button" class="linklike" data-posts-reset>clear the filter</button>.</p>
-    <p class="fine feed-note">${icon('rss')}<span>Subscribe by <a href="/feed.xml">RSS</a> or <a href="/feed.json">JSON Feed</a>.</span></p>
   </div>
 </section>
 
@@ -224,7 +223,7 @@ export function postPage(p, { cfg, posts }) {
     </div>
   </header>
   <div class="post__body">
-  ${PHOTOS[p.slug] ? `<!--md:skip--><div class="wrap narrow-wide"><figure class="post__cover">${photo(p.slug, { sizes: '(max-width: 1180px) 100vw, 1100px', eager: true, wipe: true, parallax: true })}</figure></div><!--/md:skip-->` : ''}
+  ${SCENES[p.slug] ? `<!--md:skip--><div class="wrap narrow-wide"><figure class="post__cover">${scene(p.slug, { sizes: '(max-width: 1180px) 100vw, 1100px', eager: true, wipe: true, parallax: true })}</figure></div><!--/md:skip-->` : ''}
   <div class="wrap narrow-wide post__grid">
     <!--md:skip-->
     <aside class="toc" aria-label="On this page">
@@ -629,12 +628,9 @@ export function disclaimer() {
 <h2>Third-party names and links</h2>
 <p>Product and platform names mentioned on the website are trademarks of their respective owners and are referred to for identification only. Links to other websites are provided for convenience; the firm is not responsible for their content.</p>
 <h2>Copyright</h2>
-<p>The content of this website belongs to The Bassein Consultancy, except the photographs listed below. It may be quoted with attribution and a link to the source page.</p>
-<h2 id="photo-credits">Photographs</h2>
-<p>Photographs on this website are stock images in the public domain or released under the Creative Commons CC0 1.0 public-domain dedication. They are illustrative only: they do not show the firm, its people, its offices or its clients. Credit is given below although neither requires it.</p>
-<ul class="credits">
-${Object.values(Object.fromEntries(Object.values(PHOTOS).map((c) => [c.url, c]))).map((c) => `  <li><a href="${esc(c.url)}" rel="nofollow">${esc(c.title)}</a>${c.creator ? `, ${esc(c.creator)}` : ''} (${esc(c.source)}, ${esc(c.license)})</li>`).join('\n')}
-</ul>`);
+<p>The content of this website belongs to The Bassein Consultancy. It may be quoted with attribution and a link to the source page.</p>
+<h2>Pictures</h2>
+<p>The pictures on this website are computer-generated illustrations made for it. They are illustrative only: they do not show the firm, its people, its offices or its clients.</p>`);
 }
 
 /* ---------- sitemap (HTML) ---------- */
@@ -648,7 +644,7 @@ ${pageHero({ eyebrow: 'Sitemap', title: 'Everything on this <em>site</em>', crum
     ${col('Services', [['All services', '/services/'], ...services.map((s) => [s.title, `/services/${s.slug}/`])])}
     ${col('Resources', [['Compliance calendar', '/compliance-calendar/'], ['Regulatory tracker', '/regulatory-tracker/'], ['Tools', '/tools/'], ['GST calculator', '/tools/gst-calculator/'], ['Advance-tax calculator', '/tools/advance-tax-calculator/'], ['Glossary', '/glossary/'], ['FAQs', '/faq/']])}
     ${col('Insights', [['All insights', '/insights/'], ...posts.map((p) => [p.title, p.path])])}
-    ${col('Legal and machine-readable', [['Privacy notice', '/privacy/'], ['Disclaimer', '/disclaimer/'], ['XML sitemap', '/sitemap.xml'], ['RSS feed', '/feed.xml'], ['JSON feed', '/feed.json'], ['llms.txt', '/llms.txt'], ['llms-full.txt', '/llms-full.txt'], ['Calendar (.ics)', '/compliance-calendar.ics']])}
+    ${col('Legal', [['Privacy notice', '/privacy/'], ['Disclaimer', '/disclaimer/']])}
   </div>
 </section>`;
   return { id: 'sitemap', path: '/sitemap/', title: 'Sitemap', description: 'A list of every page on the website of The Bassein Consultancy, Chartered Accountants: services, insights, tools, calendar and firm information.', crumbs: [{ label: 'Sitemap' }], body, og: 'default' };

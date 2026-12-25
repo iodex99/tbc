@@ -2,7 +2,7 @@
 title: "The Bassein Consultancy | Chartered Accountants: Tax & GST"
 description: "A partner-led firm of Chartered Accountants: income tax, GST, corporate compliance, accounting, Virtual CFO, FEMA and advisory."
 url: https://tbc-henna.vercel.app/
-updated: 2026-12-23
+updated: 2026-12-25
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 

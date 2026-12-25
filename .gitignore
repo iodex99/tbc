@@ -6,3 +6,4 @@ Thumbs.db
 .vercel/
 test-results/
 reference/
+__pycache__/

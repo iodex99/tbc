@@ -2,7 +2,7 @@
 title: "Tax, GST, ROC & Advisory Services"
 description: "Seven practice areas: direct tax, GST, corporate and ROC compliance, accounting and Virtual CFO, advisory, FEMA and NRI services, and risk and governance."
 url: https://tbc-henna.vercel.app/services/
-updated: 2026-12-23
+updated: 2026-12-25
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 

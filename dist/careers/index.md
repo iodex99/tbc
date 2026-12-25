@@ -2,7 +2,7 @@
 title: "Careers & Articleship"
 description: "Careers at The Bassein Consultancy for Chartered Accountants, article assistants, semi-qualified professionals and accounts and payroll staff."
 url: https://tbc-henna.vercel.app/careers/
-updated: 2026-12-23
+updated: 2026-12-25
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 

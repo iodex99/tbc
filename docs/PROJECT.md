@@ -108,11 +108,11 @@ borrowed; its name, artwork, copy and logo are not.
   figures; its folds are seeded by the page path. `planet` is under the motto (a noise pattern, not a map). Drawing
   stops off screen, resolution drops on slow machines and then settles to a still, reduced motion gets one still
   frame, and the CSS gradient shows if WebGL is missing.
-- **Opening arch** (`.gate`, home): a photograph in an arch grows to the full screen while pinned; `--g` runs 0 to 1.
+- **Opening arch** (`.gate`, home): a picture in an arch grows to the full screen while pinned; `--g` runs 0 to 1.
 - **Service illustrations**, `build/lib/art.mjs`: one animated inline SVG per practice area, used by `serviceBento()`.
   The Direct Taxation one shows the real advance-tax instalments (15, 45, 75, 100 per cent).
 - `ribbon()` (service names sliding with the scroll), `.mosaic` (principles, commitments), `stepArches()` (one more arch
-  at every process step), `.arcs` (light rippling from the arched hero photograph), `.peek` (photograph following the
+  at every process step), `.arcs` (light rippling from the arched hero picture), `.peek` (picture following the
   pointer on the services list), cards that tilt and catch the pointer light (`.spot`).
 
 ### Logo
@@ -135,7 +135,7 @@ All vanilla JS. Everything respects `prefers-reduced-motion`, and the page is fu
 - Word-by-word headline reveals (`data-split`), scroll reveals with stagger (`data-reveal`, `data-stagger`),
   count-up numbers (`data-count`), scroll-scrubbed paragraph (`data-scrub`).
 - Home "six-step" section pins and scrolls horizontally on desktop (`data-pin`); stacks on mobile.
-- Photographs: clip-path wipe as they enter (`data-wipe`, revealed by the same observer as `data-reveal`), a slow
+- Pictures: clip-path wipe as they enter (`data-wipe`, revealed by the same observer as `data-reveal`), a slow
   inner parallax (`data-parallax`, sets `--py`), zoom on card hover, and on the home page two rows of sector photos
   that drift in opposite directions with the scroll (`data-reel`). Without JavaScript or with reduced motion the
   photos are static and the reel scrolls sideways by hand.
@@ -161,32 +161,34 @@ portrait files from `dist/`. Set it to `true` and rebuild to bring everything ba
 as JPEG (quality about 84) and WebP (about 82) into `src/assets/img/people/`, and set `photo`. The original stays in
 `reference/`, outside git. The photo also goes into the `Person` and organisation `employee` schema as `image`.
 
-## Stock photographs
+## Pictures
 
-47 photographs from Openverse, CC0 apart from one public-domain US government picture (StockSnap, rawpixel and Flickr public-domain uploads) give the site its imagery.
-They are illustrative only and never presented as the firm, its people, offices or clients.
+47 small 3D still lifes made for this site, all drawn from code. One look: porcelain, chrome, clear glass and indigo
+lacquer on a seamless backdrop, with one small coral accent in each. Each service, article, page, client group and
+sector has its own object (interlocking rings for transactions, an hourglass for the 45-day rule, a glass padlock for data
+protection). They show objects only: no people, no figures, no names.
 
-- Files: `src/assets/img/photos/<key>-{480,960}.{webp,jpg}`, cropped to 3:2, in natural colour with one gentle
-  grade (`build/tools/grade.py`: casts partly neutralised, loud colours calmed), metadata stripped. About 50 kB (WebP) and 100 kB (JPEG) at 960 px.
-- Registry: `content/photos.json`, keyed by `<key>`: `alt`, `width`, `height`, and the credit (`title`, `creator`,
-  `source`, `url`, `license`). Optional: `large` (an extra width, used by `home-firm`, which fills the screen), `focus`
-  (CSS `object-position`, for pictures whose subject is off centre) and `calm` (a softer grade, for text on top).
+- Files: `src/assets/img/scenes/<key>-{480,960}.{webp,jpg}`, 3:2; `home-firm` also at 1600 px, because it fills the screen.
+- Registry: `content/scenes.json`, written by the render script: `alt`, `width`, `height`, optional `large`.
+- Making them: `build/tools/scenes.py` holds one short function per picture; `build/tools/studio.py` holds the materials,
+  shapes, six light set-ups (`night`, `indigo`, `lavender`, `pearl`, `dusk`, `ember`) and the camera. It needs
+  Blender's Python module: `python -m venv <folder>`, then `<folder>/Scripts/python -m pip install bpy pillow`, then
+  `<folder>/Scripts/python build/tools/scenes.py <key>`. Add `--draft --out <folder>` for quick small previews. The full
+  set takes about 40 minutes on a laptop that is plugged in, much longer on battery.
+- The subject is scaled to the middle of the frame on purpose: the site crops the same picture from 2:1 (article
+  covers) to nearly square inside an arch (page heroes).
 - The build adds a content fingerprint (`?v=…`) to every picture address, so a picture replaced under the same name is
   never shown from an old browser cache. Write plain `/assets/img/…` paths in templates.
-- Photographs with `data-wipe` (page heroes, covers, client-group panels) arrive in black and white and turn to colour. The disclaimer page lists every credit under "Photographs".
-- Keys follow the content: a service slug, a post slug, a client-group slug, `ind-*` for industries (the `photo`
+- Pictures with `data-wipe` (page heroes, covers, client-group panels) arrive in black and white and turn to colour.
+- Keys follow the content: a service slug, a post slug, a client-group slug, `ind-*` for industries (the `scene`
   field in `content/firm.mjs`), `page-*` for page heroes, `home-firm`.
-- Helper: `photo(key, { sizes, cls, alt, eager, wipe, parallax })` in `build/lib/templates.mjs` returns a
+- Helper: `scene(key, { sizes, cls, alt, eager, wipe, parallax })` in `build/lib/templates.mjs` returns a
   `<span class="ph">` with a WebP/JPEG `<picture>`, so it can sit inside a card link. An unknown key renders nothing.
   Card and hero images pass `alt: ''` (decorative, the text beside them says the same); article covers keep the
   descriptive alt from the registry.
-- Where they appear: page heroes (`pageHero({ image })`, two columns, the service number over the photo), service,
-  client-group, industry and article cards, article covers, client-group panels, the home intro, the two-row sector
-  reel on the home page, the opening arch on the home page, and beside the pointer on the services list.
-- Adding or swapping one: save a CC0 photo as `<key>.img` in a folder outside the repository, add its entry to
-  `content/photos.json` with alt text and credit, then run
-  `python build/tools/grade.py content/photos.json <folder> src/assets/img/photos <key>`. Start from the untouched
-  original, never from a file already in the site.
+- Where they appear: page heroes (`pageHero({ image })`, two columns, the service number over the picture), service,
+  client-group, industry and article cards, article covers, client-group panels, the two-row sector reel and the
+  opening arch on the home page, and beside the pointer on the services list.
 
 ## Contact form
 
@@ -212,4 +214,5 @@ those is configured.
 PLAYWRIGHT_CORE=<path to node_modules/playwright-core> CHROME_PATH=<path to chrome> node build/og.mjs [--only name] [--force]
 # favicons and app icons (needs Pillow)
 python build/tools/make-logo.py
+# the 3D pictures: see "Pictures" above
 ```

@@ -2,7 +2,7 @@
 title: "Our Approach & Engagement Models"
 description: "How The Bassein Consultancy works: a six-step engagement rhythm, four engagement models, a digital-first working model and six commitments to every client."
 url: https://tbc-henna.vercel.app/approach/
-updated: 2026-12-23
+updated: 2026-12-25
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 

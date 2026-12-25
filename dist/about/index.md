@@ -2,7 +2,7 @@
 title: "About the Firm"
 description: "The Bassein Consultancy is a partner-led firm of Chartered Accountants governed by the ICAI Code of Ethics. Our vision, mission, principles and commitments."
 url: https://tbc-henna.vercel.app/about/
-updated: 2026-12-23
+updated: 2026-12-25
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 

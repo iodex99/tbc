@@ -2,7 +2,7 @@
 title: "Who We Serve: Start-ups, NRIs & NGOs"
 description: "Focused chartered accountancy support for start-ups and founders, NRIs and global Indians, NGOs, trusts and Section 8 companies, and families and HNIs."
 url: https://tbc-henna.vercel.app/who-we-serve/
-updated: 2026-12-23
+updated: 2026-12-25
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 

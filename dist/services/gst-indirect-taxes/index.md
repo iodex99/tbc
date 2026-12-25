@@ -2,7 +2,7 @@
 title: "GST & Indirect Taxes Services"
 description: "GST registration, GSTR-1 and GSTR-3B returns, GSTR-9/9C, ITC reconciliation with GSTR-2B, e-invoicing, refunds, notices and appeals after GST 2.0."
 url: https://tbc-henna.vercel.app/services/gst-indirect-taxes/
-updated: 2026-12-23
+updated: 2026-12-25
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 

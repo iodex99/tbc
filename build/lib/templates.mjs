@@ -26,16 +26,16 @@ export const RESOURCES = [
   { label: 'FAQs', href: '/faq/', text: 'How we work, answered', icon: 'chat' }
 ];
 
-/* ---------- photographs ----------
-   Stock photographs (CC0 or public domain) live in src/assets/img/photos/<key>-{480,960}.{webp,jpg}; content/photos.json holds
-   alt text and credits. photo() returns a <span> so it is valid inside a card link. */
-export const PHOTOS = JSON.parse(readFileSync(new URL('../../content/photos.json', import.meta.url), 'utf8'));
-export function photo(key, { sizes = '(max-width: 680px) 100vw, (max-width: 1100px) 50vw, 33vw', cls = '', alt, eager = false, wipe = false, parallax = false } = {}) {
-  const p = PHOTOS[key];
+/* ---------- pictures ----------
+   3D still lifes made for this site (build/tools/scenes.py) live in src/assets/img/scenes/<key>-{480,960}.{webp,jpg};
+   content/scenes.json holds their alt text and sizes. scene() returns a <span> so it is valid inside a card link. */
+export const SCENES = JSON.parse(readFileSync(new URL('../../content/scenes.json', import.meta.url), 'utf8'));
+export function scene(key, { sizes = '(max-width: 680px) 100vw, (max-width: 1100px) 50vw, 33vw', cls = '', alt, eager = false, wipe = false, parallax = false } = {}) {
+  const p = SCENES[key];
   if (!p) return '';
-  const b = `/assets/img/photos/${key}`;
+  const b = `/assets/img/scenes/${key}`;
   const set = (ext) => `${b}-480.${ext} 480w, ${b}-960.${ext} 960w${p.large ? `, ${b}-${p.large}.${ext} ${p.large}w` : ''}`;
-  return `<span class="ph${cls ? ' ' + cls : ''}"${wipe ? ' data-wipe' : ''}${parallax ? ' data-parallax' : ''}${alt === '' ? ' aria-hidden="true"' : ''}><picture><source type="image/webp" srcset="${set('webp')}" sizes="${sizes}"><img src="${b}-960.jpg" srcset="${set('jpg')}" sizes="${sizes}" alt="${esc(alt === undefined ? p.alt : alt)}" width="${p.width}" height="${p.height}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'}${p.focus ? ` style="object-position:${p.focus}"` : ''} decoding="async"></picture></span>`;
+  return `<span class="ph${cls ? ' ' + cls : ''}"${wipe ? ' data-wipe' : ''}${parallax ? ' data-parallax' : ''}${alt === '' ? ' aria-hidden="true"' : ''}><picture><source type="image/webp" srcset="${set('webp')}" sizes="${sizes}"><img src="${b}-960.jpg" srcset="${set('jpg')}" sizes="${sizes}" alt="${esc(alt === undefined ? p.alt : alt)}" width="${p.width}" height="${p.height}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async"></picture></span>`;
 }
 
 const fmtDate = (iso) => new Date(iso + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
@@ -85,7 +85,7 @@ export function pageHero({ eyebrow: eb, title, lede = '', crumbs = [], extra = '
       ${breadcrumbs(crumbs)}
       ${image ? `<div class="page-hero__cols">
         <div class="page-hero__main">${main}</div>
-        <!--md:skip--><div class="page-hero__media"><span class="arcs" aria-hidden="true"><i></i><i></i><i></i></span>${photo(image, { sizes: '(max-width: 900px) 100vw, 42vw', alt: '', eager: true, wipe: true, parallax: true })}${num ? `<p class="page-hero__num" aria-hidden="true">${num}</p>` : ''}</div><!--/md:skip-->
+        <!--md:skip--><div class="page-hero__media"><span class="arcs" aria-hidden="true"><i></i><i></i><i></i></span>${scene(image, { sizes: '(max-width: 900px) 100vw, 42vw', alt: '', eager: true, wipe: true, parallax: true })}${num ? `<p class="page-hero__num" aria-hidden="true">${num}</p>` : ''}</div><!--/md:skip-->
       </div>` : main}
     </div>
   </section>`;
@@ -93,7 +93,7 @@ export function pageHero({ eyebrow: eb, title, lede = '', crumbs = [], extra = '
 
 export function serviceCard(s) {
   return `<a class="card card--link card--photo spot" href="/services/${s.slug}/" data-reveal>
-    ${photo(s.slug, { cls: 'card__ph', alt: '', sizes: '(max-width: 680px) 100vw, (max-width: 1100px) 50vw, 33vw' })}
+    ${scene(s.slug, { cls: 'card__ph', alt: '', sizes: '(max-width: 680px) 100vw, (max-width: 1100px) 50vw, 33vw' })}
     <span class="card__top"><span class="tri" aria-hidden="true"></span><span class="card__num">${s.num}</span></span>
     <span class="card__title">${esc(s.title)}</span>
     <span class="card__text">${esc(s.short)}</span>
@@ -132,7 +132,7 @@ export function ribbon() {
 export function postCard(p) {
   return `<article class="post-card spot" data-reveal data-category="${esc(p.category)}">
     <a class="post-card__link" href="${p.path}">
-      ${photo(p.slug, { cls: 'post-card__ph', alt: '' })}
+      ${scene(p.slug, { cls: 'post-card__ph', alt: '' })}
       <p class="post-card__meta"><span>${esc(p.category)}</span><span>${p.readingTime} min read</span></p>
       <h3 class="post-card__title">${esc(p.title)}</h3>
       <p class="post-card__text">${esc(p.description)}</p>
@@ -146,7 +146,7 @@ export function postRow(p) {
   return `<article class="post-card post-card--row" data-reveal data-category="${esc(p.category)}">
     <a class="post-card__link" href="${p.path}">
       <p class="post-card__meta"><span>${esc(p.category)}</span><time datetime="${p.date}">${fmtDate(p.date)}</time></p>
-      ${photo(p.slug, { cls: 'post-card__ph', alt: '', sizes: '(max-width: 760px) 100vw, 300px' })}
+      ${scene(p.slug, { cls: 'post-card__ph', alt: '', sizes: '(max-width: 760px) 100vw, 300px' })}
       <div class="post-card__body">
         <h3 class="post-card__title">${esc(p.title)}</h3>
         <p class="post-card__text">${esc(p.description)}</p>
@@ -298,8 +298,6 @@ function footer(cfg) {
         <li><a href="/privacy/">Privacy</a></li>
         <li><a href="/disclaimer/">Disclaimer</a></li>
         <li><a href="/sitemap/">Sitemap</a></li>
-        <li><a href="/feed.xml">RSS</a></li>
-        <li><a href="/llms.txt">llms.txt</a></li>
       </ul>
     </div>
   </div>
@@ -413,6 +411,7 @@ ${cfg.bingSiteVerification ? `<meta name="msvalidate.01" content="${esc(cfg.bing
 <link rel="manifest" href="/site.webmanifest">
 ${page.is404 ? '' : `<link rel="alternate" type="text/markdown" href="${page.path}index.md" title="Markdown version of this page">`}
 <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="${esc(cfg.name)} — Insights">
+<link rel="alternate" type="application/feed+json" href="/feed.json" title="${esc(cfg.name)} — Insights">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
 <link rel="preload" href="/assets/fonts/mona-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>

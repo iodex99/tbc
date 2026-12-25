@@ -25,7 +25,7 @@ npm test         # build and run the static checks
 | Compliance calendar | `content/calendar.mjs` |
 | Glossary, FAQs | `content/glossary.mjs`, `content/faq.mjs` |
 | Articles | `content/posts/*.md` |
-| Photographs (alt text, credits) | `content/photos.json`, files in `src/assets/img/photos/` |
+| Pictures (3D renders) | `build/tools/scenes.py`; alt text in `content/scenes.json`, files in `src/assets/img/scenes/` |
 | Design | `src/assets/css/main.css` |
 
 Then run `npm test` and commit, including `dist/`.

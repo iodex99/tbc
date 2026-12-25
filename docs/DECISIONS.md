@@ -97,23 +97,26 @@ The owner liked the second pass except the hero, an arcade of gateways (23 Decem
 threads of light that gather into a single line: what the firm does with a client's papers, without a literal picture.
 The arcade scene was deleted, not kept as an option.
 
-## Photographs in natural colour
+## Pictures: our own 3D still lifes instead of stock photographs
 
-The owner found the indigo duotone ugly (23 December 2026). Photographs now keep their real colours with one gentle
-grade, and the indigo stays in the backgrounds and type. Do not tint photographs again. Seven weak pictures were
-replaced at the same time.
+The site first used CC0 stock photographs (16 December 2026), tinted indigo and then, because the tint looked ugly, in
+natural colour. The owner found them boring beside the rest of the design (25 December 2026) and asked for something
+new that is true to it. Options: other stock photographs, AI-generated images, or our own renders. More stock would
+have had the same problem: pictures by many hands in many styles. The renders were chosen because the whole set shares one
+light, one palette and one cast of materials, belongs to the firm with no licence to track, can be extended by
+writing a few lines, and cannot be mistaken for the firm's people, office or clients.
 
-Returning visitors kept seeing the tinted files, because browsers cache `/assets/` for a week and the names had not
+One coral accent per picture keeps the set from reading as a blue tint, which the owner disliked. The pictures are not used
+as social images and carry no `ImageObject` schema.
+
+Returning visitors kept seeing replaced pictures, because browsers cache `/assets/` for a week and the names had not
 changed. Picture addresses therefore carry a content fingerprint, like the CSS and scripts. The one-week cache stays.
 
-## Stock photographs: CC0, illustrative, no people posed as the firm
+## Feeds and llms.txt: published, but not linked for visitors
 
-The owner asked for free stock images "wherever possible" (16 December 2026). Only CC0 or public-domain photographs are
-used (one is a US Department of Agriculture picture), so there is no licence condition to track; they are credited on the disclaimer page anyway. Pictures were chosen to show
-objects, places and work (ledgers, warehouses, offices, tools) rather than posed staff or handshakes, because a
-stock face next to the firm's name would imply a person who does not work there. Public figures and politicians were
-excluded. The images carry no `ImageObject` schema and are not used as social images: they illustrate, they are not
-the firm. Applying them did not move `SITE_UPDATED` or page dates, because no content was reviewed.
+The owner clicked "RSS" and "JSON Feed" and got a page of code (25 December 2026). These files are for news readers and AI
+assistants, not for people. The visible links on the insights page, in the footer and on the sitemap page were removed.
+The files remain, announced in the `<head>` of every page, where the programs that use them look.
 
 ## Redesign after "Orbit": the style, not the assets
 

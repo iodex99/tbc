@@ -2,7 +2,7 @@
 title: "Advisory & Transactions Services"
 description: "Business and share valuation, financial and tax due diligence, project reports and CMA data, fund-raising, mergers, restructuring, succession and SME IPO readiness."
 url: https://tbc-henna.vercel.app/services/advisory-transactions/
-updated: 2026-12-23
+updated: 2026-12-25
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 

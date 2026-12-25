@@ -36,9 +36,9 @@ Address, phone, founding date and `sameAs` are added to the firm entity automati
 | `sitemap.xml` | 38 indexable URLs with `lastmod` and image entries |
 | `robots.txt` | Allows all; lists AI crawlers by name; `Content-Signal`; links the sitemap |
 | `llms.txt` | Short, structured summary of the firm with links to the Markdown version of every page |
-| `llms-full.txt` | The whole site as one Markdown file (about 156 kB) |
+| `llms-full.txt` | The whole site as one Markdown file (about 150 kB) |
 | `*/index.md` | A clean Markdown mirror of each page, with front matter (title, description, URL, updated) |
-| `feed.xml`, `feed.json` | RSS and JSON Feed of the articles |
+| `feed.xml`, `feed.json` | RSS and JSON Feed of the articles; announced in `<head>`, not linked on the page |
 | `search-index.json` | On-site search |
 | `compliance-calendar.ics` | The statutory calendar as an iCalendar file |
 | `site.webmanifest`, `humans.txt`, `.nojekyll` | Install metadata, credits, GitHub Pages switch |

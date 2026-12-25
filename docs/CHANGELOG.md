@@ -2,6 +2,26 @@
 
 Newest first. One entry per working session: what changed, and the test results at the end of it.
 
+## 2026-12-25 — New 3D pictures, feed links out of sight
+
+**Changed**
+
+- All stock photographs are gone. 47 3D still lifes made for this site take their place, one object per service, article,
+  page, client group and sector (`build/tools/scenes.py`, `build/tools/studio.py`; see `docs/PROJECT.md`, "Pictures").
+  `content/photos.json`, `build/tools/grade.py` and the photo credits went with the photographs.
+- The disclaimer page says the pictures are computer-generated illustrations.
+- "RSS", "JSON Feed" and "llms.txt" are no longer linked where visitors see them: they open as raw code. The files are still
+  published and announced in the `<head>`.
+- `SITE_UPDATED` is 2026-12-25.
+
+**Test results**
+
+- `npm test`: 39 pages, 0 errors, 0 warnings.
+- `tests/sweep.mjs` locally: 39 pages at both sizes, no problems.
+- `tests/interact.mjs` locally: 56 passed in the last three runs. Two earlier runs each lost one timed check (a different
+  one each time) while the laptop was busy.
+- `tests/overlap.mjs` locally: 39 pages at 14 widths, nothing found.
+
 ## 2026-12-23 — Stray comma in the Insights title
 
 **Fixed**

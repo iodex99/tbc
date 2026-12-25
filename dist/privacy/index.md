@@ -2,7 +2,7 @@
 title: "Privacy Notice"
 description: "How The Bassein Consultancy handles personal information on this website: no tracking cookies, no third-party analytics, and enquiry details used only to respond."
 url: https://tbc-henna.vercel.app/privacy/
-updated: 2026-12-23
+updated: 2026-12-25
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 

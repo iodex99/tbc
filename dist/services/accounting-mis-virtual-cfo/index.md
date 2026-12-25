@@ -2,7 +2,7 @@
 title: "Accounting, MIS & Virtual CFO Services"
 description: "Bookkeeping on Tally Prime, Zoho Books and QuickBooks, monthly closing, MIS dashboards, payroll with PF and ESI, budgets, cash-flow forecasts and Virtual CFO."
 url: https://tbc-henna.vercel.app/services/accounting-mis-virtual-cfo/
-updated: 2026-12-23
+updated: 2026-12-25
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 

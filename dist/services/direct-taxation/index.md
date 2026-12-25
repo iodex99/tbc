@@ -2,7 +2,7 @@
 title: "Direct Taxation Services"
 description: "Income-tax returns, year-round tax planning, advance tax, TDS/TCS compliance, faceless assessments, appeals and transition to the Income-tax Act, 2025."
 url: https://tbc-henna.vercel.app/services/direct-taxation/
-updated: 2026-12-23
+updated: 2026-12-25
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 

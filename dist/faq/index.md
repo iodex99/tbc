@@ -2,7 +2,7 @@
 title: "Frequently Asked Questions"
 description: "Answers to common questions about The Bassein Consultancy: services, the partner-led model, engagement steps, fees, remote working and data handling."
 url: https://tbc-henna.vercel.app/faq/
-updated: 2026-12-23
+updated: 2026-12-25
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 

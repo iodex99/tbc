@@ -2,7 +2,7 @@
 title: "Sitemap"
 description: "A list of every page on the website of The Bassein Consultancy, Chartered Accountants: services, insights, tools, calendar and firm information."
 url: https://tbc-henna.vercel.app/sitemap/
-updated: 2026-12-23
+updated: 2026-12-25
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 
@@ -60,13 +60,7 @@ Sitemap
 - [The MSME 45-day payment rule and Form MSME-1: what buyers must track](https://tbc-henna.vercel.app/insights/msme-45-day-payment-rule-and-msme-1/)
 - [Virtual CFO: when a growing business needs one, and what to expect](https://tbc-henna.vercel.app/insights/virtual-cfo-when-a-growing-business-needs-one/)
 
-## Legal and machine-readable
+## Legal
 
 - [Privacy notice](https://tbc-henna.vercel.app/privacy/)
 - [Disclaimer](https://tbc-henna.vercel.app/disclaimer/)
-- [XML sitemap](https://tbc-henna.vercel.app/sitemap.xml)
-- [RSS feed](https://tbc-henna.vercel.app/feed.xml)
-- [JSON feed](https://tbc-henna.vercel.app/feed.json)
-- [llms.txt](https://tbc-henna.vercel.app/llms.txt)
-- [llms-full.txt](https://tbc-henna.vercel.app/llms-full.txt)
-- [Calendar (.ics)](https://tbc-henna.vercel.app/compliance-calendar.ics)

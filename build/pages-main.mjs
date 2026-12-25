@@ -1,5 +1,5 @@
 // Page renderers: home, about, services, who we serve, industries, approach.
-import { esc, icon, eyebrow, btn, linkArrow, sectionHead, pageHero, serviceCard, serviceBento, ribbon, postCard, postRow, smear, faqList, ctaBand, faqSchema, photo } from './lib/templates.mjs';
+import { esc, icon, eyebrow, btn, linkArrow, sectionHead, pageHero, serviceCard, serviceBento, ribbon, postCard, postRow, smear, faqList, ctaBand, faqSchema, scene } from './lib/templates.mjs';
 import { services, countWord } from '../content/services.mjs';
 import * as F from '../content/firm.mjs';
 import * as CAL from '../content/calendar.mjs';
@@ -157,7 +157,7 @@ export function home({ cfg, posts }) {
 <!--md:skip--><div class="gate" data-gate>
   <div class="gate__stage">
     <div class="gate__arcs" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-    <div class="gate__window" aria-hidden="true">${photo('home-firm', { alt: '', sizes: '100vw' })}</div>
+    <div class="gate__window" aria-hidden="true">${scene('home-firm', { alt: '', sizes: '100vw' })}</div>
     <p class="gate__words">${F.pillars.map((p) => `<span>${p.label}</span>`).join(' ')}</p>
   </div>
   <span class="gate__probe" data-theme="dark" aria-hidden="true"></span>
@@ -236,7 +236,7 @@ export function home({ cfg, posts }) {
     </div>
     <div class="grid cols-4" data-stagger>
       ${F.clientGroups.map((g) => `<a class="card card--link card--group card--photo spot" href="/who-we-serve/#${g.slug}" data-reveal>
-        ${photo(g.slug, { cls: 'card__ph', alt: '', sizes: '(max-width: 680px) 100vw, (max-width: 1100px) 50vw, 25vw' })}
+        ${scene(g.slug, { cls: 'card__ph', alt: '', sizes: '(max-width: 680px) 100vw, (max-width: 1100px) 50vw, 25vw' })}
         <span class="card__top"><span class="card__num">${g.num}</span>${icon(g.icon, 'card__icon')}</span>
         <span class="card__title">${g.title}</span>
         <ul class="ticks">${g.points.map((p) => `<li>${p}</li>`).join('')}</ul>
@@ -250,7 +250,7 @@ export function home({ cfg, posts }) {
   </div>
   <!--md:skip--><div class="reel" data-reel>
     ${[0, 6].map((start) => `<ul class="reel__track" data-reel-track>
-      ${F.industries.slice(start, start + 6).map((i, n) => `<li class="reel__item"><a href="/industries/">${photo(i.photo, { cls: 'reel__ph', alt: '', sizes: '(max-width: 680px) 72vw, 31vw' })}<span class="reel__cap"><span class="reel__n">${String(start + n + 1).padStart(2, '0')}</span>${i.title}</span></a></li>`).join('')}
+      ${F.industries.slice(start, start + 6).map((i, n) => `<li class="reel__item"><a href="/industries/">${scene(i.scene, { cls: 'reel__ph', alt: '', sizes: '(max-width: 680px) 72vw, 31vw' })}<span class="reel__cap"><span class="reel__n">${String(start + n + 1).padStart(2, '0')}</span>${i.title}</span></a></li>`).join('')}
     </ul>`).join('')}
   </div><!--/md:skip-->
 </section>
@@ -482,7 +482,7 @@ ${pageHero({ eyebrow: 'Services', title: `${countWord(services.length, true)} pr
   <div class="wrap">
     <ol class="svc-list">
       ${services.map((s) => `<li class="svc-row" data-reveal>
-        <a class="svc-row__link" href="/services/${s.slug}/" data-peek="/assets/img/photos/${s.slug}-480.webp">
+        <a class="svc-row__link" href="/services/${s.slug}/" data-peek="/assets/img/scenes/${s.slug}-480.webp">
           <span class="svc-row__num">${s.num}</span>
           <span class="svc-row__main">
             <span class="svc-row__title"><span>${esc(s.title)}</span></span>
@@ -624,7 +624,7 @@ ${pageHero({ eyebrow: 'Who we serve', title: 'Focused support for four <em>clien
       return `<article class="group sheet ${Number(g.num) % 2 ? 'sheet--paper' : 'sheet--dark'}" id="${g.slug}"${Number(g.num) % 2 ? '' : ' data-theme="dark"'}>
         <div class="group__head" data-reveal>
           <span class="group__top"><span class="group__num">${g.num}</span>${icon(g.icon, 'group__icon')}</span>
-          ${photo(g.slug, { cls: 'group__ph', alt: '', sizes: '(max-width: 900px) 100vw, 30vw', wipe: true, parallax: true })}
+          ${scene(g.slug, { cls: 'group__ph', alt: '', sizes: '(max-width: 900px) 100vw, 30vw', wipe: true, parallax: true })}
         </div>
         <div class="group__body">
           <h2 class="h2" data-split>${g.title}</h2>
@@ -671,7 +671,7 @@ ${pageHero({ eyebrow: 'Industries', title: 'Sector knowledge that <em>shortens</
   <div class="wrap">
     <div class="grid cols-3" data-stagger>
       ${F.industries.map((i, n) => `<article class="card card--photo spot" data-reveal>
-        ${photo(i.photo, { cls: 'card__ph', alt: '' })}
+        ${scene(i.scene, { cls: 'card__ph', alt: '' })}
         <span class="card__num">${String(n + 1).padStart(2, '0')}</span>
         <h2 class="card__title">${i.title}</h2>
         <p class="card__kicker">${i.text}</p>

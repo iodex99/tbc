@@ -2,7 +2,7 @@
 title: "Risk, Forensic & Governance Services"
 description: "Risk-based internal audit, SOPs and delegation of authority, fraud investigation, Labour Codes transition, DPDP Act readiness, ESG and BRSR reporting support."
 url: https://tbc-henna.vercel.app/services/risk-forensic-governance/
-updated: 2026-12-23
+updated: 2026-12-25
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 

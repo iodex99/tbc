@@ -2,7 +2,7 @@
 title: "Free GST & Advance-tax Calculators"
 description: "Free browser-based tools from The Bassein Consultancy: a GST calculator for 5%, 18% and 40% rates, an advance-tax instalment calculator and a compliance calendar."
 url: https://tbc-henna.vercel.app/tools/
-updated: 2026-12-23
+updated: 2026-12-25
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 

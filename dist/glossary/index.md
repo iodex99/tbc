@@ -2,7 +2,7 @@
 title: "Tax & Compliance Glossary (India)"
 description: "Plain-language definitions of Indian tax and compliance terms: AIS, Form 26AS, GSTR-2B, CARO, FC-GPR, DTAA, tax year, UDIN, Virtual CFO and more."
 url: https://tbc-henna.vercel.app/glossary/
-updated: 2026-12-23
+updated: 2026-12-25
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 

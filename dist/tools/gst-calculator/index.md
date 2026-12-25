@@ -2,7 +2,7 @@
 title: "GST Calculator (5%, 18%, 40% Rates)"
 description: "Free GST calculator for India. Add or extract GST at 5%, 18%, 40% or a custom rate, with the CGST, SGST and IGST split. Updated for GST 2.0."
 url: https://tbc-henna.vercel.app/tools/gst-calculator/
-updated: 2026-12-23
+updated: 2026-12-25
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 

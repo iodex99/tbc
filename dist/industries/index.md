@@ -2,7 +2,7 @@
 title: "Industries We Work With: 11 Sectors"
 description: "Chartered accountancy for eleven sectors, including manufacturing, real estate, start-ups, healthcare, retail and D2C, hospitality, logistics and non-profits."
 url: https://tbc-henna.vercel.app/industries/
-updated: 2026-12-23
+updated: 2026-12-25
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 

@@ -2,7 +2,7 @@
 title: "FEMA, International & NRI Services"
 description: "FDI reporting (FC-GPR, FC-TRS, FLA), ODI compliance, foreign-remittance certification, NRI returns, property sales, repatriation, DTAA relief and transfer pricing."
 url: https://tbc-henna.vercel.app/services/fema-international-nri/
-updated: 2026-12-23
+updated: 2026-12-25
 publisher: The Bassein Consultancy, Chartered Accountants
 ---
 

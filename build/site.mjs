@@ -10,7 +10,7 @@ import * as more from './pages-more.mjs';
 export const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
 // Date used as "last updated" for pages that do not carry their own. Bump when site-wide content changes.
-export const SITE_UPDATED = '2026-12-23';
+export const SITE_UPDATED = '2026-12-25';
 // Date the regulatory dates, rates and figures were last reviewed. Quoted in llms.txt. Bump only after a real review.
 export const LAW_REVIEWED = '2026-12-11';
 

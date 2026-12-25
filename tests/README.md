@@ -38,7 +38,7 @@ node tests/interact.mjs http://localhost:4174/tbc
 
 - `sweep.mjs [baseUrl] [screenshotDir] [names|all|none] [desktop|mobile]` checks four pages at a time (`SWEEP_WORKERS`
   changes that) and reports console errors, failed requests, horizontal overflow,
-  reveal elements that never become visible and photos whose wipe reveal never ran. Pass page names (for example `home,contact`) or `all` as the third
+  reveal elements that never become visible and pictures whose wipe reveal never ran. Pass page names (for example `home,contact`) or `all` as the third
   argument to save screenshots. The 404 page links to the base path of `siteUrl` (now `/`), so test at a root-level
   server; under a sub-path only the 404 page reports missing assets.
 - `overlap.mjs [baseUrl] [widths]` measures every line of text and reports pairs that touch. Browser zoom changes the
