@@ -21,6 +21,8 @@ Newest first. One entry per working session: what changed, and the test results 
 - `tests/interact.mjs` locally: 56 passed in the last three runs. Two earlier runs each lost one timed check (a different
   one each time) while the laptop was busy.
 - `tests/overlap.mjs` locally: 39 pages at 14 widths, nothing found.
+- Deployed to https://tbc-henna.vercel.app; live: `tests/sweep.mjs` 39 pages at both sizes, no problems, and
+  `tests/overlap.mjs` at 390 and 1508 px, nothing found.
 
 ## 2026-12-23 — Stray comma in the Insights title
 
